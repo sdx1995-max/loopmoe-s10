@@ -91,6 +91,9 @@ The official synthetic benchmark covers math, logic, English story QA, code-outp
 instruction-following tasks (360 tasks, seed 90210). BBH is solved by exact tool-layer solvers; the
 neural model handles the rest.
 
+Full ablation tables (LoRA v1→v3 RUN_PY evolution, CALC logic per-category before/after, ToT=4,
+Dispatcher breakdown, prompt-sensitivity notes) are in [`docs/BENCHMARKS.md`](docs/BENCHMARKS.md).
+
 ---
 
 ## Architecture
@@ -180,6 +183,7 @@ passkey 36/36). Active LoRA checkpoint: `s10_ntk_tools_la_lora_v3/latest.pt`.
 src/loopmoe/           model, config, tokenizer, agent, dispatcher, tools, knowledge, reranker,
                        sft, grpo, longctx, cli, portfolio_webui, ...
 scripts/               training, evaluation, data generation, backup, chat.py, serve_ui.py
+docs/                  BENCHMARKS.md (detailed tables & ablations)
 tests/                 pytest suite (192 passed, 1 skipped)
 data/                  tokenizer, lookup, SFT datasets (not committed)
 checkpoints/           model checkpoints (not committed; backed up to D:\loopmoe_backup_2026-12-21)
