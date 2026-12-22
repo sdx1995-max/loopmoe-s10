@@ -1,0 +1,204 @@
+{
+ "label": "ntk_init_before_sft",
+ "checkpoint": "checkpoints\\s10_ntk\\init.pt",
+ "wiki": {
+  "call_ok": 0,
+  "n": 4,
+  "answer_ok": 0,
+  "details": [
+   {
+    "instr": "What does Wikipedia say about photosynthesis?",
+    "out": "TOOL: lookup(wikipedia)",
+    "tool": null,
+    "ok": false,
+    "answer": "3. [wikipedia]. Wikipedia",
+    "answer_ok": false
+   },
+   {
+    "instr": "Look up the Roman Empire in Wikipedia.",
+    "out": "TOOL: lookup(calendar)",
+    "tool": null,
+    "ok": false,
+    "answer": "3. [wikipedia]. The Roman Empire: The Rise and Fall of an [Easte Fall of an Easte Fall of an Easte Fall of an Easte Fall",
+    "answer_ok": false
+   },
+   {
+    "instr": "Search Wikipedia for black holes.",
+    "out": "TOOL: lookup(search Wikipedia for black holes)",
+    "tool": null,
+    "ok": false,
+    "answer": "3. [wikipedia] Kalibangan is a phenomenon of relativity, which has long b irony, which has long b irony, which has long ",
+    "answer_ok": false
+   },
+   {
+    "instr": "Who was Ada Lovelace? Search Wikipedia.",
+    "out": "TOOL: lookup( Ada Lovelace)",
+    "tool": null,
+    "ok": false,
+    "answer": "3. [wikipedia Year] Harlie",
+    "answer_ok": false
+   }
+  ]
+ },
+ "code": {
+  "call_ok": 0,
+  "n": 4,
+  "answer_ok": 0,
+  "details": [
+   {
+    "instr": "Search Stack Overflow for python list comprehension.",
+    "out": "TOOL: lookup(perimeter of a python listens for python listens for python listens for python)",
+    "tool": null,
+    "ok": false,
+    "answer": "3. [\u221a] <issue_p>username_0: There's been a clients of anywhere in the Stack overflow lately, so I thought I'd bring ndim",
+    "answer_ok": false
+   },
+   {
+    "instr": "How do I reverse a list in python? Check Stack Overflow.",
+    "out": "TOOL: lookup(number of items in the past)",
+    "tool": null,
+    "ok": false,
+    "answer": "3. [\u221a]username_0: As I read intuition about how you post [\u221a]username_0: As I read [\u221a]username_0: As I read [\u221a]",
+    "answer_ok": false
+   },
+   {
+    "instr": "Search code docs for git rebase.",
+    "out": "TOOL: lookup(search code docs for git reindeer)",
+    "tool": null,
+    "ok": false,
+    "answer": "3. [\u221a[git] <issue_p](vert_convert(git-scm.com/[docs]/[git]-[reason]))\nTo call a tool like this: [d",
+    "answer_ok": false
+   },
+   {
+    "instr": "Look up tar command in the code knowledge base.",
+    "out": "TOOL: lookup(tarmand4)",
+    "tool": null,
+    "ok": false,
+    "answer": "3. [\u221a] <issue_p>username_0: This \"sandbox\" is a place where [X] Golf would be fedter-free. Delet  ago, [X] Golf",
+    "answer_ok": false
+   }
+  ]
+ },
+ "science": {
+  "call_ok": 0,
+  "n": 4,
+  "answer_ok": 0,
+  "details": [
+   {
+    "instr": "Find scientific papers about CRISPR gene editing.",
+    "out": "TOOL: lookup(criteria)",
+    "tool": null,
+    "ok": false,
+    "answer": "3. [finewe reads: [finewe reads: [finewe reads: [finewe reads: [finewe reads: [finewe reads: [finewe reads: [finewe",
+    "answer_ok": false
+   },
+   {
+    "instr": "What does science say about dark matter?",
+    "out": "TOOL: lookup( science says hello)",
+    "tool": null,
+    "ok": false,
+    "answer": "3. [fineweekingu] does titles like [say] [say] [say] [say] [say] [say] [say] [say]",
+    "answer_ok": false
+   },
+   {
+    "instr": "Search the science corpus for mRNA vaccines.",
+    "out": "TOOL: lookup(searching the science Corpus)",
+    "tool": null,
+    "ok": false,
+    "answer": "3. [fineweekedu] Write a line of code to summary the code.\n4. [fineweekedu] Write a line of code to summary the code.\n5.",
+    "answer_ok": false
+   },
+   {
+    "instr": "search_science(protein folding)",
+    "out": "TOOL: lookup(calCALC(protein folding))",
+    "tool": null,
+    "ok": false,
+    "answer": "3. [finewearingwiki] uses the same method as the [finewearingwiki] uses the same method as the [finewearingwiki] uses th",
+    "answer_ok": false
+   }
+  ]
+ },
+ "books": {
+  "call_ok": 0,
+  "n": 4,
+  "answer_ok": 0,
+  "details": [
+   {
+    "instr": "Find books about Moby Dick.",
+    "out": "TOOL: lookup(moby Dick)",
+    "tool": null,
+    "ok": false,
+    "answer": "3. [gutenberg] Moby-Dick; or, The Swale nd [Moby]-[Dick] or,contradiction); Or, The whale nd [Dick] or,contradiction).",
+    "answer_ok": false
+   },
+   {
+    "instr": "Search the books library for Shakespeare sonnets.",
+    "out": "TOOL: lookup(searching)",
+    "tool": null,
+    "ok": false,
+    "answer": "3. [gutenberg] The Fourth-Century Books \u2013 The [Shakespeare] The [Shakespeare] The [Shakespeare] The [Shakesp",
+    "answer_ok": false
+   },
+   {
+    "instr": "Which book covers the French Revolution? Search the books.",
+    "out": "TOOL: lookup(book covers the French Revolver)",
+    "tool": null,
+    "ok": false,
+    "answer": "3. [gutenberg] Adventures in American Books, Antooks, and Snacks (\"%snacks\" + ADances in Writing and Cooking (\"%snacks\"",
+    "answer_ok": false
+   },
+   {
+    "instr": "search_books(Pride and Prejudice)",
+    "out": "TOOL: lookup(pride_convert( Pride and postjudice))",
+    "tool": null,
+    "ok": false,
+    "answer": "3. [gutenberg] What is King's duty to removal from the rock?\n4. [gutenberg] What is King's duty to removal from the rock",
+    "answer_ok": false
+   }
+  ]
+ },
+ "general_qa": {
+  "call_ok": 0,
+  "n": 4,
+  "answer_ok": 0,
+  "details": [
+   {
+    "instr": "Ask the general Q&A: why is the sky blue",
+    "out": "TOOL: lookup(Q&A: why is the sky blue)",
+    "tool": null,
+    "ok": false,
+    "answer": "3. [stackexchange] (untitled)  Write: At sunrise, the [ Sky]ends (untitled)  Write: At sunrise, the [ Sky]ends (untit",
+    "answer_ok": false
+   },
+   {
+    "instr": "Search general questions for how do vaccines work.",
+    "out": "TOOL: lookup(search knows where he is, Wednesday, Thursday, and Friday)",
+    "tool": null,
+    "ok": false,
+    "answer": "3. [stackexchange] (untitled)  passed (query)  passed (query)  passed (query)  passed (query)  passed (query)  passed (q",
+    "answer_ok": false
+   },
+   {
+    "instr": "What do people say about intermittent fasting? Search the Q&A.",
+    "out": "TOOL: lookup( intermittent fasting)",
+    "tool": null,
+    "ok": false,
+    "answer": "3. [stackexchange] (untitled) ((stackexchange) \"whom is.\" An examination of winning Books [search] results in which \"who",
+    "answer_ok": false
+   },
+   {
+    "instr": "search_general_qa(sleep and memory)",
+    "out": "TOOL: lookup(qa(s sleep, memory))",
+    "tool": null,
+    "ok": false,
+    "answer": "3. [eli5] S sleep depends on the time you have a sleeping night and then the time you have a record of longest number of",
+    "answer_ok": false
+   }
+  ]
+ },
+ "overall": {
+  "tool_call_ok": 0,
+  "n": 20,
+  "acc": 0.0
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "label": "code3_n10",
+ "ok": 0,
+ "n": 10,
+ "rows": [
+  {
+   "i": 39,
+   "ok": false,
+   "obs": "ERROR: AssertionError:",
+   "tool_calls": 1,
+   "code": "def is_undulating(n): return sum(int(n) for n in str(abs(n)))",
+   "pred": "def is_undulating(n): return sum(int(n) for n in str(abs(n)))"
+  },
+  {
+   "i": 60,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: closing parenthesis ')' does not match opening parenthesis '",
+   "tool_calls": 1,
+   "code": "BSY: Syntaxis([{'a', 'b', 'c', 'a')",
+   "pred": "bsy: syntaxis([{'a', 'b', 'c', 'a')"
+  },
+  {
+   "i": 22,
+   "ok": false,
+   "obs": "ERROR: TypeError: comb_sort() missing 1 required positional argument: 'k'",
+   "tool_calls": 1,
+   "code": "def comb_sort(nums, k): return [nums[i:i + k] for i in range(0, len(nums), k)]",
+   "pred": "def comb_sort(nums, k): return [nums[i:i + k] for i in range(0, len(nums), k)]"
+  },
+  {
+   "i": 69,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: unterminated string literal (detected at line 3)",
+   "tool_calls": 0,
+   "code": "TOOL: RUN_PY(def long_words(lists): return sum(n forn in n if n % n forn\n\nassert long_words(3,\"n? A b c c c c c c c c c c c c c c c c c c c c c c c c c c c c c ",
+   "pred": "tool: run_py(def long_words(lists): return sum(n forn in n if n % n forn\\n\\nasse"
+  },
+  {
+   "i": 130,
+   "ok": false,
+   "obs": "ERROR: TypeError: dog_age() missing 2 required positional arguments: 'b' and 'c'",
+   "tool_calls": 1,
+   "code": "def dog_age(a, b, c): return b * c * (6 + 61 * 9)",
+   "pred": "def dog_age(a, b, c): return b * c * (6 + 61 * 9)"
+  },
+  {
+   "i": 100,
+   "ok": false,
+   "obs": "ERROR: AssertionError:",
+   "tool_calls": 1,
+   "code": "def min_of_three(a, b, c): return max(a, b, c)",
+   "pred": "def min_of_three(a, b, c): return max(a, b, c)"
+  },
+  {
+   "i": 240,
+   "ok": false,
+   "obs": "ERROR: NameError: name 'x' is not defined",
+   "tool_calls": 1,
+   "code": "def Extract(lists): return [x for x in x if x % 2 == 0]",
+   "pred": "def extract(lists): return [x for x in x if x % 2 == 0]"
+  },
+  {
+   "i": 168,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 0,
+   "code": "TOOL: RUN_PY(def large_spwhereRver(nums, k): return [nums[i:i + k] for i in [-1]\n\nassert large_spwhereRver([1, 2, 3, 4, 5, 6],[2, 4, 6, 6],[3, 6, 5, 6],[4, 6, 7",
+   "pred": "tool: run_py(def large_spwhererver(nums, k): return [nums[i:i + k] for i in [-1]"
+  },
+  {
+   "i": 239,
+   "ok": false,
+   "obs": "ERROR: TypeError: remove_uppercase() missing 1 required positional argument: 'ch",
+   "tool_calls": 1,
+   "code": "def remove_uppercase(s, ch): return s.replace(ch)",
+   "pred": "def remove_uppercase(s, ch): return s.replace(ch)"
+  },
+  {
+   "i": 243,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: unmatched ']'",
+   "tool_calls": 1,
+   "code": "def max_subarray_sp],(nums, n): return max([int(d) for d in str(abs(nums), n])",
+   "pred": "def max_subarray_sp],(nums, n): return max([int(d) for d in str(abs(nums), n])"
+  }
+ ]
+}

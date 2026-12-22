@@ -1,0 +1,40 @@
+{
+ "official_360": {
+  "ok": 334,
+  "n": 360,
+  "acc": 0.9277777777777778,
+  "routes": {
+   "pure_reasoning": 335,
+   "logic_calc": 25
+  }
+ },
+ "search_tools": {
+  "tool_call_ok": 18,
+  "answer_ok": 15,
+  "n": 20
+ },
+ "logic_calc": {
+  "cats": {
+   "logic_mod": {
+    "ok": 15,
+    "n": 15
+   },
+   "logic_bool": {
+    "ok": 11,
+    "n": 15
+   },
+   "logic_truth": {
+    "ok": 11,
+    "n": 15
+   }
+  },
+  "ok": 37,
+  "n": 45,
+  "acc": 0.8222222222222222
+ },
+ "passkey": {
+  "ok": 9,
+  "n": 9,
+  "acc": 1.0
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "label": "lora_calc_logic",
+ "checkpoint": "checkpoints\\s10_ntk_tools_la_lora\\latest.pt",
+ "wiki": {
+  "call_ok": 4,
+  "n": 4,
+  "answer_ok": 4,
+  "details": [
+   {
+    "instr": "What does Wikipedia say about photosynthesis?",
+    "out": "TOOL: search_wiki( photosynthesis)",
+    "tool": "search_wiki",
+    "ok": true,
+    "answer": "Answer: Photosynthesis \u2014 Photosynthesis is how plants and some microorganisms make carbohydrates. It is an endothermic",
+    "answer_ok": true
+   },
+   {
+    "instr": "Look up the Roman Empire in Wikipedia.",
+    "out": "TOOL: search_wiki(Roman Empire)",
+    "tool": "search_wiki",
+    "ok": true,
+    "answer": "Answer: Roman ruins ofri \u2014 The Roman ruins ofri \u2014 The Roman ruins ofri \u2014 The Roman ruins ofri \u2014 The Roman ruins ofri \u2014",
+    "answer_ok": true
+   },
+   {
+    "instr": "Search Wikipedia for black holes.",
+    "out": "TOOL: search_wiki( black holes)",
+    "tool": "search_wiki",
+    "ok": true,
+    "answer": "Answer: Black Holes (album) \u2014 Black Holes is the debut studio album by Canadian blues rock band, Theame. The album was r",
+    "answer_ok": true
+   },
+   {
+    "instr": "Who was Ada Lovelace? Search Wikipedia.",
+    "out": "TOOL: search_wiki(Ada Lovelace)",
+    "tool": "search_wiki",
+    "ok": true,
+    "answer": "Answer: Ada Lovelace (microarchitecture) \u2014 Ada Lovelace, also referred to simply as Lovelace, is the cod\u00d7",
+    "answer_ok": true
+   }
+  ]
+ },
+ "code": {
+  "call_ok": 4,
+  "n": 4,
+  "answer_ok": 3,
+  "details": [
+   {
+    "instr": "Search Stack Overflow for python list comprehension.",
+    "out": "TOOL: search_code(py_start list_codeflow)",
+    "tool": "search_code",
+    "ok": true,
+    "answer": "Answer: <issue_start>username_0:_startusername_0:_startusername_0:_startusername_0:_startusername_0:_startusername_0:_st",
+    "answer_ok": true
+   },
+   {
+    "instr": "How do I reverse a list in python? Check Stack Overflow.",
+    "out": "TOOL: search_code(builder)",
+    "tool": "search_code",
+    "ok": true,
+    "answer": "Answer: <issue_start>username_0: I am get data from a builders table and show it in aBuilders table and show it in aBuil",
+    "answer_ok": true
+   },
+   {
+    "instr": "Search code docs for git rebase.",
+    "out": "TOOL: search_code(git rehed)",
+    "tool": "search_code",
+    "ok": true
+   },
+   {
+    "instr": "Look up tar command in the code knowledge base.",
+    "out": "TOOL: search_code(tar command)",
+    "tool": "search_code",
+    "ok": true,
+    "answer": "Answer: <issue_start>username_0: When the following command runs from crontab tar errors occur when a file withissue \u2014 <",
+    "answer_ok": true
+   }
+  ]
+ },
+ "science": {
+  "call_ok": 2,
+  "n": 4,
+  "answer_ok": 4,
+  "details": [
+   {
+    "instr": "Find scientific papers about CRISPR gene editing.",
+    "out": "TOOL: search_science(CR_codeR gene editing.",
+    "tool": null,
+    "ok": false,
+    "answer": "Answer: https://crisprmedicinenews.com/news/new-app-can-reveal-unintentional-\u2014 New App Can Reveal Unintentional Mutation",
+    "answer_ok": true
+   },
+   {
+    "instr": "What does science say about dark matter?",
+    "out": "TOOL: search_science(observed time)",
+    "tool": "search_science",
+    "ok": true,
+    "answer": "Answer: Decays of \u2014 Decays of $ areLE \u2014 Decays of $ areLE \u2014 Decays of $ areLE \u2014 Decays of $ areLE \u2014 Decays of $ areLE \u2014 ",
+    "answer_ok": true
+   },
+   {
+    "instr": "Search the science corpus for mRNA vaccines.",
+    "out": "TOOL: search_science(mRNA vaccines.",
+    "tool": null,
+    "ok": false,
+    "answer": "Answer: https://wfamilymedicine.com/health-news/covid-vaccines-effectively-reduce-outAc",
+    "answer_ok": true
+   },
+   {
+    "instr": "search_science(protein folding)",
+    "out": "TOOL: search_science(protein folding)",
+    "tool": "search_science",
+    "ok": true,
+    "answer": "Answer: 3.3 Hands-On Experience with Protein Folding \u2014 3.3 Hands-On Experience with Protein Folding Welcome to the world",
+    "answer_ok": true
+   }
+  ]
+ },
+ "books": {
+  "call_ok": 4,
+  "n": 4,
+  "answer_ok": 4,
+  "details": [
+   {
+    "instr": "Find books about Moby Dick.",
+    "out": "TOOL: search_books(Moby Dick)",
+    "tool": "search_books",
+    "ok": true,
+    "answer": "Answer: Moby-Dick; or, The Whale \u2014 Moby-Dick or, THE WHALE. by Herman Melville Contents Etymology Extracts CHAPTER I.\u2014Lo",
+    "answer_ok": true
+   },
+   {
+    "instr": "Search the books library for Shakespeare sonnets.",
+    "out": "TOOL: search_books( Shakespeare sonnets)",
+    "tool": "search_books",
+    "ok": true,
+    "answer": "Answer: Testimony of the Sonnets as to the Authorship of the Shakespearean Plays and Poems By Jesse Johnson DecorativeBo",
+    "answer_ok": true
+   },
+   {
+    "instr": "Which book covers the French Revolution? Search the books.",
+    "out": "TOOL: search_books(the French Revolution)",
+    "tool": "search_books",
+    "ok": true,
+    "answer": "Answer: 12: old Revolutions \u2014 12:() of Revolution in the years and minutes of history and\u00d7",
+    "answer_ok": true
+   },
+   {
+    "instr": "search_books(Pride and Prejudice)",
+    "out": "TOOL: search_books(Pride and Prejudice)",
+    "tool": "search_books",
+    "ok": true,
+    "answer": "Answer: 13.1.3: Synthesis of Pride or Prejudice? \u2014 13.1.3: Synthesis of Pride or Prejudice? Last updated Save as Pages I",
+    "answer_ok": true
+   }
+  ]
+ },
+ "general_qa": {
+  "call_ok": 3,
+  "n": 4,
+  "answer_ok": 4,
+  "details": [
+   {
+    "instr": "Ask the general Q&A: why is the sky blue",
+    "out": "TOOL: search_general_qa(how many blue",
+    "tool": null,
+    "ok": false,
+    "answer": "Answer: (untitled) \u2014 instruction: At sunrise, the [skynthesis actually up in the sunrise. Twilight remaining, then at su",
+    "answer_ok": true
+   },
+   {
+    "instr": "Search general questions for how do vaccines work.",
+    "out": "TOOL: search_general_qa(how do vaccines work)",
+    "tool": "search_general_qa",
+    "ok": true,
+    "answer": "Answer: ; How do vaccines work? \u2014 They give you the virus in a weakened or dead state so your body can deal with it.",
+    "answer_ok": true
+   },
+   {
+    "instr": "What do people say about intermittent fasting? Search the Q&A.",
+    "out": "TOOL: search_general_qa( intermittent fasting)",
+    "tool": "search_general_qa",
+    "ok": true,
+    "answer": "Answer: Is intermittent fasting Japan \u2014 There is some evidence that intermittent fasting presents (e.g. improved insulin",
+    "answer_ok": true
+   },
+   {
+    "instr": "search_general_qa(sleep and memory)",
+    "out": "TOOL: search_general_qa(sater and memory)",
+    "tool": "search_general_qa",
+    "ok": true,
+    "answer": "Answer: this is a sensory memory that contain mental traces of sound Short answer: E_code(Exact) \u2014 this is a sensory mem",
+    "answer_ok": true
+   }
+  ]
+ },
+ "overall": {
+  "tool_call_ok": 17,
+  "n": 20,
+  "acc": 0.85
+ }
+}

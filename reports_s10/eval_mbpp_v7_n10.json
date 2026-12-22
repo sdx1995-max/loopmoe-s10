@@ -1,0 +1,87 @@
+{
+ "label": "mbpp_v7",
+ "ok": 0,
+ "n": 10,
+ "rows": [
+  {
+   "i": 39,
+   "ok": false,
+   "obs": "ERROR: NameError: name 'is_undulating' is not defined",
+   "tool_calls": 1,
+   "code": "def is_short(n): \n    if (n == 0): \n        return 1\n    else: \n        return 0",
+   "pred": "def is_short(n): \\n if (n == 0): \\n return 1\\n else: \\n return 0"
+  },
+  {
+   "i": 60,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 0,
+   "code": "TOOL: RUN_PY(def convert_a( list, list):\n  a = list.split(a.get_a( list))\n  return list(a == list) \nassert convert_a([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13,",
+   "pred": "tool: run_py(def convert_a( list, list):\\n a = list.split(a.get_a( list))\\n retu"
+  },
+  {
+   "i": 22,
+   "ok": false,
+   "obs": "ERROR: NameError: name 'comb_sort' is not defined",
+   "tool_calls": 1,
+   "code": "def sort_items(a,b):\n  return a + b",
+   "pred": "def sort_items(a,b):\\n return a + b"
+  },
+  {
+   "i": 69,
+   "ok": false,
+   "obs": "ERROR: NameError: name 'long_words' is not defined",
+   "tool_calls": 1,
+   "code": "def letters(strings):\n  return (strings[0])",
+   "pred": "def letters(strings):\\n return (strings[0])"
+  },
+  {
+   "i": 130,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: unmatched ')'",
+   "tool_calls": 1,
+   "code": "def dog_year(x,y):\n    return x + y\nassert dog_year(10,2)==2\nprint(\"OK\"))",
+   "pred": "def dog_year(x,y):\\n return x + y\\nassert dog_year(10,2)==2\\nprint(\"ok\"))"
+  },
+  {
+   "i": 100,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 0,
+   "code": "TOOL: RUN_PY(def min_a(n1,n2):\n    if (n1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + ",
+   "pred": "tool: run_py(def min_a(n1,n2):\\n if (n1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 "
+  },
+  {
+   "i": 240,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 0,
+   "code": "TOOL: RUN_PY(def first_threshake(a,b):\n  return (a + b) + (b + b) + (a + b) + (a + b) + (a + b) + (a + b) + (a + b) + (a + b) + (a + b) + (a + b) + (a + b) + (a",
+   "pred": "tool: run_py(def first_threshake(a,b):\\n return (a + b) + (b + b) + (a + b) + (a"
+  },
+  {
+   "i": 168,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 0,
+   "code": "TOOL: RUN_PY(def largest_three( list,1):\n    if ( list == 0):\n        return 1\n    else:\n        return 0\nassert largest_three([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 1",
+   "pred": "tool: run_py(def largest_three( list,1):\\n if ( list == 0):\\n return 1\\n else:\\n"
+  },
+  {
+   "i": 239,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: unterminated string literal (detected at line 2)",
+   "tool_calls": 0,
+   "code": "TOOL: RUN_PY(def remove_url(str):\n    if (str[0] == '\n'):\n        return '\n    else:\n        return '\n    return remove_url(str) \nassert remove_url(\"\", \"\", \"\", ",
+   "pred": "tool: run_py(def remove_url(str):\\n if (str[0] == '\\n'):\\n return '\\n else:\\n re"
+  },
+  {
+   "i": 243,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 0,
+   "code": "TOOL: RUN_PY(def maximum_prime(arr): \n    if (arr > 0): \n        return 0\n    if (arr > 0): \n        return 0\n    if (arr > 0): \n        return 0\n    if (arr > ",
+   "pred": "tool: run_py(def maximum_prime(arr): \\n if (arr > 0): \\n return 0\\n if (arr > 0)"
+  }
+ ]
+}

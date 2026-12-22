@@ -1,0 +1,41 @@
+{
+ "label": "check_v3b",
+ "checkpoint": "checkpoints\\s10_ntk_tools_la_lora_v3\\latest.pt",
+ "logic_knights": {
+  "ok": 12,
+  "n": 12,
+  "acc": 1.0,
+  "tool_calls": 12,
+  "fails": []
+ },
+ "py_output": {
+  "ok": 10,
+  "n": 10,
+  "acc": 1.0,
+  "tool_calls": 10,
+  "fails": []
+ },
+ "error_recovery": {
+  "ok": 7,
+  "n": 8,
+  "acc": 0.875,
+  "tool_calls": 19,
+  "fails": [
+   {
+    "q": "Compute the sum of squares from 1 to 8.",
+    "gold": "204",
+    "pred": "140",
+    "tools": [
+     "print(sum(x*x for x in range(1, 8)) -> ERROR: SyntaxError: '(' was never closed",
+     "print(sum(x*x for x in range(1, 8))) -> 140",
+     "print(sum(x*x for x in range(1, 8))) -> 140"
+    ]
+   }
+  ]
+ },
+ "overall": {
+  "ok": 29,
+  "n": 30,
+  "acc": 0.9666666666666667
+ }
+}

@@ -1,0 +1,117 @@
+def _search_table(con: sqlite3.Connection, tbl: str, tokens: List[str], k: int,
+                  files: Optional[List[Tuple[int, int, str]]] = None) -> List[Dict[str, Any]]:
+    """Search one FTS5 table; returns ranked hits with snippets.
+
+    Two ranking paths:
+    * normal: FTS5 bm25 (fast when few documents match the term);
+    * fast path for very common tokens (df > 12000): bm25 evaluates docsize for
+      every matching document (~0.1 ms each), so a common word would take tens
+      of seconds.  Instead take up to 500 rowid-ordered matches and rank them in
+      Python by occurrences in title/content + a short-document prior.
+    """
+    if files is None:
+        files = _file_ranges(con, tbl)
+    res: List[Dict[str, Any]] = []
+    seen = set()
+
+    def _df(t: str, cap: int = 60001) -> int:
+        try:
+            return int(con.execute(
+                f"SELECT count(*) FROM (SELECT rowid FROM {tbl} WHERE {tbl} MATCH ? LIMIT {cap})", (t,)
+            ).fetchone()[0])
+        except sqlite3.Error:
+            return 0
+
+    def _emit(ids_with_scores: List[Tuple[int, float]]) -> None:
+        todo = [rid for rid, _ in ids_with_scores if rid not in seen]
+        if not todo:
+            return
+        marks = ",".join("?" for _ in todo)
+        try:
+            blobs = dict(con.execute(f"SELECT id, z FROM docstore WHERE id IN ({marks})", todo).fetchall())
+        except sqlite3.Error:
+            blobs = {}
+        for rowid, score in ids_with_scores:
+            rid = int(rowid)
+            if rid in seen:
+                continue
+            title, content = "", ""
+            zb = blobs.get(rid)
+            if zb is not None:
+                try:
+                    title, content = _decode_blob(bytes(zb))
+                except Exception:
+                    title, content = "", ""
+            seen.add(rid)
+            res.append({
+                "rowid": rid,
+                "score": round(float(score), 4),
+                "title": (title or "").strip(),
+                "snippet": _make_snippet(content, tokens).strip(),
+                "source": _source_for_rowid(files, rid),
+                "table": tbl,
+            })
+
+    def _run_bm25(expr: str, limit: int) -> None:
+        try:
+            top = con.execute(
+                f"SELECT rowid, bm25({tbl}, 3.0, 1.0) AS s FROM {tbl} "
+                f"WHERE {tbl} MATCH ? ORDER BY s LIMIT ?",
+                (expr, limit),
+            ).fetchall()
+        except sqlite3.Error:
+            top = []
+        _emit([(int(r[0]), -float(r[1])) for r in top])
+
+    def _run_fast(expr: str, limit: int = 500) -> None:
+        try:
+            ids = [int(r[0]) for r in con.execute(
+                f"SELECT rowid FROM {tbl} WHERE {tbl} MATCH ? LIMIT ?", (expr, limit)
+            ).fetchall()]
+        except sqlite3.Error:
+            ids = []
+        if not ids:
+            return
+        marks = ",".join("?" for _ in ids)
+        try:
+            blobs = dict(con.execute(f"SELECT id, z FROM docstore WHERE id IN ({marks})", ids).fetchall())
+        except sqlite3.Error:
+            blobs = {}
+        scored = []
+        for rid in ids:
+            if rid in seen or rid not in blobs:
+                continue
+            try:
+                title, content = _decode_blob(bytes(blobs[rid]))
+            except Exception:
+                continue
+            lt, lc = (title or "").lower(), (content or "").lower()
+            sc = 0.0
+            for t in tokens:
+                sc += 6.0 * min(lt.count(t), 3) + min(lc.count(t), 8)
+            sc += 2.0 * 150.0 / (len(content) + 150.0)
+            scored.append((rid, sc))
+        scored.sort(key=lambda x: -x[1])
+        _emit(scored)
+
+    dfs = {t: _df(t) for t in tokens}
+    use_fast = bool(tokens) and max(dfs.values()) > 12000
+    expr_and = build_match_expr(tokens, "AND")
+    if expr_and:
+        if use_fast:
+            _run_fast(expr_and)
+        else:
+            _run_bm25(expr_and, k * 2)
+    # OR fallback only for tokens whose posting list is not huge: an OR over
+    # common words would scan millions of postings and take tens of seconds.
+    if len(res) < k and len(tokens) > 1:
+        sel = [t for t in tokens[:8] if 0 < dfs.get(t, 0) <= 50000]
+        if sel:
+            expr_or = build_match_expr(sel, "OR")
+            if expr_or:
+                if use_fast:
+                    _run_fast(expr_or)
+                else:
+                    _run_bm25(expr_or, k * 2)
+    res.sort(key=lambda r: -r["score"])
+    return res[:k]

@@ -1,0 +1,112 @@
+{
+ "label": "lora_tdd",
+ "checkpoint": "checkpoints\\s10_ntk_tools_la_lora_v4\\latest.pt",
+ "ok": 0,
+ "n": 10,
+ "rows": [
+  {
+   "name": "sum_even",
+   "ok": false,
+   "ran_ok": false,
+   "hidden_ok": false,
+   "hidden_obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 1,
+   "answer_code": "sum_kven(2, 2) == 2; assert sum_kven(2, 2) == 5; assert sum_kven(2, 2) == 7; assert sum_kven(2,",
+   "tools": [
+    "RUN_PY:sum_kven = lambda xs: xs[0]; assert sum_kven(1, 2) == 2; ass -> ERROR: SyntaxError: unterminat"
+   ]
+  },
+  {
+   "name": "is_palindrome",
+   "ok": false,
+   "ran_ok": false,
+   "hidden_ok": false,
+   "hidden_obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 0,
+   "answer_code": "TOOL: RUN_PY(is_palindrome = lambda x: 'a' if x == 'a' else 1; assert read_general_qa(10) == 1; assert read_general_qa(10) == 2; assert read_general_qa(10) == 3",
+   "tools": []
+  },
+  {
+   "name": "double_all",
+   "ok": false,
+   "ran_ok": false,
+   "hidden_ok": false,
+   "hidden_obs": "ERROR: SyntaxError: unmatched ')'",
+   "tool_calls": 1,
+   "answer_code": "TOOL: RUN_PY(minuser_a = lambda x: 1 if x > 0 else 1; assert() > 0; assert() > 0) > 0) > 0) > 0) > 0) > 0) > 0) > 0) > 0) > 0) > 0) > 0) > 0) > 0) > 0) > 0) > 0",
+   "tools": [
+    "RUN_PY:minuser_a = lambda x: 1 if x > 0 else 1; assert() > 0; asser -> ERROR: SyntaxError: unmatched "
+   ]
+  },
+  {
+   "name": "min_or_zero",
+   "ok": false,
+   "ran_ok": false,
+   "hidden_ok": false,
+   "hidden_obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 0,
+   "answer_code": "TOOL: RUN_PY(min_or_general = lambda xs: [x for x in xs if x in xs[0]: 0 if x in xs[1]; assertmin_or_general([1, 2, 3, 4]) == 0; assertmin_or_general([1, 2, 3, ",
+   "tools": []
+  },
+  {
+   "name": "count_words",
+   "ok": false,
+   "ran_ok": false,
+   "hidden_ok": false,
+   "hidden_obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 0,
+   "answer_code": "TOOL: RUN_PY(count_words = lambda xs: ' '.join(xs); assert count_words(xs) == ' '; assert count_words(xs) == ' '; assert count_words(xs) == ' '; assert count_wo",
+   "tools": []
+  },
+  {
+   "name": "abs_sum",
+   "ok": false,
+   "ran_ok": false,
+   "hidden_ok": false,
+   "hidden_obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 0,
+   "answer_code": "TOOL: RUN_PY(abs_sum = lambda xs: [x",
+   "tools": []
+  },
+  {
+   "name": "last_char",
+   "ok": false,
+   "ran_ok": false,
+   "hidden_ok": false,
+   "hidden_obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 0,
+   "answer_code": "TOOL: RUN_PY(who = lambda xs: 0; xs.lower() == 'A'; assert last_ch == 'A'; assert last_ch == 'A'; assert last_ch == 'A'; assert last_ch == 'A'; assert last_ch =",
+   "tools": []
+  },
+  {
+   "name": "cube",
+   "ok": false,
+   "ran_ok": false,
+   "hidden_ok": false,
+   "hidden_obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 0,
+   "answer_code": "TOOL: RUN_PY(cube = lambda xs: xs[0] + xs[1]; asserts = lambda xs: 0; asserts = lambda xs: 0; asserts = lambda xs: 0; asserts = lambda xs: 0; asserts = lambda x",
+   "tools": []
+  },
+  {
+   "name": "average",
+   "ok": false,
+   "ran_ok": false,
+   "hidden_ok": false,
+   "hidden_obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 0,
+   "answer_code": "TOOL: RUN_PY(average = lambda xs: 0 if x < 0 else x < 0; x = 0; x = 0; x = 0; x = 0; x = 0; x = 0; x = 0; x = 0; x = 0; x = 0; x = 0; x = 0; x = 0; x = 0; x = 0",
+   "tools": []
+  },
+  {
+   "name": "starts_with_a",
+   "ok": false,
+   "ran_ok": false,
+   "hidden_ok": false,
+   "hidden_obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 0,
+   "answer_code": "TOOL: RUN_PY(Sorting_a = 0;",
+   "tools": []
+  }
+ ]
+}

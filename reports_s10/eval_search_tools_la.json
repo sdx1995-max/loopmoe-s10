@@ -1,0 +1,204 @@
+{
+ "label": "tools_la",
+ "checkpoint": "checkpoints\\s10_ntk_tools_la\\step_0300.pt",
+ "wiki": {
+  "call_ok": 4,
+  "n": 4,
+  "answer_ok": 4,
+  "details": [
+   {
+    "instr": "What does Wikipedia say about photosynthesis?",
+    "out": "TOOL: search_wiki( photosynthesis)",
+    "tool": "search_wiki",
+    "ok": true,
+    "answer": "Answer: Alarm photosynthesis \u2014 Alarm photosynthesis is a variation of \u2014 Alarm photosynthesis is a variation of photosynt",
+    "answer_ok": true
+   },
+   {
+    "instr": "Look up the Roman Empire in Wikipedia.",
+    "out": "TOOL: search_wiki(The Roman Empire)",
+    "tool": "search_wiki",
+    "ok": true,
+    "answer": "Answer: Roman ruins ofission \u2014 The Roman ruins ofission \u2014 The Roman ruins ofission \u2014 The Roman ruins ofission \u2014 The Roma",
+    "answer_ok": true
+   },
+   {
+    "instr": "Search Wikipedia for black holes.",
+    "out": "TOOL: search_wiki( black holes)",
+    "tool": "search_wiki",
+    "ok": true,
+    "answer": "Answer: Black Holes (album) \u2014 Black Holes is the debut studio album by Canadian blues rock band, Theame Stones. The albu",
+    "answer_ok": true
+   },
+   {
+    "instr": "Who was Ada Lovelace? Search Wikipedia.",
+    "out": "TOOL: search_wiki(Ada Lovelace)",
+    "tool": "search_wiki",
+    "ok": true,
+    "answer": "Answer: Ada Lovelace (microarchitecture) \u2014 Ada Lovelace, also referred to simply as Lovelace, is the cod\u00d7",
+    "answer_ok": true
+   }
+  ]
+ },
+ "code": {
+  "call_ok": 4,
+  "n": 4,
+  "answer_ok": 4,
+  "details": [
+   {
+    "instr": "Search Stack Overflow for python list comprehension.",
+    "out": "TOOL: search_code(pyple list_codeflow)",
+    "tool": "search_code",
+    "ok": true,
+    "answer": "Answer: <issue_start>username_0: I have a simple problem. I have a listens to",
+    "answer_ok": true
+   },
+   {
+    "instr": "How do I reverse a list in python? Check Stack Overflow.",
+    "out": "TOOL: search_code(reflow)",
+    "tool": "search_code",
+    "ok": true,
+    "answer": "Answer: <issue_start>username_0: I'm a little unclear on the difference between reflow + repaint (if there's any differe",
+    "answer_ok": true
+   },
+   {
+    "instr": "Search code docs for git rebase.",
+    "out": "TOOL: search_code(git re resource)",
+    "tool": "search_code",
+    "ok": true,
+    "answer": "Answer: <issue_start>username_0: I want to show the current Hash/Branch Ref of the GIT repo in the about CONFILES of my ",
+    "answer_ok": true
+   },
+   {
+    "instr": "Look up tar command in the code knowledge base.",
+    "out": "TOOL: search_code(tar command)",
+    "tool": "search_code",
+    "ok": true,
+    "answer": "Answer: <issue_start>username_0: When the following command runs from crontab tar errors occur when a file withissue \u2014 <",
+    "answer_ok": true
+   }
+  ]
+ },
+ "science": {
+  "call_ok": 4,
+  "n": 4,
+  "answer_ok": 4,
+  "details": [
+   {
+    "instr": "Find scientific papers about CRISPR gene editing.",
+    "out": "TOOL: search_science(CR_codeR gene editing)",
+    "tool": "search_science",
+    "ok": true,
+    "answer": "Answer: https://www.career.training/the-value-of-a-c_codeR gene editing \u2014 Medical [coders are responsible for reviewingi",
+    "answer_ok": true
+   },
+   {
+    "instr": "What does science say about dark matter?",
+    "out": "TOOL: search_science(obsilent)",
+    "tool": "search_science",
+    "ok": true,
+    "answer": "Answer: http://www._codepi.com/1422-0067/15/1/1441/htm \u2014 - freely available Int. J. Mol. Sci. 2014",
+    "answer_ok": true
+   },
+   {
+    "instr": "Search the science corpus for mRNA vaccines.",
+    "out": "TOOL: search_science(mRNA vaccines)",
+    "tool": "search_science",
+    "ok": true,
+    "answer": "Answer: http://genengnews.com/gen-news-highlights/mrna-vaccines-protect-animals-against-influenza/81247671",
+    "answer_ok": true
+   },
+   {
+    "instr": "search_science(protein folding)",
+    "out": "TOOL: search_science(protein folding)",
+    "tool": "search_science",
+    "ok": true,
+    "answer": "Answer: 7Unit Title: Denatomy and Protein Folding \u2013 A Culinary Adventure** \u2014 Unit Title: Denatomy and Protein Folding \u2013 ",
+    "answer_ok": true
+   }
+  ]
+ },
+ "books": {
+  "call_ok": 4,
+  "n": 4,
+  "answer_ok": 3,
+  "details": [
+   {
+    "instr": "Find books about Moby Dick.",
+    "out": "TOOL: search_books(Moby Dick)",
+    "tool": "search_books",
+    "ok": true,
+    "answer": "Answer: The Merman and the Figure-_code \u2014 r. Skinner, who was eighty-six when she married John Dickenson, \u2019c Title 1",
+    "answer_ok": true
+   },
+   {
+    "instr": "Search the books library for Shakespeare sonnets.",
+    "out": "TOOL: search_books( Shakespeare sonnets)",
+    "tool": "search_books",
+    "ok": true,
+    "answer": "Answer: A Life of William Shakespeare",
+    "answer_ok": true
+   },
+   {
+    "instr": "Which book covers the French Revolution? Search the books.",
+    "out": "TOOL: search_books(the French Revolution)",
+    "tool": "search_books",
+    "ok": true,
+    "answer": "Answer: The Loyalists of Massachusetts and the Other Side of the American Revolution \u2014 Massachusetts and the Other Side ",
+    "answer_ok": true
+   },
+   {
+    "instr": "search_books(Pride and Prejudice)",
+    "out": "TOOL: search_books(Pride and Prejudice)",
+    "tool": "search_books",
+    "ok": true,
+    "answer": "Answer: 13.1.3: Synthesis \u2014 13.1.3: Synthesis \u2014 Synthesis \u2014 Synthesis \u2014 Synthesis \u2014 Synthesis \u2014 Sy",
+    "answer_ok": false
+   }
+  ]
+ },
+ "general_qa": {
+  "call_ok": 4,
+  "n": 4,
+  "answer_ok": 3,
+  "details": [
+   {
+    "instr": "Ask the general Q&A: why is the sky blue",
+    "out": "TOOL: search_general_qa(how many blue bird blue)",
+    "tool": "search_general_qa",
+    "ok": true,
+    "answer": "Answer: Not has (blue, reddish-brown, reddish-brown, reddish-brown, reddish-brown, reddish-brown",
+    "answer_ok": false
+   },
+   {
+    "instr": "Search general questions for how do vaccines work.",
+    "out": "TOOL: search_general_qa(how do vaccines work)",
+    "tool": "search_general_qa",
+    "ok": true,
+    "answer": "Answer: How do we know that vaccines work and are responsible for save against other diseases? \u2014 deter on what kind of v",
+    "answer_ok": true
+   },
+   {
+    "instr": "What do people say about intermittent fasting? Search the Q&A.",
+    "out": "TOOL: search_general_qa( intermittent fasting)",
+    "tool": "search_general_qa",
+    "ok": true,
+    "answer": "Answer: intermittent fasting havehess have \u2014 todayeli5 Does intermittent fasting haveishing o \u2014 todayeli5 Does intermitt",
+    "answer_ok": true
+   },
+   {
+    "instr": "search_general_qa(sleep and memory)",
+    "out": "TOOL: search_general_qa(sut and memory)",
+    "tool": "search_general_qa",
+    "ok": true,
+    "answer": "Answer: how do scientist correlate human memory size to a \u2014 aspiral memory size to a \u2014 aspiral memory size to a \u2014 aspira",
+    "answer_ok": true
+   }
+  ]
+ },
+ "overall": {
+  "tool_call_ok": 20,
+  "n": 20,
+  "acc": 1.0
+ }
+}

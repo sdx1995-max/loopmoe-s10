@@ -1,0 +1,173 @@
+{
+ "label": "ckpt_0000200.pt",
+ "checkpoint": "checkpoints\\s10_ntk_tools_la_lora\\ckpt_0000200.pt",
+ "logic_mod": {
+  "ok": 15,
+  "n": 15,
+  "acc": 1.0,
+  "tool_calls": 15,
+  "fails": []
+ },
+ "logic_bool": {
+  "ok": 10,
+  "n": 15,
+  "acc": 0.6666666666666666,
+  "tool_calls": 15,
+  "fails": [
+   {
+    "instr": "Evaluate the Boolean expression (A ^ ((A & B) & (C & B))) when A = 1, B = 1, C = 0.",
+    "gold": "1",
+    "pred": "error:error:error:error:error:error:error:error:error:error:",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "bool: A=1,B=1,C=0; (A ^ ((A & B) & (C & B))",
+      "observation": "ERROR: unexpected end of boolean expression",
+      "source": "model"
+     }
+    ],
+    "final": "Answer:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:"
+   },
+   {
+    "instr": "Evaluate the Boolean expression ((~B & (C | B)) ^ (B & (C | A))) when A = 1, B = 0, C = 0.",
+    "gold": "0",
+    "pred": "error:error:error:error:error:error:error:error:error:error:",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "bool: A=1,B=0,C=0; ((~B & (C | A))))",
+      "observation": "ERROR: unexpected token ')'",
+      "source": "model"
+     }
+    ],
+    "final": "Answer:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:"
+   },
+   {
+    "instr": "Evaluate the Boolean expression ((B ^ C) | ((C & C) ^ B)) when A = 1, B = 0, C = 0.",
+    "gold": "0",
+    "pred": "1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 ",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "bool: A=1,B=0,C=0; ((B ^ C) | ((C & C) ^ B)",
+      "observation": "ERROR: unexpected end of boolean expression",
+      "source": "model"
+     }
+    ],
+    "final": "Answer: 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "
+   },
+   {
+    "instr": "Evaluate the Boolean expression ((B ^ C) | (A | A)) when A = 0, B = 1, C = 1.",
+    "gold": "0",
+    "pred": "error:error:error:error:error:error:error:error:error:error:",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "bool: A=0,B=1,C=1; ((B ^ C) | (A | A)))",
+      "observation": "ERROR: unexpected token ')'",
+      "source": "model"
+     }
+    ],
+    "final": "Answer:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:"
+   },
+   {
+    "instr": "Evaluate the Boolean expression (((A & A) | ~C) & ((C & A) & B)) when A = 0, B = 1, C = 1.",
+    "gold": "0",
+    "pred": "error:erobot = ' = 1; a = 0",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "bool: A=0,B=1,C=1; (((A & A) | ~C)) = 1; A = 0, B= = 1; ((A & A) & B)",
+      "observation": "ERROR: invalid boolean character near ' = 1; A = 0,'",
+      "source": "model"
+     }
+    ],
+    "final": "Answer: eRROR:eRobot = ' = 1; A = 0,'"
+   }
+  ]
+ },
+ "logic_truth": {
+  "ok": 8,
+  "n": 15,
+  "acc": 0.5333333333333333,
+  "tool_calls": 15,
+  "fails": [
+   {
+    "instr": "Make a truth table for F = (~A ^ (B ^ A)) with variables A, B, C. Use rows in the order 000, 001, 010, 011, ... with 1 = true and 0 = false,",
+    "gold": "11001100",
+    "pred": "(~a ^ (b ^ a)) (~a ^ (b ^ a)) (~a ^ (b ^ a)) (~a ^ (b ^ a)))",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "table: A, B, C; (~A ^ (B ^ A)))",
+      "observation": "ERROR: unexpected token ')'",
+      "source": "model"
+     }
+    ],
+    "final": "Answer: (~A ^ (B ^ A)) (~A ^ (B ^ A)) (~A ^ (B ^ A)) (~A ^ (B ^ A))) (~A ^ (B ^ A)))"
+   },
+   {
+    "instr": "Make a truth table for F = (((D | C) & (A ^ C)) ^ ((B ^ C) ^ (D ^ B))) with variables A, B, C, D. Use rows in the order 0000, 0001, 0010, 00",
+    "gold": "0101010100100010",
+    "pred": "(((d | c) & (a ^ c)) ^ ((b ^ c) ^ (d ^ b)))",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "table: A, B, C, D; (((D | C) & (A ^ C)) ^ ((B ^ C) ^ (D ^ B))))",
+      "observation": "ERROR: unexpected token ')'",
+      "source": "model"
+     }
+    ],
+    "final": "Answer: (((D | C) & (A ^ C)) ^ ((B ^ C) ^ (D ^ B)))"
+   },
+   {
+    "instr": "Make a truth table for F = ((~C | (B ^ B)) | ((D & B) & (A ^ B))) with variables A, B, C, D. Use rows in the order 0000, 0001, 0010, 0011, .",
+    "gold": "1100110111001100",
+    "pred": "7ror:error:error:error:error:error:error:error:error:error:e",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "table: A, B, C, D; ((~C | (B ^ B)) | ((D & B) & (A ^ B))",
+      "observation": "ERROR: unexpected end of boolean expression",
+      "source": "model"
+     }
+    ],
+    "final": "Answer: 7ROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:e"
+   },
+   {
+    "instr": "Make a truth table for F = (((D | B) & (A ^ A)) ^ ((C | C) ^ (D & B))) with variables A, B, C, D. Use rows in the order 0000, 0001, 0010, 00",
+    "gold": "0011011000110110",
+    "pred": "(((d | b) & (a ^ a)) ^ ((c | c) ^ (d & b)))",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "table: A, B, C, D; (((D | B) & (A ^ A)) ^ ((C | C) ^ (D & B))))",
+      "observation": "ERROR: unexpected token ')'",
+      "source": "model"
+     }
+    ],
+    "final": "Answer: (((D | B) & (A ^ A)) ^ ((C | C) ^ (D & B)))"
+   },
+   {
+    "instr": "Make a truth table for F = ((A ^ B) ^ (A & A)) with variables A, B. Use rows in the order 00, 01, 10, 11, ... with 1 = true and 0 = false, a",
+    "gold": "0101",
+    "pred": "error:error:error:error:error:error:error:error:error:error:",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "table: A, B; ((A ^ B) ^ (A & A)))",
+      "observation": "ERROR: unexpected token ')'",
+      "source": "model"
+     }
+    ],
+    "final": "Answer: 'ERROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR"
+   }
+  ]
+ },
+ "overall": {
+  "ok": 33,
+  "n": 45,
+  "acc": 0.7333333333333333,
+  "tool_calls": 45
+ }
+}

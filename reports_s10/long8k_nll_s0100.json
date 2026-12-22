@@ -1,0 +1,54 @@
+{
+ "nll": 4.944080095083283,
+ "ppl": 140.34169044184864,
+ "tokens": 131056,
+ "buckets": {
+  "0-512": {
+   "nll": 4.9541,
+   "ppl": 141.75,
+   "tokens": 8192
+  },
+  "512-1024": {
+   "nll": 4.8253,
+   "ppl": 124.63,
+   "tokens": 8192
+  },
+  "1024-2048": {
+   "nll": 4.8308,
+   "ppl": 125.31,
+   "tokens": 16384
+  },
+  "2048-3072": {
+   "nll": 4.9877,
+   "ppl": 146.59,
+   "tokens": 16384
+  },
+  "3072-4096": {
+   "nll": 5.0063,
+   "ppl": 149.35,
+   "tokens": 16384
+  },
+  "4096-6144": {
+   "nll": 4.9322,
+   "ppl": 138.69,
+   "tokens": 32768
+  },
+  "6144-8192": {
+   "nll": 4.9869,
+   "ppl": 146.48,
+   "tokens": 32752
+  }
+ },
+ "label": "long8k_s0100",
+ "checkpoint": "checkpoints\\s10_long8k\\step_0100.pt",
+ "overrides": {
+  "max_seq_len": 8192,
+  "rope_yarn_factor": 4.0,
+  "rope_yarn_orig_len": 1024,
+  "rope_yarn_mscale": 0.0,
+  "attn_temp_scale": 1.1,
+  "attn_temp_dynamic": 0.0
+ },
+ "n_docs": 16,
+ "max_seq": 8192
+}

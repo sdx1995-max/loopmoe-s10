@@ -1,0 +1,48 @@
+{
+ "suites": {
+  "gsm8k": {
+   "ok": 1,
+   "n": 40,
+   "acc": 0.025
+  },
+  "bbh_boolean_expressions": {
+   "ok": 3,
+   "n": 15,
+   "acc": 0.2
+  },
+  "bbh_object_counting": {
+   "ok": 1,
+   "n": 15,
+   "acc": 0.06666666666666667
+  },
+  "bbh_multistep_arithmetic_two": {
+   "ok": 0,
+   "n": 15,
+   "acc": 0.0
+  },
+  "bbh_logical_deduction_three_objects": {
+   "ok": 3,
+   "n": 15,
+   "acc": 0.2
+  },
+  "bbh_all": {
+   "ok": 7,
+   "n": 60,
+   "acc": 0.11666666666666667
+  },
+  "mbpp": {
+   "ok": 0,
+   "n": 30,
+   "acc": 0.0
+  }
+ },
+ "routes": {
+  "pure_reasoning": 34,
+  "math_word_problem": 21,
+  "code_execution": 30,
+  "logical_deduction": 15,
+  "tdd_code": 30
+ },
+ "elapsed_s": 1102.2,
+ "failures": 122
+}

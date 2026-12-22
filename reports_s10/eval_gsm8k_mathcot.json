@@ -1,0 +1,327 @@
+{
+ "label": "mathcot",
+ "ok": 0,
+ "n": 40,
+ "rows": [
+  {
+   "i": 321,
+   "ok": false,
+   "gold": "1",
+   "pred": "2",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 1246,
+   "ok": false,
+   "gold": "3360",
+   "pred": "1211",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 29,
+   "ok": false,
+   "gold": "104",
+   "pred": "20",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 1277,
+   "ok": false,
+   "gold": "48",
+   "pred": "20",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 559,
+   "ok": false,
+   "gold": "16",
+   "pred": "4",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 1072,
+   "ok": false,
+   "gold": "85",
+   "pred": "40",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 1283,
+   "ok": false,
+   "gold": "60",
+   "pred": "240",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 70,
+   "ok": false,
+   "gold": "7425",
+   "pred": "83",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 157,
+   "ok": false,
+   "gold": "80",
+   "pred": "426",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 1113,
+   "ok": false,
+   "gold": "-3",
+   "pred": "the temperature dropped 8 degrees celsius in the morning and",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 90,
+   "ok": false,
+   "gold": "225",
+   "pred": "35",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 763,
+   "ok": false,
+   "gold": "100",
+   "pred": "the second house needs 1/2 * 1/2 = 1/4 of the first house. t",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 1111,
+   "ok": false,
+   "gold": "157",
+   "pred": "72",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 53,
+   "ok": false,
+   "gold": "40",
+   "pred": "760",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 992,
+   "ok": false,
+   "gold": "52",
+   "pred": "36",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 1216,
+   "ok": false,
+   "gold": "20",
+   "pred": "00",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 119,
+   "ok": false,
+   "gold": "95200",
+   "pred": "96000",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 238,
+   "ok": false,
+   "gold": "68",
+   "pred": "26",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 206,
+   "ok": false,
+   "gold": "860",
+   "pred": "420",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 852,
+   "ok": false,
+   "gold": "123",
+   "pred": "21",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 485,
+   "ok": false,
+   "gold": "220",
+   "pred": "20",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 1257,
+   "ok": false,
+   "gold": "14",
+   "pred": "12",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 693,
+   "ok": false,
+   "gold": "68",
+   "pred": "88",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 484,
+   "ok": false,
+   "gold": "240",
+   "pred": "100",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 152,
+   "ok": false,
+   "gold": "4",
+   "pred": "0",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 969,
+   "ok": false,
+   "gold": "1800",
+   "pred": "720",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 1068,
+   "ok": false,
+   "gold": "24",
+   "pred": "37",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 1220,
+   "ok": false,
+   "gold": "32",
+   "pred": "50",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 739,
+   "ok": false,
+   "gold": "98",
+   "pred": "122",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 1076,
+   "ok": false,
+   "gold": "162",
+   "pred": "50",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 511,
+   "ok": false,
+   "gold": "110",
+   "pred": "100",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 1154,
+   "ok": false,
+   "gold": "30",
+   "pred": "25",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 545,
+   "ok": false,
+   "gold": "30",
+   "pred": "375",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 137,
+   "ok": false,
+   "gold": "29",
+   "pred": "she orders 2 subs for $7.50 each so that's 2*7.50 = $15.00 t",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 215,
+   "ok": false,
+   "gold": "44",
+   "pred": "9620",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 302,
+   "ok": false,
+   "gold": "15",
+   "pred": "40",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 1054,
+   "ok": false,
+   "gold": "2400",
+   "pred": "5160",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 531,
+   "ok": false,
+   "gold": "66",
+   "pred": "227",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 703,
+   "ok": false,
+   "gold": "50",
+   "pred": "2",
+   "tool_calls": 0,
+   "tools": []
+  },
+  {
+   "i": 125,
+   "ok": false,
+   "gold": "10",
+   "pred": "16",
+   "tool_calls": 0,
+   "tools": []
+  }
+ ]
+}

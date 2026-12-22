@@ -1,0 +1,409 @@
+{
+ "label": "core_k2",
+ "mode": "core",
+ "k": 2,
+ "ok": 0,
+ "n": 40,
+ "rows": [
+  {
+   "i": 321,
+   "ok": false,
+   "gold": "1",
+   "pred": "26",
+   "exemplars": [
+    6343,
+    3746
+   ]
+  },
+  {
+   "i": 1246,
+   "ok": false,
+   "gold": "3360",
+   "pred": "1204",
+   "exemplars": [
+    2368,
+    4140
+   ]
+  },
+  {
+   "i": 29,
+   "ok": false,
+   "gold": "104",
+   "pred": "66",
+   "exemplars": [
+    4837,
+    6114
+   ]
+  },
+  {
+   "i": 1277,
+   "ok": false,
+   "gold": "48",
+   "pred": "40",
+   "exemplars": [
+    6240,
+    1113
+   ]
+  },
+  {
+   "i": 559,
+   "ok": false,
+   "gold": "16",
+   "pred": "14",
+   "exemplars": [
+    1906,
+    4764
+   ]
+  },
+  {
+   "i": 1072,
+   "ok": false,
+   "gold": "85",
+   "pred": "0",
+   "exemplars": [
+    1484,
+    2899
+   ]
+  },
+  {
+   "i": 1283,
+   "ok": false,
+   "gold": "60",
+   "pred": "25",
+   "exemplars": [
+    7132,
+    3865
+   ]
+  },
+  {
+   "i": 70,
+   "ok": false,
+   "gold": "7425",
+   "pred": "she made 750*1",
+   "exemplars": [
+    4340,
+    5001
+   ]
+  },
+  {
+   "i": 157,
+   "ok": false,
+   "gold": "80",
+   "pred": "900",
+   "exemplars": [
+    3577,
+    5381
+   ]
+  },
+  {
+   "i": 1113,
+   "ok": false,
+   "gold": "-3",
+   "pred": "22",
+   "exemplars": [
+    3096,
+    6467
+   ]
+  },
+  {
+   "i": 90,
+   "ok": false,
+   "gold": "225",
+   "pred": "75",
+   "exemplars": [
+    839,
+    1876
+   ]
+  },
+  {
+   "i": 763,
+   "ok": false,
+   "gold": "100",
+   "pred": "57600",
+   "exemplars": [
+    918,
+    1165
+   ]
+  },
+  {
+   "i": 1111,
+   "ok": false,
+   "gold": "157",
+   "pred": "21",
+   "exemplars": [
+    413,
+    2381
+   ]
+  },
+  {
+   "i": 53,
+   "ok": false,
+   "gold": "40",
+   "pred": "60",
+   "exemplars": [
+    5132,
+    1131
+   ]
+  },
+  {
+   "i": 992,
+   "ok": false,
+   "gold": "52",
+   "pred": "796",
+   "exemplars": [
+    6379,
+    4
+   ]
+  },
+  {
+   "i": 1216,
+   "ok": false,
+   "gold": "20",
+   "pred": "80",
+   "exemplars": [
+    646,
+    906
+   ]
+  },
+  {
+   "i": 119,
+   "ok": false,
+   "gold": "95200",
+   "pred": "980,000",
+   "exemplars": [
+    321,
+    556
+   ]
+  },
+  {
+   "i": 238,
+   "ok": false,
+   "gold": "68",
+   "pred": "57",
+   "exemplars": [
+    1101,
+    6459
+   ]
+  },
+  {
+   "i": 206,
+   "ok": false,
+   "gold": "860",
+   "pred": "micheal rode 40 kilometers in the morning, 5 times the dista",
+   "exemplars": [
+    517,
+    1895
+   ]
+  },
+  {
+   "i": 852,
+   "ok": false,
+   "gold": "123",
+   "pred": "15",
+   "exemplars": [
+    2888,
+    7179
+   ]
+  },
+  {
+   "i": 485,
+   "ok": false,
+   "gold": "220",
+   "pred": "80",
+   "exemplars": [
+    1337,
+    6129
+   ]
+  },
+  {
+   "i": 1257,
+   "ok": false,
+   "gold": "14",
+   "pred": "20",
+   "exemplars": [
+    6556,
+    1753
+   ]
+  },
+  {
+   "i": 693,
+   "ok": false,
+   "gold": "68",
+   "pred": "578",
+   "exemplars": [
+    5100,
+    51
+   ]
+  },
+  {
+   "i": 484,
+   "ok": false,
+   "gold": "240",
+   "pred": "2640",
+   "exemplars": [
+    2239,
+    4212
+   ]
+  },
+  {
+   "i": 152,
+   "ok": false,
+   "gold": "4",
+   "pred": "800",
+   "exemplars": [
+    5006,
+    6972
+   ]
+  },
+  {
+   "i": 969,
+   "ok": false,
+   "gold": "1800",
+   "pred": "135",
+   "exemplars": [
+    3514,
+    4778
+   ]
+  },
+  {
+   "i": 1068,
+   "ok": false,
+   "gold": "24",
+   "pred": "3",
+   "exemplars": [
+    1062,
+    795
+   ]
+  },
+  {
+   "i": 1220,
+   "ok": false,
+   "gold": "32",
+   "pred": "65",
+   "exemplars": [
+    4498,
+    1194
+   ]
+  },
+  {
+   "i": 739,
+   "ok": false,
+   "gold": "98",
+   "pred": "6",
+   "exemplars": [
+    3738,
+    3005
+   ]
+  },
+  {
+   "i": 1076,
+   "ok": false,
+   "gold": "162",
+   "pred": "320",
+   "exemplars": [
+    3108,
+    1361
+   ]
+  },
+  {
+   "i": 511,
+   "ok": false,
+   "gold": "110",
+   "pred": "he works for 200 dollars a month, so he works 200",
+   "exemplars": [
+    6809,
+    6188
+   ]
+  },
+  {
+   "i": 1154,
+   "ok": false,
+   "gold": "30",
+   "pred": "5",
+   "exemplars": [
+    4650,
+    7369
+   ]
+  },
+  {
+   "i": 545,
+   "ok": false,
+   "gold": "30",
+   "pred": "900",
+   "exemplars": [
+    6821,
+    2278
+   ]
+  },
+  {
+   "i": 137,
+   "ok": false,
+   "gold": "29",
+   "pred": "576",
+   "exemplars": [
+    5437,
+    168
+   ]
+  },
+  {
+   "i": 215,
+   "ok": false,
+   "gold": "44",
+   "pred": "10",
+   "exemplars": [
+    3957,
+    885
+   ]
+  },
+  {
+   "i": 302,
+   "ok": false,
+   "gold": "15",
+   "pred": "45",
+   "exemplars": [
+    3052,
+    2639
+   ]
+  },
+  {
+   "i": 1054,
+   "ok": false,
+   "gold": "2400",
+   "pred": "52800",
+   "exemplars": [
+    3995,
+    3702
+   ]
+  },
+  {
+   "i": 531,
+   "ok": false,
+   "gold": "66",
+   "pred": "there are 250 people on the bus after",
+   "exemplars": [
+    906,
+    7445
+   ]
+  },
+  {
+   "i": 703,
+   "ok": false,
+   "gold": "50",
+   "pred": "0",
+   "exemplars": [
+    4945,
+    1009
+   ]
+  },
+  {
+   "i": 125,
+   "ok": false,
+   "gold": "10",
+   "pred": "40",
+   "exemplars": [
+    6508,
+    925
+   ]
+  }
+ ]
+}

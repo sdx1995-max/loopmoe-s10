@@ -1,0 +1,10 @@
+[project]
+name = "loopmoe"
+version = "0.2.0"
+description = "LoopMoE s10 — from-scratch 144.7M looped Mixture-of-Experts neuro-symbolic agent system"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

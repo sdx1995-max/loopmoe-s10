@@ -1,0 +1,202 @@
+{
+ "label": "tools_logic_sft",
+ "checkpoint": "checkpoints\\s10_ntk_tools_logic\\latest.pt",
+ "wiki": {
+  "call_ok": 4,
+  "n": 4,
+  "answer_ok": 4,
+  "details": [
+   {
+    "instr": "What does Wikipedia say about photosynthesis?",
+    "out": "TOOL: search_wiki( photosynthesis)",
+    "tool": "search_wiki",
+    "ok": true,
+    "answer": "Answer: Alarm photosynthesis \u2014 Alarm photosynthesis is a_solar oxalateENorateENorateENorateENorateENorateENorateENorateE",
+    "answer_ok": true
+   },
+   {
+    "instr": "Look up the Roman Empire in Wikipedia.",
+    "out": "TOOL: search_wiki(The Roman Empire)",
+    "tool": "search_wiki",
+    "ok": true,
+    "answer": "Answer: Roman ruins of\u2014 The Roman ruins of\u2014 The Roman ruins of\u2014 The Roman ruins of\u2014 The Roman ruins of\u2014 The Roman ruins ",
+    "answer_ok": true
+   },
+   {
+    "instr": "Search Wikipedia for black holes.",
+    "out": "TOOL: search_wiki(who holes)",
+    "tool": "search_wiki",
+    "ok": true,
+    "answer": "Answer: Building a schooling standard horse jumped is an obligation \u2014 Building a schooling standard horse jumped is an o",
+    "answer_ok": true
+   },
+   {
+    "instr": "Who was Ada Lovelace? Search Wikipedia.",
+    "out": "TOOL: search_wiki(Ada Lancelace)",
+    "tool": "search_wiki",
+    "ok": true,
+    "answer": "Answer: Ystorya Adaf \u2014 Ystorya Adaf (Ystorya Adaf, The Story of Adam) is the most commonly known title of a medieval Wel",
+    "answer_ok": true
+   }
+  ]
+ },
+ "code": {
+  "call_ok": 2,
+  "n": 4,
+  "answer_ok": 4,
+  "details": [
+   {
+    "instr": "Search Stack Overflow for python list comprehension.",
+    "out": "TOOL: search_code( search_code( search_code( search_code( search_code( search_code( search_code( search_code( search_cod",
+    "tool": null,
+    "ok": false,
+    "answer": "Answer: <issue_start>username_0: <issue_start>username_0: \u2014username_0: \u2014username_0: \u2014username_0: \u2014username_",
+    "answer_ok": true
+   },
+   {
+    "instr": "How do I reverse a list in python? Check Stack Overflow.",
+    "out": "TOOL: search_code(general_qa( list))",
+    "tool": "search_code",
+    "ok": true,
+    "answer": "Answer: <issue_start>username_0: all test cases from different classes are not running withxtent report. \u2014 oage Pedagogy",
+    "answer_ok": true
+   },
+   {
+    "instr": "Search code docs for git rebase.",
+    "out": "TOOL: search_code(Git re\u2014 git re\u2014 git re\u2014 git re\u2014 git re\u2014 git re\u2014 git re\u2014 git re\u2014 git re\u2014 git re\u2014 git re\u2014 git re\u2014 git",
+    "tool": null,
+    "ok": false,
+    "answer": "Answer: <issue_start>username_0: Git's [docs/git-reference` command(_codeps://git-scm.com/docs/git-reference) i \u2014",
+    "answer_ok": true
+   },
+   {
+    "instr": "Look up tar command in the code knowledge base.",
+    "out": "TOOL: search_code(tar command)",
+    "tool": "search_code",
+    "ok": true,
+    "answer": "Answer: <issue_start>username_0: When the following command runs from crontab tar commandages such as \u2014 <issue_s[tar com",
+    "answer_ok": true
+   }
+  ]
+ },
+ "science": {
+  "call_ok": 4,
+  "n": 4,
+  "answer_ok": 4,
+  "details": [
+   {
+    "instr": "Find scientific papers about CRISPR gene editing.",
+    "out": "TOOL: search_science(CR_codeR gene editing)",
+    "tool": "search_science",
+    "ok": true,
+    "answer": "Answer: https://www.career.training/the-value-of-a-c_code(\u2014\u2014\u2014_sical laboring laboring laboring laboring laboring laborin",
+    "answer_ok": true
+   },
+   {
+    "instr": "What does science say about dark matter?",
+    "out": "TOOL: search_science(ob shrinks)",
+    "tool": "search_science",
+    "ok": true,
+    "answer": "Answer: http://www.creationism.org/lang/LangJob Sci\u2014 J[OB] http://www.creationism.org/lang/LangJob Sci\u2014 J[OB] HAL",
+    "answer_ok": true
+   },
+   {
+    "instr": "Search the science corpus for mRNA vaccines.",
+    "out": "TOOL: search_science(mRNA vrapines)",
+    "tool": "search_science",
+    "ok": true,
+    "answer": "Answer: Regulation of mRNA decay is a_s component of global cellular \u2014 Regulation of mRNA decay is a_s component of glob",
+    "answer_ok": true
+   },
+   {
+    "instr": "search_science(protein folding)",
+    "out": "TOOL: search_science(protein folding)",
+    "tool": "search_science",
+    "ok": true,
+    "answer": "Answer: **Unit Title: Denatomy and Protein Folding \u2013 A Culinary Adventure** \u2014 **Unit Title: Denativity and Protein Foldi",
+    "answer_ok": true
+   }
+  ]
+ },
+ "books": {
+  "call_ok": 4,
+  "n": 4,
+  "answer_ok": 4,
+  "details": [
+   {
+    "instr": "Find books about Moby Dick.",
+    "out": "TOOL: search_books(Moby Dick)",
+    "tool": "search_books",
+    "ok": true,
+    "answer": "Answer: The Merman and the Figure-\u2014 Mr. Skoul, who was eighty-six when she married John Dickenson, \u2019cgener she said she ",
+    "answer_ok": true
+   },
+   {
+    "instr": "Search the books library for Shakespeare sonnets.",
+    "out": "TOOL: search_books( Shakespeare sonnets)",
+    "tool": "search_books",
+    "ok": true,
+    "answer": "Answer: A Life of William Shakespeare",
+    "answer_ok": true
+   },
+   {
+    "instr": "Which book covers the French Revolution? Search the books.",
+    "out": "TOOL: search_books(the French Revolver)",
+    "tool": "search_books",
+    "ok": true,
+    "answer": "Answer: The Brighton Boys in the RadioSer_code \u2014 r and the located in astonishment, who had by this time taken out his r",
+    "answer_ok": true
+   },
+   {
+    "instr": "search_books(Pride and Prejudice)",
+    "out": "TOOL: search_books(Pride and Prejudice)",
+    "tool": "search_books",
+    "ok": true,
+    "answer": "Answer: 13.1.3: Sy downs of Pride or Prejudice? \u2014 13.1.3: Sykays of Pride or Prejudice? Last up\u2014 Wells of Pride",
+    "answer_ok": true
+   }
+  ]
+ },
+ "general_qa": {
+  "call_ok": 3,
+  "n": 4,
+  "answer_ok": 3,
+  "details": [
+   {
+    "instr": "Ask the general Q&A: why is the sky blue",
+    "out": "TOOL: search_general_qa(how many",
+    "tool": null,
+    "ok": false,
+    "answer": "Answer: (untitled) \u2014 instruction: At sunrise, the [_syllabies actually up in the sunrise, then at sunrise the sun c",
+    "answer_ok": true
+   },
+   {
+    "instr": "Search general questions for how do vaccines work.",
+    "out": "TOOL: search_general_qa(how do v commandines work)",
+    "tool": "search_general_qa",
+    "ok": true
+   },
+   {
+    "instr": "What do people say about intermittent fasting? Search the Q&A.",
+    "out": "TOOL: search_general_qa( intermittent_general_qa)",
+    "tool": "search_general_qa",
+    "ok": true,
+    "answer": "Answer: what was the composition of the_s which was the composition of the_s",
+    "answer_ok": true
+   },
+   {
+    "instr": "search_general_qa(sleep and memory)",
+    "out": "TOOL: search_general_qa(syn and memory)",
+    "tool": "search_general_qa",
+    "ok": true,
+    "answer": "Answer: (untitled) \u2014 instruction: **idio[syncrasy** [id-ee-uh-_s-_s-k_s-k_s-k_s-k",
+    "answer_ok": true
+   }
+  ]
+ },
+ "overall": {
+  "tool_call_ok": 17,
+  "n": 20,
+  "acc": 0.85
+ }
+}

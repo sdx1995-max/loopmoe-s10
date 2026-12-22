@@ -1,0 +1,125 @@
+{
+ "label": "tools_before_calc",
+ "checkpoint": "checkpoints\\s10_ntk_tools\\latest.pt",
+ "logic_mod": {
+  "ok": 8,
+  "n": 15,
+  "acc": 0.5333333333333333,
+  "tool_calls": 0,
+  "fails": [
+   {
+    "instr": "What is the remainder when 142 is divided by 11?",
+    "gold": "10",
+    "pred": "9",
+    "tools": [],
+    "final": "Find the largest multiple of 11 that is at most 142: 11 \u00d7 13 = 143.\nSubtract: 142 - 143 = 9.\n#### 9"
+   },
+   {
+    "instr": "What is the remainder when 4493 is divided by 37?",
+    "gold": "16",
+    "pred": "6",
+    "tools": [],
+    "final": "Find the largest multiple of 37 that is at most 4493: 37 \u00d7 111 = 4497.\nSubtract: 4493 - 4497 = 6.\n#### 6"
+   },
+   {
+    "instr": "What is the remainder when 1420 is divided by 9?",
+    "gold": "7",
+    "pred": "0",
+    "tools": [],
+    "final": "Find the largest multiple of 9 that is at most 1420: 9 \u00d7 1420 = 1420.\nSubtract: 1420 - 1420 = 0.\n#### 0"
+   },
+   {
+    "instr": "What is the remainder when 1678 is divided by 14?",
+    "gold": "12",
+    "pred": "14",
+    "tools": [],
+    "final": "Find the largest multiple of 14 that is at most 1678: 14 \u00d7 131 = 1674.\nSubtract: 1678 - 1674 = 14.\n#### 14"
+   },
+   {
+    "instr": "What is the remainder when 51 is divided by 4?",
+    "gold": "3",
+    "pred": "1",
+    "tools": [],
+    "final": "Find the largest multiple of 4 that is at most 51: 4 \u00d7 10 = 40.\nSubtract: 51 - 40 = 1.\n#### 1"
+   }
+  ]
+ },
+ "logic_bool": {
+  "ok": 12,
+  "n": 15,
+  "acc": 0.8,
+  "tool_calls": 0,
+  "fails": [
+   {
+    "instr": "Evaluate the Boolean expression C when A = 1, B = 0, C = 1.",
+    "gold": "1",
+    "pred": "0",
+    "tools": [],
+    "final": "#### 0"
+   },
+   {
+    "instr": "Evaluate the Boolean expression (A ^ ((A & B) & (C & B))) when A = 1, B = 1, C = 0.",
+    "gold": "1",
+    "pred": "0",
+    "tools": [],
+    "final": "(A & B) = 1\n(C & B) = 0\n((A & B) & (C & B)) = 0\n#### 0"
+   },
+   {
+    "instr": "Evaluate the Boolean expression ((A | B) ^ A) when A = 0, B = 1.",
+    "gold": "1",
+    "pred": "0",
+    "tools": [],
+    "final": "(A | B) = 1\n((A | B) ^ A) = 0\n#### 0"
+   }
+  ]
+ },
+ "logic_truth": {
+  "ok": 3,
+  "n": 15,
+  "acc": 0.2,
+  "tool_calls": 0,
+  "fails": [
+   {
+    "instr": "Make a truth table for F = (~A ^ (B ^ A)) with variables A, B, C. Use rows in the order 000, 001, 010, 011, ... with 1 = true and 0 = false,",
+    "gold": "11001100",
+    "pred": "10101010",
+    "tools": [],
+    "final": "F = (~A ^ (B ^ A))\nEvaluate F for every row:\n000 -> 1\n001 -> 0\n010 -> 1\n011 -> 0\n100 -> 1\n101 -> 0\n110 -> 1\n111 -> 0\nAnswer: 10101010"
+   },
+   {
+    "instr": "Make a truth table for F = (((D | C) & (A ^ C)) ^ ((B ^ C) ^ (D ^ B))) with variables A, B, C, D. Use rows in the order 0000, 0001, 0010, 00",
+    "gold": "0101010100100010",
+    "pred": "0000101000001010",
+    "tools": [],
+    "final": "F = (((D | C) & (A ^ C)) ^ ((B ^ C) ^ (D ^ B)))\nEvaluate F for every row:\n0000 -> 0\n0001 -> 0\n0010 -> 0\n0011 -> 0\n0100 -> 1\n0101 -> 0\n0110 -"
+   },
+   {
+    "instr": "Make a truth table for F = ((~C | (B ^ B)) | ((D & B) & (A ^ B))) with variables A, B, C, D. Use rows in the order 0000, 0001, 0010, 0011, .",
+    "gold": "1100110111001100",
+    "pred": "1111111111111111",
+    "tools": [],
+    "final": "F = ((~C | (B ^ B)) | ((D & B) & (A ^ B)))\nEvaluate F for every row:\n0000 -> 1\n0001 -> 1\n0010 -> 1\n0011 -> 1\n0100 -> 1\n0101 -> 1\n0110 -> 1\n0"
+   },
+   {
+    "instr": "Make a truth table for F = B with variables A, B. Use rows in the order 00, 01, 10, 11, ... with 1 = true and 0 = false, and give the output",
+    "gold": "0101",
+    "pred": "0001",
+    "tools": [],
+    "final": "F = B\nEvaluate F for every row:\n00 -> 0\n01 -> 1\n10 -> 0\n11 -> 1\nAnswer: 0001"
+   },
+   {
+    "instr": "Make a truth table for F = ((A | C) ^ (B | A)) with variables A, B, C. Use rows in the order 000, 001, 010, 011, ... with 1 = true and 0 = f",
+    "gold": "01100000",
+    "pred": "00110011",
+    "tools": [],
+    "final": "F = ((A | C) ^ (B | A))\nEvaluate F for every row:\n000 -> 0\n001 -> 0\n010 -> 1\n011 -> 1\n100 -> 0\n101 -> 0\n110 -> 1\n111 -> 1\nAnswer: 00110011"
+   }
+  ]
+ },
+ "overall": {
+  "ok": 23,
+  "n": 45,
+  "acc": 0.5111111111111111,
+  "tool_calls": 0
+ }
+}

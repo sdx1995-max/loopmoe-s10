@@ -1,0 +1,86 @@
+{
+ "label": "lora_runpy_v2",
+ "checkpoint": "checkpoints\\s10_ntk_tools_la_lora_v2\\latest.pt",
+ "logic_knights": {
+  "ok": 3,
+  "n": 12,
+  "acc": 0.25,
+  "tool_calls": 12,
+  "fails": [
+   {
+    "instr": "On an island, knights always tell the truth and knaves always lie. Alice says: \"Alice and Leo are th",
+    "gold": "Alice is a knave; Leo is a knight; Olga is a knave.",
+    "pred": "ateror:\u00d7 => and olga => 'olga",
+    "tools": [
+     "RUN_PY:solve_knights([\"Alice\",\"Leo\"], ['Alice says: \"Alice and Leo are the sa -> ERROR: KeyError: 'Olga'"
+    ],
+    "final": "Answer:ateROR:\u00d7 => and Olga => 'Olga'"
+   },
+   {
+    "instr": "On an island, knights always tell the truth and knaves always lie. Kira says: \"Cara and Kira are the",
+    "gold": "Kira is a knave; Noah is a knight; Cara is a knight.",
+    "pred": "ateror:\u00d7 = 'cara",
+    "tools": [
+     "RUN_PY:solve_knights([\"Kira\",\"Noah\"], ['Kira says: \"Cara and Kira are the sam -> ERROR: KeyError: 'Cara'"
+    ],
+    "final": "Answer:ateROR:\u00d7 = 'Cara'"
+   },
+   {
+    "instr": "On an island, knights always tell the truth and knaves always lie. Mia says: \"Mia and Ivy are the sa",
+    "gold": "Mia is a knight; Ivy is a knight.",
+    "pred": "error: keynot: key not: key not: key not: key not: key not: key not: key not: ke",
+    "tools": [
+     "RUN_PY:solve_knights([\"Mia\"], ['Mia says: \"Mia and Ivy are the same type.\"',' -> ERROR: KeyError: 'Ivy'"
+    ],
+    "final": "Answer: ERROR: keynot: key not: key not: key not: key not: key not: key not: key not: key not: key n"
+   }
+  ]
+ },
+ "py_output": {
+  "ok": 10,
+  "n": 10,
+  "acc": 1.0,
+  "tool_calls": 10,
+  "fails": []
+ },
+ "error_recovery": {
+  "ok": 1,
+  "n": 8,
+  "acc": 0.125,
+  "tool_calls": 16,
+  "fails": [
+   {
+    "q": "Compute the sum of squares from 1 to 18.",
+    "gold": "2109",
+    "pred": "1785",
+    "tools": [
+     "print(sum(x*x for x in range(1, 18)) -> ERROR: SyntaxError: '(' was never closed",
+     "print(sum(x*x for x in range(1, 18))) -> 1785"
+    ]
+   },
+   {
+    "q": "Compute the sum of squares from 1 to 8.",
+    "gold": "204",
+    "pred": "140",
+    "tools": [
+     "print(sum(x*x for x in range(1, 8)) -> ERROR: SyntaxError: '(' was never closed",
+     "print(sum(x*x for x in range(1, 8))) -> 140"
+    ]
+   },
+   {
+    "q": "Compute the sum of squares from 1 to 24.",
+    "gold": "4900",
+    "pred": "4324",
+    "tools": [
+     "print(sum(x*x for x in range(1, 24)) -> ERROR: SyntaxError: '(' was never closed",
+     "print(sum(x*x for x in range(1, 24))) -> 4324"
+    ]
+   }
+  ]
+ },
+ "overall": {
+  "ok": 14,
+  "n": 30,
+  "acc": 0.4666666666666667
+ }
+}

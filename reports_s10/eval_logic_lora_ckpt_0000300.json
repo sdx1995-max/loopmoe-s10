@@ -1,0 +1,173 @@
+{
+ "label": "ckpt_0000300.pt",
+ "checkpoint": "checkpoints\\s10_ntk_tools_la_lora\\ckpt_0000300.pt",
+ "logic_mod": {
+  "ok": 15,
+  "n": 15,
+  "acc": 1.0,
+  "tool_calls": 15,
+  "fails": []
+ },
+ "logic_bool": {
+  "ok": 10,
+  "n": 15,
+  "acc": 0.6666666666666666,
+  "tool_calls": 15,
+  "fails": [
+   {
+    "instr": "Evaluate the Boolean expression (A ^ ((A & B) & (C & B))) when A = 1, B = 1, C = 0.",
+    "gold": "1",
+    "pred": "error:error:error:error:error:error:error:error:error:error:",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "bool: A=1,B=1,C=0; (A ^ ((A & B) & (C & B))",
+      "observation": "ERROR: unexpected end of boolean expression",
+      "source": "model"
+     }
+    ],
+    "final": "Answer:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:"
+   },
+   {
+    "instr": "Evaluate the Boolean expression ((~B & (C | B)) ^ (B & (C | A))) when A = 1, B = 0, C = 0.",
+    "gold": "0",
+    "pred": "error:error:error:error:error:error:error:error:error:error:",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "bool: A=1,B=0,C=0; ((~B & (C | B)) ^ (B & (C | A)",
+      "observation": "ERROR: unexpected end of boolean expression",
+      "source": "model"
+     }
+    ],
+    "final": "Answer:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:"
+   },
+   {
+    "instr": "Evaluate the Boolean expression ((B ^ C) | ((C & C) ^ B)) when A = 1, B = 0, C = 0.",
+    "gold": "0",
+    "pred": "error:error:error:error:error:error:error:error:error:error:",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "bool: A=1,B=0,C=0; ((B ^ C) | ((C & C) ^ B)",
+      "observation": "ERROR: unexpected end of boolean expression",
+      "source": "model"
+     }
+    ],
+    "final": "Answer:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:"
+   },
+   {
+    "instr": "Evaluate the Boolean expression ((B ^ C) | (A | A)) when A = 0, B = 1, C = 1.",
+    "gold": "0",
+    "pred": "error:error:error:error:error:error:error:error:error:error:",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "bool: A=0,B=1,C=1; ((B ^ C) | (A | A)))",
+      "observation": "ERROR: unexpected token ')'",
+      "source": "model"
+     }
+    ],
+    "final": "Answer:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:"
+   },
+   {
+    "instr": "Evaluate the Boolean expression (((A & A) | ~C) & ((C & A) & B)) when A = 0, B = 1, C = 1.",
+    "gold": "0",
+    "pred": "error:error:error:error:error:error:error:error:error:error:",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "bool: A=0,B=1,C=1; (((A & A) | ~C) & ((C & A) & B)",
+      "observation": "ERROR: unexpected end of boolean expression",
+      "source": "model"
+     }
+    ],
+    "final": "Answer:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:"
+   }
+  ]
+ },
+ "logic_truth": {
+  "ok": 10,
+  "n": 15,
+  "acc": 0.6666666666666666,
+  "tool_calls": 15,
+  "fails": [
+   {
+    "instr": "Make a truth table for F = (((D | C) & (A ^ C)) ^ ((B ^ C) ^ (D ^ B))) with variables A, B, C, D. Use rows in the order 0000, 0001, 0010, 00",
+    "gold": "0101010100100010",
+    "pred": "error:error:error:error:error:error:error:error:error:error:",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "table: A, B, C, D; (((D | C) & (A ^ C)) ^ ((B ^ C) ^ (D ^ B))",
+      "observation": "ERROR: unexpected end of boolean expression",
+      "source": "model"
+     }
+    ],
+    "final": "Answer:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:"
+   },
+   {
+    "instr": "Make a truth table for F = ((~C | (B ^ B)) | ((D & B) & (A ^ B))) with variables A, B, C, D. Use rows in the order 0000, 0001, 0010, 0011, .",
+    "gold": "1100110111001100",
+    "pred": "error:error:error:error:error:error:error:error:error:error:",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "table: A, B, C, D; ((~C | (B ^ B)) | ((D & B) & (A ^ B))",
+      "observation": "ERROR: unexpected end of boolean expression",
+      "source": "model"
+     }
+    ],
+    "final": "Answer:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:"
+   },
+   {
+    "instr": "Make a truth table for F = (((D | B) & (A ^ A)) ^ ((C | C) ^ (D & B))) with variables A, B, C, D. Use rows in the order 0000, 0001, 0010, 00",
+    "gold": "0011011000110110",
+    "pred": "error:error:error:error:error:error:error:error:error:error:",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "table: A, B, C, D; (((D | B) & (A ^ A)) ^ ((C | C) ^ (D & B))",
+      "observation": "ERROR: unexpected end of boolean expression",
+      "source": "model"
+     }
+    ],
+    "final": "Answer:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:"
+   },
+   {
+    "instr": "Make a truth table for F = ((C | C) & ((A & D) ^ D)) with variables A, B, C, D. Use rows in the order 0000, 0001, 0010, 0011, ... with 1 = t",
+    "gold": "0001000100000000",
+    "pred": "10001",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "table: A, B, C, D; ((C | C) & ((A & D)))",
+      "observation": "0000000000010001",
+      "source": "model"
+     }
+    ],
+    "final": "Answer: 0000000000000100"
+   },
+   {
+    "instr": "Make a truth table for F = (((B | B) ^ C) ^ (~B & D)) with variables A, B, C, D. Use rows in the order 0000, 0001, 0010, 0011, ... with 1 = ",
+    "gold": "0110110001101100",
+    "pred": "error:error:error:error:error:error:error:error:error:error:",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "table: A, B, C, D; (((B | B) ^ C) ^ (~B & D)))",
+      "observation": "ERROR: unexpected token ')'",
+      "source": "model"
+     }
+    ],
+    "final": "Answer:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:eRROR:"
+   }
+  ]
+ },
+ "overall": {
+  "ok": 35,
+  "n": 45,
+  "acc": 0.7777777777777778,
+  "tool_calls": 45
+ }
+}

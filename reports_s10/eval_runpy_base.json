@@ -1,0 +1,96 @@
+{
+ "label": "base_none",
+ "checkpoint": "checkpoints\\s10_ntk_tools_la_lora_final\\latest.pt",
+ "logic_knights": {
+  "ok": 4,
+  "n": 12,
+  "acc": 0.3333333333333333,
+  "tool_calls": 0,
+  "fails": [
+   {
+    "instr": "On an island, knights always tell the truth and knaves always lie. Alice says: \"Alice and Leo are th",
+    "gold": "Alice is a knave; Leo is a knight; Olga is a knave.",
+    "pred": "- alice=k, leo=n, olga=n: alice=k says true (ok); leo=n says",
+    "tools": [],
+    "final": "Let K = knight (truthful) and N = knave (always lies).\nAlice says: \"Alice and Leo are the same type."
+   },
+   {
+    "instr": "On an island, knights always tell the truth and knaves always lie. Kira says: \"Cara and Kira are the",
+    "gold": "Kira is a knave; Noah is a knight; Cara is a knight.",
+    "pred": "- kira=k, noah=n, cara=n: kira=k says true (ok); noah",
+    "tools": [],
+    "final": "Let K = knight (truthful) and N = knave (always lies).\nKira says: \"Cara and Kira are the same type.\""
+   },
+   {
+    "instr": "On an island, knights always tell the truth and knaves always lie. Dan says: \"Olga is a knave.\" Olga",
+    "gold": "Dan is a knight; Olga is a knave; Leo is a knave.",
+    "pred": "- dan=k, olga=n, leo=n: dan=k says true (ok); olga",
+    "tools": [],
+    "final": "Let K = knight (truthful) and N = knave (always lies).\nDan says: \"Olga is a knave.\"\nOlga says: \"Dan "
+   }
+  ]
+ },
+ "py_output": {
+  "ok": 0,
+  "n": 10,
+  "acc": 0.0,
+  "tool_calls": 0,
+  "fails": [
+   {
+    "instr": "What is the output of this Python program? ```python x = [i*i for i in range(4)]",
+    "gold": "14",
+    "pred": "the range(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,",
+    "tools": []
+   },
+   {
+    "instr": "What is the output of this Python program? ```python x = [i*i for i in range(7)]",
+    "gold": "91",
+    "pred": "28",
+    "tools": []
+   },
+   {
+    "instr": "What is the output of this Python program? ```python x = [i*i for i in range(11)",
+    "gold": "385",
+    "pred": "35",
+    "tools": []
+   }
+  ]
+ },
+ "error_recovery": {
+  "ok": 0,
+  "n": 8,
+  "acc": 0.0,
+  "tool_calls": 8,
+  "fails": [
+   {
+    "q": "Compute the sum of squares from 1 to 26.",
+    "gold": "6201",
+    "pred": "noings found for '26'. k children's topics may:absolute zero",
+    "tools": [
+     "26 -> No entry found for '26'. Known topics in"
+    ]
+   },
+   {
+    "q": "Compute the sum of squares from 1 to 18.",
+    "gold": "2109",
+    "pred": "6. [arxiv_abstracts] pismis 18 is a moderate (mar 18)",
+    "tools": [
+     "18 -> 1. [pubmed_abstracts] Interleukin-18 fro"
+    ]
+   },
+   {
+    "q": "Compute the sum of squares from 1 to 8.",
+    "gold": "204",
+    "pred": "noings found for '8'. k children's topics may:absolute zero,",
+    "tools": [
+     "8 -> No entry found for '8'. Known topics inc"
+    ]
+   }
+  ]
+ },
+ "overall": {
+  "ok": 4,
+  "n": 30,
+  "acc": 0.13333333333333333
+ }
+}

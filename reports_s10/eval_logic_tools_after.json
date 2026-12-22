@@ -1,0 +1,75 @@
+{
+ "label": "tools_logic_sft",
+ "checkpoint": "checkpoints\\s10_ntk_tools_logic\\latest.pt",
+ "logic_mod": {
+  "ok": 15,
+  "n": 15,
+  "acc": 1.0,
+  "tool_calls": 15,
+  "fails": []
+ },
+ "logic_bool": {
+  "ok": 14,
+  "n": 15,
+  "acc": 0.9333333333333333,
+  "tool_calls": 15,
+  "fails": [
+   {
+    "instr": "Evaluate the Boolean expression ((B ^ C) | ((C & C) ^ B)) when A = 1, B = 0, C = 0.",
+    "gold": "0",
+    "pred": "110",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "bool: A=1,B=0,C=0; ((B ^ C) | ((C & C) ^ B)",
+      "observation": "ERROR: unexpected end of boolean expression",
+      "source": "model"
+     }
+    ],
+    "final": "Answer: 110"
+   }
+  ]
+ },
+ "logic_truth": {
+  "ok": 13,
+  "n": 15,
+  "acc": 0.8666666666666667,
+  "tool_calls": 15,
+  "fails": [
+   {
+    "instr": "Make a truth table for F = (~B | C) with variables A, B, C. Use rows in the order 000, 001, 010, 011, ... with 1 = true and 0 = false, and g",
+    "gold": "11011101",
+    "pred": "01010101",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "table: A, B, C; C",
+      "observation": "01010101",
+      "source": "model"
+     }
+    ],
+    "final": "Answer: 01010101"
+   },
+   {
+    "instr": "Make a truth table for F = ((C | C) & ((A & D) ^ D)) with variables A, B, C, D. Use rows in the order 0000, 0001, 0010, 0011, ... with 1 = t",
+    "gold": "0001000100000000",
+    "pred": "0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 ",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "table: A, B, C, D; ((C | C) & ((A & D) ^ D)",
+      "observation": "ERROR: unexpected end of boolean expression",
+      "source": "model"
+     }
+    ],
+    "final": "Answer: 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0"
+   }
+  ]
+ },
+ "overall": {
+  "ok": 42,
+  "n": 45,
+  "acc": 0.9333333333333333,
+  "tool_calls": 45
+ }
+}

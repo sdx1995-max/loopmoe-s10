@@ -1,0 +1,391 @@
+{
+  "label": "st2_e3_s0000250",
+  "time_utc": "2026-12-20T16:05:34+00:00",
+  "args": {
+    "tokenizer": "F:\\ai apo arxh\\data\\tokenizer.json",
+    "checkpoint": "checkpoints\\s10_st2_e3\\ckpt_0000250.pt",
+    "label": "st2_e3_s0000250",
+    "use_raw": false,
+    "n_loops": null,
+    "tasks_per_bucket": 24,
+    "seed": 90210,
+    "domains": "",
+    "max_new": 512,
+    "batch_size": 24,
+    "loop_ablation": false,
+    "no_synthetic": false,
+    "gsm8k_limit": 0,
+    "gsm8k_max_new": 300,
+    "gsm8k_batch": 8,
+    "gsm8k_file": "F:\\ai apo arxh\\downloads\\gsm8k\\test.parquet",
+    "gsm8k_sc": 0,
+    "gsm8k_temperature": 0.7,
+    "gsm8k_top_p": 0.9,
+    "gsm8k_seed": 0,
+    "gsm8k_save_records": false,
+    "soup_ckpts": "",
+    "soup_weights": "",
+    "soup_raw": false,
+    "soup_out": null,
+    "out": "reports_s10\\eval_st2_e3_s0000250.json",
+    "device": "cuda"
+  },
+  "synthetic": {
+    "path": "checkpoints\\s10_st2_e3\\ckpt_0000250.pt",
+    "kind": "sft",
+    "step": 250,
+    "tokens_seen": 1772999,
+    "use_ema": true,
+    "n_loops": 3,
+    "params_total": 141583872,
+    "params_active": 22669722,
+    "seed": 90210,
+    "tasks_per_bucket": 24,
+    "elapsed_s": 116.67,
+    "synthetic": {
+      "overall": {
+        "correct": 311,
+        "total": 360,
+        "acc": 0.8638888888888889
+      },
+      "domains": {
+        "english": {
+          "easy": {
+            "correct": 24,
+            "total": 24,
+            "acc": 1.0
+          },
+          "medium": {
+            "correct": 24,
+            "total": 24,
+            "acc": 1.0
+          },
+          "hard": {
+            "correct": 24,
+            "total": 24,
+            "acc": 1.0
+          },
+          "overall": {
+            "correct": 72,
+            "total": 72,
+            "acc": 1.0
+          },
+          "by_category": {
+            "story_qa": 1.0
+          }
+        },
+        "code": {
+          "easy": {
+            "correct": 18,
+            "total": 24,
+            "acc": 0.75
+          },
+          "medium": {
+            "correct": 13,
+            "total": 24,
+            "acc": 0.5416666666666666
+          },
+          "hard": {
+            "correct": 15,
+            "total": 24,
+            "acc": 0.625
+          },
+          "overall": {
+            "correct": 46,
+            "total": 72,
+            "acc": 0.6388888888888888
+          },
+          "by_category": {
+            "code_output": 0.6388888888888888
+          }
+        },
+        "math": {
+          "easy": {
+            "correct": 24,
+            "total": 24,
+            "acc": 1.0
+          },
+          "medium": {
+            "correct": 23,
+            "total": 24,
+            "acc": 0.9583333333333334
+          },
+          "hard": {
+            "correct": 21,
+            "total": 24,
+            "acc": 0.875
+          },
+          "overall": {
+            "correct": 68,
+            "total": 72,
+            "acc": 0.9444444444444444
+          },
+          "by_category": {
+            "math_add": 1.0,
+            "math_div": 0.8,
+            "math_expr": 1.0,
+            "math_mul": 0.8888888888888888,
+            "math_sub": 0.9411764705882353,
+            "math_word": 1.0
+          }
+        },
+        "logic": {
+          "easy": {
+            "correct": 19,
+            "total": 24,
+            "acc": 0.7916666666666666
+          },
+          "medium": {
+            "correct": 18,
+            "total": 24,
+            "acc": 0.75
+          },
+          "hard": {
+            "correct": 17,
+            "total": 24,
+            "acc": 0.7083333333333334
+          },
+          "overall": {
+            "correct": 54,
+            "total": 72,
+            "acc": 0.75
+          },
+          "by_category": {
+            "logic_bool": 1.0,
+            "logic_gcd": 0.8,
+            "logic_knights": 0.6666666666666666,
+            "logic_mod": 0.6666666666666666,
+            "logic_order": 0.875,
+            "logic_prime": 1.0,
+            "logic_sequence": 0.8,
+            "logic_syllogism": 1.0,
+            "logic_truth": 0.18181818181818182
+          }
+        },
+        "instruct": {
+          "easy": {
+            "correct": 24,
+            "total": 24,
+            "acc": 1.0
+          },
+          "medium": {
+            "correct": 24,
+            "total": 24,
+            "acc": 1.0
+          },
+          "hard": {
+            "correct": 23,
+            "total": 24,
+            "acc": 0.9583333333333334
+          },
+          "overall": {
+            "correct": 71,
+            "total": 72,
+            "acc": 0.9861111111111112
+          },
+          "by_category": {
+            "instruct_case": 1.0,
+            "instruct_count": 1.0,
+            "instruct_grammar": 1.0,
+            "instruct_sentiment": 1.0,
+            "instruct_sort": 0.9090909090909091,
+            "instruct_transform": 1.0
+          }
+        }
+      }
+    },
+    "samples": {
+      "english": [
+        {
+          "bucket": "easy",
+          "category": "story_qa",
+          "gold": "17",
+          "pred": "17",
+          "correct": true,
+          "prompt": "### Instruction:\nRead the story and solve the problem.\n\nLily went to the zoo and collected 10 apples. Ivy helped and collected 9 more apples. On the way home they gave 2 apples to their neighbors.\n\nHow many apples do Lily and Ivy have left?",
+          "text": "Step 1: total collected = 10 + 9 = 19.\nStep 2: after giving away 2: 19 - 2 = 17.\n#### 17"
+        },
+        {
+          "bucket": "easy",
+          "category": "story_qa",
+          "gold": "7",
+          "pred": "7",
+          "correct": true,
+          "prompt": "### Instruction:\nRead the story and solve the problem.\n\nDan went to the beach and collected 7 pebbles. Eva helped and collected 9 more pebbles. On the way home they gave 9 pebbles to their neighbors.\n\nHow many pebbles do Dan and Eva have le",
+          "text": "Step 1: total collected = 7 + 9 = 16.\nStep 2: after giving away 9: 16 - 9 = 7.\n#### 7"
+        },
+        {
+          "bucket": "easy",
+          "category": "story_qa",
+          "gold": "4",
+          "pred": "4",
+          "correct": true,
+          "prompt": "### Instruction:\nRead the story and solve the problem.\n\nBen went to the park and collected 9 acorns. Hugo helped and collected 4 more acorns. On the way home they gave 9 acorns to their neighbors.\n\nHow many acorns do Ben and Hugo have left?",
+          "text": "Step 1: total collected = 9 + 4 = 13.\nStep 2: after giving away 9: 13 - 9 = 4.\n#### 4"
+        },
+        {
+          "bucket": "easy",
+          "category": "story_qa",
+          "gold": "anna went to the garden",
+          "pred": "anna went to the garden",
+          "correct": true,
+          "prompt": "### Instruction:\nRead the story and answer the question.\n\nOn Saturday, Anna went to the garden with her friend Leo. They saw a red hedgehog sitting beside a garden gate. Anna carried a basket with 14 flowers inside it, and she shared them w",
+          "text": "The story says Anna went to the garden.\nAnswer: Anna went to the garden."
+        }
+      ],
+      "code": [
+        {
+          "bucket": "easy",
+          "category": "code_output",
+          "gold": "120",
+          "pred": "120",
+          "correct": true,
+          "prompt": "### Instruction:\nWhat is the output of this C program?\n\n```c\n#include <stdio.h>\nlong long fact(int n) {\n    if (n <= 1) return 1;\n    return n * fact(n - 1);\n}\nint main() {\n    printf(\"%lld\\n\", fact(5));\n    return 0;\n}\n```\n\n### Response:\n",
+          "text": "Trace the program.\nfact(5) = 5 × fact(4) fact(4) = 4 × fact(3) fact(3) = 3 × fact(2) fact(2) = 2 × fact(1) fact(1) = 1 × fact(0) fact(1) = 1; multiplying gives 120.\nAnswer: 120"
+        },
+        {
+          "bucket": "easy",
+          "category": "code_output",
+          "gold": "106",
+          "pred": "106",
+          "correct": true,
+          "prompt": "### Instruction:\nWhat is the output of this C program?\n\n```c\n#include <stdio.h>\nint main() {\n    int x = 35;\n    for (int i = 0; i < 1; i++) {\n        if (x % 2 == 0) x = x / 2;\n        else x = 3 * x + 1;\n    }\n    printf(\"%d\\n\", x);\n    r",
+          "text": "Trace the program.\nIteration 1: x = 35 is odd: x = 3*x + 1 -> 106.\nAnswer: 106"
+        },
+        {
+          "bucket": "easy",
+          "category": "code_output",
+          "gold": "24",
+          "pred": "24",
+          "correct": true,
+          "prompt": "### Instruction:\nWhat is the output of this C program?\n\n```c\n#include <stdio.h>\nlong long fact(int n) {\n    if (n <= 1) return 1;\n    return n * fact(n - 1);\n}\nint main() {\n    printf(\"%lld\\n\", fact(4));\n    return 0;\n}\n```\n\n### Response:\n",
+          "text": "Trace the program.\nfact(4) = 4 × fact(3) fact(3) = 3 × fact(2) fact(2) = 2 × fact(1) fact(1) = 1 × fact(0) fact(1) = 1; multiplying gives 24.\nAnswer: 24"
+        },
+        {
+          "bucket": "easy",
+          "category": "code_output",
+          "gold": "28",
+          "pred": "30",
+          "correct": false,
+          "prompt": "### Instruction:\nWhat is the output of this C program?\n\n```c\n#include <stdio.h>\nint main() {\n    int a[] = {15, 6, 7};\n    int *p = a;\n    int s = 0;\n    for (int i = 0; i < 3; i++) {\n        s += *(p + i);\n    }\n    printf(\"%d\\n\", s);\n    ",
+          "text": "Trace the program.\np points to a[0]; *(p + i) is a[i]: 15 + 6 + 7 = 30.\nAnswer: 30"
+        }
+      ],
+      "math": [
+        {
+          "bucket": "easy",
+          "category": "math_expr",
+          "gold": "37",
+          "pred": "37",
+          "correct": true,
+          "prompt": "### Instruction:\nEvaluate 17 + 4 × 5.\n\n### Response:\n",
+          "text": "Step 1: Multiply first: 4 × 5 = 20.\nStep 2: Add: 17 + 20 = 37.\n#### 37"
+        },
+        {
+          "bucket": "easy",
+          "category": "math_sub",
+          "gold": "1",
+          "pred": "1",
+          "correct": true,
+          "prompt": "### Instruction:\nCompute 87 - 86. Show each column step by step.\n\n### Response:\n",
+          "text": "Step 1 (ones): 7 - 6 = 1.\nStep 2 (tens): 8 - 8 = 0.\n#### 1"
+        },
+        {
+          "bucket": "easy",
+          "category": "math_expr",
+          "gold": "97",
+          "pred": "97",
+          "correct": true,
+          "prompt": "### Instruction:\nEvaluate 16 + 9 × 9.\n\n### Response:\n",
+          "text": "Step 1: Multiply first: 9 × 9 = 81.\nStep 2: Add: 16 + 81 = 97.\n#### 97"
+        },
+        {
+          "bucket": "easy",
+          "category": "math_sub",
+          "gold": "15",
+          "pred": "15",
+          "correct": true,
+          "prompt": "### Instruction:\nCompute 27 - 12. Show each column step by step.\n\n### Response:\n",
+          "text": "Step 1 (ones): 7 - 2 = 5.\nStep 2 (tens): 2 - 1 = 1.\n#### 15"
+        }
+      ],
+      "logic": [
+        {
+          "bucket": "easy",
+          "category": "logic_order",
+          "gold": "grace, alice, olga",
+          "pred": "grace, alice, olga",
+          "correct": true,
+          "prompt": "### Instruction:\nAlice is taller than Olga. Grace is taller than Alice. List the people from shortest to tallest, separated by commas.\n\n### Response:\n",
+          "text": "Read each 'taller than' link.\nBuild the chain from shortest to tallest: Grace < Alice < Olga (where X < Y means X is shorter).\nFrom shortest to tallest: Grace, Alice, Olga.\nAnswer: Grace, Alice, Olga"
+        },
+        {
+          "bucket": "easy",
+          "category": "logic_gcd",
+          "gold": "1",
+          "pred": "1",
+          "correct": true,
+          "prompt": "### Instruction:\nFind the greatest common divisor of 17 and 38.\n\n### Response:\n",
+          "text": "Use the Euclidean algorithm for gcd(38, 17).\n38 = 17 × 2 + 2\n17 = 2 × 8 + 1\n2 = 1 × 2 + 0\nThe last nonzero remainder is 1.\n#### 1"
+        },
+        {
+          "bucket": "easy",
+          "category": "logic_order",
+          "gold": "ivy",
+          "pred": "ivy",
+          "correct": true,
+          "prompt": "### Instruction:\nEve is taller than Ivy. Olga is taller than Eve. Who is the tallest?\n\n### Response:\n",
+          "text": "Read each 'taller than' link.\nBuild the chain from shortest to tallest: Olga < Eve < Ivy (where X < Y means X is shorter).\nThe tallest is Ivy.\nAnswer: Ivy"
+        },
+        {
+          "bucket": "easy",
+          "category": "logic_prime",
+          "gold": "prime",
+          "pred": "prime",
+          "correct": true,
+          "prompt": "### Instruction:\nIs the number 43 prime or composite? Show which divisors you test.\n\n### Response:\n",
+          "text": "Check whether 43 is prime. Test primes up to sqrt(43) ≈ 6.\n43 ÷ 2 = 21 remainder 1.\n43 ÷ 3 = 14 remainder 1.\n43 ÷ 5 = 8 remainder 3.\nNo prime up to 6 divides 43, so 43 is prime.\nAnswer: prime"
+        }
+      ],
+      "instruct": [
+        {
+          "bucket": "easy",
+          "category": "instruct_grammar",
+          "gold": "i have a red ball",
+          "pred": "i have a red ball",
+          "correct": true,
+          "prompt": "### Instruction:\nCorrect the grammar in this sentence: \"i has a red ball.\"\n\n### Response:\n",
+          "text": "Corrected sentence: I have a red ball.\nAnswer: I have a red ball."
+        },
+        {
+          "bucket": "easy",
+          "category": "instruct_transform",
+          "gold": "ball soft the chases eva",
+          "pred": "ball soft the chases eva",
+          "correct": true,
+          "prompt": "### Instruction:\nReverse the order of the words in this sentence: \"Eva chases the soft ball\"\n\n### Response:\n",
+          "text": "ball soft the chases Eva"
+        },
+        {
+          "bucket": "easy",
+          "category": "instruct_count",
+          "gold": "7",
+          "pred": "7",
+          "correct": true,
+          "prompt": "### Instruction:\nHow many words are in this sentence: \"The clever dog watches the soft shell.\"?\n\n### Response:\n",
+          "text": "Count the space-separated words: 7.\n#### 7"
+        },
+        {
+          "bucket": "easy",
+          "category": "instruct_sort",
+          "gold": "nest, xylophone, zebra",
+          "pred": "nest, xylophone, zebra",
+          "correct": true,
+          "prompt": "### Instruction:\nPut these words in alphabetical order, separated by commas: zebra, nest, xylophone\n\n### Response:\n",
+          "text": "nest, xylophone, zebra"
+        }
+      ]
+    }
+  },
+  "total_elapsed_s": 116.7
+}

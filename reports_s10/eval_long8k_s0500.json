@@ -1,0 +1,391 @@
+{
+  "label": "long8k_s0500",
+  "time_utc": "2026-12-21T09:06:16+00:00",
+  "args": {
+    "tokenizer": "F:\\ai apo arxh\\data\\tokenizer.json",
+    "checkpoint": "checkpoints\\s10_long8k\\step_0500.pt",
+    "label": "long8k_s0500",
+    "use_raw": false,
+    "n_loops": null,
+    "tasks_per_bucket": 24,
+    "seed": 90210,
+    "domains": "",
+    "max_new": 512,
+    "batch_size": 24,
+    "loop_ablation": false,
+    "no_synthetic": false,
+    "gsm8k_limit": 0,
+    "gsm8k_max_new": 300,
+    "gsm8k_batch": 8,
+    "gsm8k_file": "F:\\ai apo arxh\\downloads\\gsm8k\\test.parquet",
+    "gsm8k_sc": 0,
+    "gsm8k_temperature": 0.7,
+    "gsm8k_top_p": 0.9,
+    "gsm8k_seed": 0,
+    "gsm8k_save_records": false,
+    "soup_ckpts": "",
+    "soup_weights": "",
+    "soup_raw": false,
+    "soup_out": null,
+    "out": "reports_s10\\eval_long8k_s0500.json",
+    "device": "cuda"
+  },
+  "synthetic": {
+    "path": "checkpoints\\s10_long8k\\step_0500.pt",
+    "kind": "longctx_yarn4t11",
+    "step": 500,
+    "tokens_seen": null,
+    "use_ema": false,
+    "n_loops": 3,
+    "params_total": 144729600,
+    "params_active": 22984294,
+    "seed": 90210,
+    "tasks_per_bucket": 24,
+    "elapsed_s": 927.28,
+    "synthetic": {
+      "overall": {
+        "correct": 9,
+        "total": 360,
+        "acc": 0.025
+      },
+      "domains": {
+        "english": {
+          "easy": {
+            "correct": 1,
+            "total": 24,
+            "acc": 0.041666666666666664
+          },
+          "medium": {
+            "correct": 1,
+            "total": 24,
+            "acc": 0.041666666666666664
+          },
+          "hard": {
+            "correct": 2,
+            "total": 24,
+            "acc": 0.08333333333333333
+          },
+          "overall": {
+            "correct": 4,
+            "total": 72,
+            "acc": 0.05555555555555555
+          },
+          "by_category": {
+            "story_qa": 0.05555555555555555
+          }
+        },
+        "code": {
+          "easy": {
+            "correct": 0,
+            "total": 24,
+            "acc": 0.0
+          },
+          "medium": {
+            "correct": 0,
+            "total": 24,
+            "acc": 0.0
+          },
+          "hard": {
+            "correct": 0,
+            "total": 24,
+            "acc": 0.0
+          },
+          "overall": {
+            "correct": 0,
+            "total": 72,
+            "acc": 0.0
+          },
+          "by_category": {
+            "code_output": 0.0
+          }
+        },
+        "math": {
+          "easy": {
+            "correct": 0,
+            "total": 24,
+            "acc": 0.0
+          },
+          "medium": {
+            "correct": 0,
+            "total": 24,
+            "acc": 0.0
+          },
+          "hard": {
+            "correct": 0,
+            "total": 24,
+            "acc": 0.0
+          },
+          "overall": {
+            "correct": 0,
+            "total": 72,
+            "acc": 0.0
+          },
+          "by_category": {
+            "math_add": 0.0,
+            "math_div": 0.0,
+            "math_expr": 0.0,
+            "math_mul": 0.0,
+            "math_sub": 0.0,
+            "math_word": 0.0
+          }
+        },
+        "logic": {
+          "easy": {
+            "correct": 0,
+            "total": 24,
+            "acc": 0.0
+          },
+          "medium": {
+            "correct": 2,
+            "total": 24,
+            "acc": 0.08333333333333333
+          },
+          "hard": {
+            "correct": 0,
+            "total": 24,
+            "acc": 0.0
+          },
+          "overall": {
+            "correct": 2,
+            "total": 72,
+            "acc": 0.027777777777777776
+          },
+          "by_category": {
+            "logic_bool": 0.4,
+            "logic_gcd": 0.0,
+            "logic_knights": 0.0,
+            "logic_mod": 0.0,
+            "logic_order": 0.0,
+            "logic_prime": 0.0,
+            "logic_sequence": 0.0,
+            "logic_syllogism": 0.0,
+            "logic_truth": 0.0
+          }
+        },
+        "instruct": {
+          "easy": {
+            "correct": 1,
+            "total": 24,
+            "acc": 0.041666666666666664
+          },
+          "medium": {
+            "correct": 2,
+            "total": 24,
+            "acc": 0.08333333333333333
+          },
+          "hard": {
+            "correct": 0,
+            "total": 24,
+            "acc": 0.0
+          },
+          "overall": {
+            "correct": 3,
+            "total": 72,
+            "acc": 0.041666666666666664
+          },
+          "by_category": {
+            "instruct_case": 0.14285714285714285,
+            "instruct_count": 0.0,
+            "instruct_grammar": 0.0,
+            "instruct_sentiment": 0.0,
+            "instruct_sort": 0.09090909090909091,
+            "instruct_transform": 0.0
+          }
+        }
+      }
+    },
+    "samples": {
+      "english": [
+        {
+          "bucket": "easy",
+          "category": "story_qa",
+          "gold": "17",
+          "pred": "4 (1& 0) 11 0 (0) 111 1 0 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+          "correct": false,
+          "prompt": "### Instruction:\nRead the story and solve the problem.\n\nLily went to the zoo and collected 10 apples. Ivy helped and collected 9 more apples. On the way home they gave 2 apples to their neighbors.\n\nHow many apples do Lily and Ivy have left?",
+          "text": "Step 1: Step 1: 1 × 1 = 1 (1 & 1)\nStep 2 - (1 & 0) = 1 0 - 1  0    \n2 & \n3:     (1& 0) \n\n3:   (1& 0) 1 = 0 0 -1 1 1     0  \n3: \n4 (1& 0) 11 0 (0) 111 1 0 11111111111111111111111111111111111111111111111111111111111111111111111111111111111111"
+        },
+        {
+          "bucket": "easy",
+          "category": "story_qa",
+          "gold": "7",
+          "pred": "step (111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+          "correct": false,
+          "prompt": "### Instruction:\nRead the story and solve the problem.\n\nDan went to the beach and collected 7 pebbles. Eva helped and collected 9 more pebbles. On the way home they gave 9 pebbles to their neighbors.\n\nHow many pebbles do Dan and Eva have le",
+          "text": "Dan and Dany + Dany = + Dany + pebbles.\n\n\nStep 1: Dany = + pebbles. + pebbles.\n\n\nStep 2: Dany = + pebbles.\n\n\nStep 3: = (1 + pebbles. + pebbles.\n\n\nStep 3: = (1 +.5)\n\n\n\nStep 3: = (1 +.5)\n\n\n\nStep 4 = (1 +.5)\n\n\n\nStep 4 = (1 +.5)\n\n\n\nStep 4 = (1 "
+        },
+        {
+          "bucket": "easy",
+          "category": "story_qa",
+          "gold": "4",
+          "pred": "* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * ",
+          "correct": false,
+          "prompt": "### Instruction:\nRead the story and solve the problem.\n\nBen went to the park and collected 9 acorns. Hugo helped and collected 4 more acorns. On the way home they gave 9 acorns to their neighbors.\n\nHow many acorns do Ben and Hugo have left?",
+          "text": "Step 1:\nStep 1:\nStep 1: 1\nStep * = 1 * \nStep * \n* = * \n * * + \n * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * "
+        },
+        {
+          "bucket": "easy",
+          "category": "story_qa",
+          "gold": "anna went to the garden",
+          "pred": "anna went to the garden with a friendly dog",
+          "correct": false,
+          "prompt": "### Instruction:\nRead the story and answer the question.\n\nOn Saturday, Anna went to the garden with her friend Leo. They saw a red hedgehog sitting beside a garden gate. Anna carried a basket with 14 flowers inside it, and she shared them w",
+          "text": "Answer: Anna went to the garden with a friendly dog."
+        }
+      ],
+      "code": [
+        {
+          "bucket": "easy",
+          "category": "code_output",
+          "gold": "120",
+          "pred": "printf(\" %lf\\n\", fact(n \" %s\", n \" + i + \" \" + i + \" + i + \" + i + \" + i + \" + i + \" + i + \" + i + \" i + \" i+ + \" i + + i + \" i + + \" i + + \" i + + \" i+ + \" i+ + \" i+ + \" i+ + \" i+ + \" i+ + \" i+ + \" i+ + \" i+ + \" i+ + \" i+ + \" i+ + \" i+ + \"",
+          "correct": false,
+          "prompt": "### Instruction:\nWhat is the output of this C program?\n\n```c\n#include <stdio.h>\nlong long fact(int n) {\n    if (n <= 1) return 1;\n    return n * fact(n - 1);\n}\nint main() {\n    printf(\"%lld\\n\", fact(5));\n    return 0;\n}\n```\n\n### Response:\n",
+          "text": "\n```c\nint main() {\n    int n = 0;\n    for (int i = 0; i < n; i++) {\n        if (n *n & == 0) {\n            printf(\" %lf\\n\", fact(n \" %s\", n \" + i + \" \" + i + \" + i + \" + i + \" + i + \" + i + \" + i + \" + i + \" i + \" i+ + \" i + + i + \" i + + \""
+        },
+        {
+          "bucket": "easy",
+          "category": "code_output",
+          "gold": "106",
+          "pred": "x = 0; x = x ; x = x ; x x = x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x",
+          "correct": false,
+          "prompt": "### Instruction:\nWhat is the output of this C program?\n\n```c\n#include <stdio.h>\nint main() {\n    int x = 35;\n    for (int i = 0; i < 1; i++) {\n        if (x % 2 == 0) x = x / 2;\n        else x = 3 * x + 1;\n    }\n    printf(\"%d\\n\", x);\n    r",
+          "text": "\n```c\n```c\nint x =3;\nint x = 0;\nint x = ;\nx \nint x = ;\nx \nx = ;\nx \nx = 0;\nx \nx = 0;\nx \nx = 0;\nx \nx = 0;\nx \nx = 0;\nx \nx = 0;\nx \nx = 0; x \nx = 0; x \nx = 0; x = x ; x = x ; x  x = x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x x x x x x "
+        },
+        {
+          "bucket": "easy",
+          "category": "code_output",
+          "gold": "24",
+          "pred": "i + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + ",
+          "correct": false,
+          "prompt": "### Instruction:\nWhat is the output of this C program?\n\n```c\n#include <stdio.h>\nlong long fact(int n) {\n    if (n <= 1) return 1;\n    return n * fact(n - 1);\n}\nint main() {\n    printf(\"%lld\\n\", fact(4));\n    return 0;\n}\n```\n\n### Response:\n",
+          "text": "\n```c\nint main() {\n    int n = 0;\n    for (int i = 0; i (n ) {\n         fact(i *n +1) {\n            int i = 0;\n            for(int i = 0 + i + 1 ) {\n                printf(i *n + i) = i + 1 + i + + 1 + + \n                i + + + + + + + + +"
+        },
+        {
+          "bucket": "easy",
+          "category": "code_output",
+          "gold": "28",
+          "pred": "int s+i+i+s+i+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+",
+          "correct": false,
+          "prompt": "### Instruction:\nWhat is the output of this C program?\n\n```c\n#include <stdio.h>\nint main() {\n    int a[] = {15, 6, 7};\n    int *p = a;\n    int s = 0;\n    for (int i = 0; i < 3; i++) {\n        s += *(p + i);\n    }\n    printf(\"%d\\n\", s);\n    ",
+          "text": "\n```c\n```c\nint s = 0;\nint s = 0;\nint s= ; s=0;\nint s= ; s= s+i;\nint s= ;\nint s+i = s+i;\nint s+i = s+i;\nint s+i = s+i+i;\nint s+i+i+s+i+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+s+"
+        }
+      ],
+      "math": [
+        {
+          "bucket": "easy",
+          "category": "math_expr",
+          "gold": "37",
+          "pred": "the value of 4.4.4",
+          "correct": false,
+          "prompt": "### Instruction:\nEvaluate 17 + 4 × 5.\n\n### Response:\n",
+          "text": "\n\n### Response:\nStep 1 + 4 × 5\n\n\nNow we know that the binomials are equal to 1, so we can find the value of 4.\n\nThe binomials are equal to 1, so we can find the value of 4.\n\nThe binomials are equal to 1, so we can find 4.\nThe binomials are "
+        },
+        {
+          "bucket": "easy",
+          "category": "math_sub",
+          "gold": "1",
+          "pred": "8 - - - - - - 0 - - - 8 - - 8 - - 8 - - - - - - 8 - - - 8 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - ",
+          "correct": false,
+          "prompt": "### Instruction:\nCompute 87 - 86. Show each column step by step.\n\n### Response:\n",
+          "text": "8 - - - - - - 0 - - - 8 - - 8 - - 8 - - - - - - 8 - - - 8 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - "
+        },
+        {
+          "bucket": "easy",
+          "category": "math_expr",
+          "gold": "97",
+          "pred": "× × 16 × × 3 × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × = × × × × × 3 × × × × × × 3 × × × 0 × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × 0 × × × 0 × × × 0 × ×",
+          "correct": false,
+          "prompt": "### Instruction:\nEvaluate 16 + 9 × 9.\n\n### Response:\n",
+          "text": "\n\n### × 1 × 3.\n\n\n\n### Response: × 16 × = 1.\n\n\n× × 16 × × 3 × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × = × × × × × 3 × × × × × × 3 × × × 0 × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × × ×"
+        },
+        {
+          "bucket": "easy",
+          "category": "math_sub",
+          "gold": "15",
+          "pred": "step 1 (1 -1)",
+          "correct": false,
+          "prompt": "### Instruction:\nCompute 27 - 12. Show each column step by step.\n\n### Response:\n",
+          "text": "Step 1 (1 -1)"
+        }
+      ],
+      "logic": [
+        {
+          "bucket": "easy",
+          "category": "logic_order",
+          "gold": "grace, alice, olga",
+          "pred": "111111",
+          "correct": false,
+          "prompt": "### Instruction:\nAlice is taller than Olga. Grace is taller than Alice. List the people from shortest to tallest, separated by commas.\n\n### Response:\n",
+          "text": "Read each step by step, you can find the last step to the last step of the sentence.\n\n\nStep 1:\nStep 1: 1\nStep 1 -> 0\nStep 1 -> 0\nStep 1 -> 0\nStep -> 0 -> 0\n1 -> 1\n1 -> 0\n11 -> 0\n2 -> 1\n2 -> \n3111 -> \n31101 -> \n211101 -> 1\n111111 -> \n111111 "
+        },
+        {
+          "bucket": "easy",
+          "category": "logic_gcd",
+          "gold": "1",
+          "pred": "178 × = 3 × 2 + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + ",
+          "correct": false,
+          "prompt": "### Instruction:\nFind the greatest common divisor of 17 and 38.\n\n### Response:\n",
+          "text": "\nUse the Euclidean algorithm for gcd(17, 38, 3).\n\n\n178 × = 3 × 2 + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + +"
+        },
+        {
+          "bucket": "easy",
+          "category": "logic_order",
+          "gold": "ivy",
+          "pred": "97",
+          "correct": false,
+          "prompt": "### Instruction:\nOlga is taller than Eve. Eve is taller than Ivy. Who is the tallest?\n\n### Response:\n",
+          "text": "\n\n1\n1.\n2.\n\n2.\n3.\n\n\n2.\n3.\n\n\n3.\n\n\n3.\n\n\n4.\n\n\n\n4.\n\n\n5.\n\n\n6.\n\n\n6.\n7.\n\n7.\n8.\n9\n7.\n8.\n9\n97.\n97.\n97.\n97.\n97.\n97.\n97.\n97.\n97.\n97.\n97.\n97.\n97.\n97.\n97.\n97.\n97.\n97.\n97.\n97.\n97.\n97.\n97.\n97.\n97.\n\n97.\n97.\n\n97.\n97.\n\n97.\n97.\n\n97.\n97.\n97.\n97.\n97.\n97.\n97.\n\n97"
+        },
+        {
+          "bucket": "easy",
+          "category": "logic_prime",
+          "gold": "prime",
+          "pred": "1 is the number 4 prime or composite? show you can find the prime or composite number for 3",
+          "correct": false,
+          "prompt": "### Instruction:\nIs the number 43 prime or composite? Show which divisors you test.\n\n### Response:\n",
+          "text": "1 is the number 4 prime or composite? Show you can find the prime or composite number for 3."
+        }
+      ],
+      "instruct": [
+        {
+          "bucket": "easy",
+          "category": "instruct_grammar",
+          "gold": "i have a red ball",
+          "pred": "lova",
+          "correct": false,
+          "prompt": "### Instruction:\nCorrect the grammar in this sentence: \"i has a red ball.\"\n\n### Response:\n",
+          "text": "\n\nlova,\n"
+        },
+        {
+          "bucket": "easy",
+          "category": "instruct_transform",
+          "gold": "ball soft the chases eva",
+          "pred": "eva chases the red ball",
+          "correct": false,
+          "prompt": "### Instruction:\nReverse the order of the words in this sentence: \"Eva chases the soft ball\"\n\n### Response:\n",
+          "text": "Eva chases the red ball"
+        },
+        {
+          "bucket": "easy",
+          "category": "instruct_count",
+          "gold": "7",
+          "pred": "the clever dog watches the clever shell",
+          "correct": false,
+          "prompt": "### Instruction:\nHow many words are in this sentence: \"The clever dog watches the soft shell.\"?\n\n### Response:\n",
+          "text": "\n\nThe clever dog watches the clever shell."
+        },
+        {
+          "bucket": "easy",
+          "category": "instruct_sort",
+          "gold": "nest, xylophone, zebra",
+          "pred": "xylophone, zebra, zebra",
+          "correct": false,
+          "prompt": "### Instruction:\nPut these words in alphabetical order, separated by commas: zebra, nest, xylophone\n\n### Response:\n",
+          "text": "\n\n### Response:\n\n\n\nxylophone, zebra, zebra"
+        }
+      ]
+    }
+  },
+  "total_elapsed_s": 927.3
+}

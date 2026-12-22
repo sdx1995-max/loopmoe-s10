@@ -1,0 +1,202 @@
+{
+ "label": "frozen_c100",
+ "checkpoint": "checkpoints\\s10_ntk_tools\\ckpt_0000100.pt",
+ "wiki": {
+  "call_ok": 4,
+  "n": 4,
+  "answer_ok": 4,
+  "details": [
+   {
+    "instr": "What does Wikipedia say about photosynthesis?",
+    "out": "TOOL: search_wiki( photosynthesis)",
+    "tool": "search_wiki",
+    "ok": true,
+    "answer": "Answer: Alarm photosynthesis \u2014 Alarm photosynthesis is a variation of (photosynthesis)",
+    "answer_ok": true
+   },
+   {
+    "instr": "Look up the Roman Empire in Wikipedia.",
+    "out": "TOOL: search_wiki(Roman Empire)",
+    "tool": "search_wiki",
+    "ok": true,
+    "answer": "Answer: Roman ruins ofaxon \u2014 The Roman ruins ofaxon",
+    "answer_ok": true
+   },
+   {
+    "instr": "Search Wikipedia for black holes.",
+    "out": "TOOL: search_wiki( black holes)",
+    "tool": "search_wiki",
+    "ok": true,
+    "answer": "Answer: Black Holes (album) \u2014 B black holes are the debut studio album by Canadian blues rock band, Theame Stones. The a",
+    "answer_ok": true
+   },
+   {
+    "instr": "Who was Ada Lovelace? Search Wikipedia.",
+    "out": "TOOL: search_wiki(Ada Lovelace)",
+    "tool": "search_wiki",
+    "ok": true,
+    "answer": "Answer: Ada Lovelace (microarchitecture) \u2014 Ada Lovelace, also referred to simply as Lovelace, is the cod\u00d7",
+    "answer_ok": true
+   }
+  ]
+ },
+ "code": {
+  "call_ok": 4,
+  "n": 4,
+  "answer_ok": 3,
+  "details": [
+   {
+    "instr": "Search Stack Overflow for python list comprehension.",
+    "out": "TOOL: search_code( python listOOL)",
+    "tool": "search_code",
+    "ok": true
+   },
+   {
+    "instr": "How do I reverse a list in python? Check Stack Overflow.",
+    "out": "TOOL: search_code(both)",
+    "tool": "search_code",
+    "ok": true,
+    "answer": "Answer: <issue_start>username_0: The code is as follows but the if ings statement doesn't work. I amightsoverflow",
+    "answer_ok": true
+   },
+   {
+    "instr": "Search code docs for git rebase.",
+    "out": "TOOL: search_code(git reights for git reind)",
+    "tool": "search_code",
+    "ok": true,
+    "answer": "Answer: <issue_start>username_0: I'm trying to get searchkick to reind \u2014 sue_start>username_0: I'm trying to get searchk",
+    "answer_ok": true
+   },
+   {
+    "instr": "Look up tar command in the code knowledge base.",
+    "out": "TOOL: search_code(tar command)",
+    "tool": "search_code",
+    "ok": true,
+    "answer": "Answer: <issue_start>username_0: When the following command runs from crontab tar errors.)",
+    "answer_ok": true
+   }
+  ]
+ },
+ "science": {
+  "call_ok": 2,
+  "n": 4,
+  "answer_ok": 4,
+  "details": [
+   {
+    "instr": "Find scientific papers about CRISPR gene editing.",
+    "out": "TOOL: search_wiki(CRANR gene editing)",
+    "tool": "search_wiki",
+    "ok": false,
+    "answer": "Answer: https://journals.plos.org/plosone/article?id=10.1371/ AmericanJournals.plos.org/plosone/article",
+    "answer_ok": true
+   },
+   {
+    "instr": "What does science say about dark matter?",
+    "out": "TOOL: search_wiki(observe)",
+    "tool": "search_wiki",
+    "ok": false,
+    "answer": "Answer: Weargue that the discrepancies along withibserved in HII regions between abundances \u2014 Weargue that the discrepan",
+    "answer_ok": true
+   },
+   {
+    "instr": "Search the science corpus for mRNA vaccines.",
+    "out": "TOOL: search_science(mRNA vaccines)",
+    "tool": "search_science",
+    "ok": true,
+    "answer": "Answer: htt://genengnews.com/gen-news-highlights/mrna-vaccines-protect-animals-against-influenza/81247671",
+    "answer_ok": true
+   },
+   {
+    "instr": "search_science(protein folding)",
+    "out": "TOOL: search_science(protein folding)",
+    "tool": "search_science",
+    "ok": true,
+    "answer": "Answer: 1.Unit Title: Denatization and Protein Folding \u2013 A Culinary AdventureAL \u2013 A Culinary AdventureAL \u2013 A Culinary Ad",
+    "answer_ok": true
+   }
+  ]
+ },
+ "books": {
+  "call_ok": 1,
+  "n": 4,
+  "answer_ok": 4,
+  "details": [
+   {
+    "instr": "Find books about Moby Dick.",
+    "out": "TOOL: search_wiki(Moby Dick)",
+    "tool": "search_wiki",
+    "ok": false,
+    "answer": "Answer: The Merman and the Figure-AR \u2014 \u2014 s. Skinner, who was eighty-six when she married John Dickenson, \u2019c stop she sai",
+    "answer_ok": true
+   },
+   {
+    "instr": "Search the books library for Shakespeare sonnets.",
+    "out": "TOOL: search_wiki(Shakespeare sonnets)",
+    "tool": "search_wiki",
+    "ok": false,
+    "answer": "Answer: A Life of William Shakespeare",
+    "answer_ok": true
+   },
+   {
+    "instr": "Which book covers the French Revolution? Search the books.",
+    "out": "TOOL: search_wiki(Which book covers the French Revolution)",
+    "tool": "search_wiki",
+    "ok": false,
+    "answer": "Answer: Practical Hand Book of Gas, Oil and Steam Engines",
+    "answer_ok": true
+   },
+   {
+    "instr": "search_books(Pride and Prejudice)",
+    "out": "TOOL: search_books(Pride and Prejudice)",
+    "tool": "search_books",
+    "ok": true,
+    "answer": "Answer: 13.1.3: Synthesis and Pride or Prejudice? Last upved Save as Pages ID 152800 read this! https://myheritage.herit",
+    "answer_ok": true
+   }
+  ]
+ },
+ "general_qa": {
+  "call_ok": 3,
+  "n": 4,
+  "answer_ok": 4,
+  "details": [
+   {
+    "instr": "Ask the general Q&A: why is the sky blue",
+    "out": "TOOL: search_general_qa(who is the sun blue)",
+    "tool": "search_general_qa",
+    "ok": true,
+    "answer": "Answer: sum do sunsets/sunrises turn pink and orange, but those colors aren't present with the sun is actually up? \u2014 e s",
+    "answer_ok": true
+   },
+   {
+    "instr": "Search general questions for how do vaccines work.",
+    "out": "TOOL: search_wiki(when do vaccines work)",
+    "tool": "search_wiki",
+    "ok": false,
+    "answer": "Answer: How do we know that vaccines work and are responsible for againsting against certain diseases? \u2014 daccines work a",
+    "answer_ok": true
+   },
+   {
+    "instr": "What do people say about intermittent fasting? Search the Q&A.",
+    "out": "TOOL: search_general_qa( intermittent fasting)",
+    "tool": "search_general_qa",
+    "ok": true,
+    "answer": "Answer: intermittent fasting havehes have more than \u2014 yes, it's not the number of calories per se but giving the body lo",
+    "answer_ok": true
+   },
+   {
+    "instr": "search_general_qa(sleep and memory)",
+    "out": "TOOL: search_general_qa(sut and memory)",
+    "tool": "search_general_qa",
+    "ok": true,
+    "answer": "Answer: how do scientist correlate human memory size to aronic memory size? \u2014include a reference or calculation in the p",
+    "answer_ok": true
+   }
+  ]
+ },
+ "overall": {
+  "tool_call_ok": 14,
+  "n": 20,
+  "acc": 0.7
+ }
+}

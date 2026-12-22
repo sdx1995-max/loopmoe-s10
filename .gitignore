@@ -1,0 +1,20 @@
+# environment / caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.tmp
+
+# large local artifacts (not for GitHub)
+checkpoints/
+data/
+downloads/
+reports/
+reports_c16/
+reports_e20/
+reports_s20/
+*.log
+*.pid
+
+# secrets
+.env

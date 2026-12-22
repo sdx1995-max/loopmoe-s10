@@ -1,0 +1,75 @@
+{
+ "label": "lora_runpy_v3_tot4",
+ "checkpoint": "checkpoints\\s10_ntk_tools_la_lora_v3\\latest.pt",
+ "logic_knights": {
+  "ok": 6,
+  "n": 12,
+  "acc": 0.5,
+  "tool_calls": 11,
+  "fails": [
+   {
+    "instr": "On an island, knights always tell the truth and knaves always lie. Kira says: \"Cara and Kira are the",
+    "gold": "Kira is a knave; Noah is a knight; Cara is a knight.",
+    "pred": "tool: run_py(solve_knights('kira says: \"cara and kira are the same type.\" noah s",
+    "tools": [],
+    "final": "TOOL: RUN_PY(solve_knights('Kira says: \"Cara and Kira are the same type.\" Noah says: \"Cara and Noah "
+   },
+   {
+    "instr": "On an island, knights always tell the truth and knaves always lie. Dan says: \"Olga is a knave.\" Olga",
+    "gold": "Dan is a knight; Olga is a knave; Leo is a knave.",
+    "pred": "dan is a knight; olga is a knave",
+    "tools": [
+     "RUN_PY:solve_knights('Dan says: \"Olga is a knave.\" Olga says: \"Dan and Olga a -> Dan is a knight; Olga is a knave."
+    ],
+    "final": "Answer: Dan is a knight; Olga is a knave."
+   },
+   {
+    "instr": "On an island, knights always tell the truth and knaves always lie. Noah says: \"Kira is a knave.\" Kir",
+    "gold": "Noah is a knight; Kira is a knave; Sam is a knave.",
+    "pred": "(y = 1, 1 = 0), (1, 0, 0))]",
+    "tools": [
+     "RUN_PY:solve_knights('Noah says: \"Kira is a knave.\" Kira says: \"Sam is a knig -> [(0, 1, 1), (1, 0, 0)]"
+    ],
+    "final": "Answer: (y = 1, 1 = 0), (1, 0, 0))]"
+   }
+  ]
+ },
+ "py_output": {
+  "ok": 10,
+  "n": 10,
+  "acc": 1.0,
+  "tool_calls": 10,
+  "fails": []
+ },
+ "error_recovery": {
+  "ok": 0,
+  "n": 8,
+  "acc": 0.0,
+  "tool_calls": 0,
+  "fails": [
+   {
+    "q": "Compute the sum of squares from 1 to 26.",
+    "gold": "6201",
+    "pred": "tool: run_py(print(sum(x*x for x in range(1, 27)))",
+    "tools": []
+   },
+   {
+    "q": "Compute the sum of squares from 1 to 18.",
+    "gold": "2109",
+    "pred": "tool: run_py(print(sum(x*x for x in range(1, 19)))",
+    "tools": []
+   },
+   {
+    "q": "Compute the sum of squares from 1 to 8.",
+    "gold": "204",
+    "pred": "tool: run_py(print(sum(x*x for x in range(1, 8)))",
+    "tools": []
+   }
+  ]
+ },
+ "overall": {
+  "ok": 16,
+  "n": 30,
+  "acc": 0.5333333333333333
+ }
+}

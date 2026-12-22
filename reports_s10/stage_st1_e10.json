@@ -1,0 +1,80 @@
+{
+  "tag": "st1_e10",
+  "init": "checkpoints\\pretrain_s10\\latest.pt",
+  "expert": 0,
+  "delta": 1024,
+  "widths_before": [
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048
+  ],
+  "widths_after": [
+    3072,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048,
+    2048
+  ],
+  "categories": {
+    "logic_truth": 4000,
+    "logic_knights": 3000
+  },
+  "difficulties": [
+    "easy",
+    "medium",
+    "hard"
+  ],
+  "truth_bottom_up": true,
+  "targeted": 5316,
+  "target_repeat": 2,
+  "replay": 15736,
+  "total_examples": 26368,
+  "tokens": 7109967,
+  "tokenize_stats": {
+    "examples": 26368,
+    "kept": 26274,
+    "dropped_too_long": 94,
+    "prompt_tokens": 1845151,
+    "response_tokens": 5291090
+  },
+  "sft_config": {
+    "epochs": 1,
+    "max_tokens_per_batch": 4096,
+    "max_batch": 32,
+    "grad_accum": 2,
+    "lr": 0.0003,
+    "min_lr_frac": 0.1,
+    "warmup_frac": 0.03,
+    "stable_frac": 0.3,
+    "weight_decay": 0.1,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "grad_clip": 1.0,
+    "ema_decay": 0.99,
+    "log_every_steps": 20,
+    "ckpt_every_steps": 500,
+    "keep_checkpoints": 2,
+    "seed": 9101,
+    "use_autocast": true,
+    "log_name": "s10_st1_e10_sft.jsonl"
+  },
+  "steps_per_epoch": 950,
+  "total_steps": 950,
+  "step_reached": 950,
+  "ckpt_dir": "F:\\ai apo arxh\\checkpoints\\s10_st1_e10",
+  "elapsed_s": 699.7
+}

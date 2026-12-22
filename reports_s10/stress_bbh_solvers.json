@@ -1,0 +1,25 @@
+{
+ "suites": {
+  "boolean_expressions": {
+   "ok": 15,
+   "n": 15
+  },
+  "object_counting": {
+   "ok": 15,
+   "n": 15
+  },
+  "multistep_arithmetic_two": {
+   "ok": 15,
+   "n": 15
+  },
+  "logical_deduction_three_objects": {
+   "ok": 15,
+   "n": 15
+  }
+ },
+ "bbh_all": {
+  "ok": 60,
+  "n": 60,
+  "acc": 1.0
+ }
+}

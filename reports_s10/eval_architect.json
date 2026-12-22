@@ -1,0 +1,25 @@
+{
+ "label": "lora_architect",
+ "ok": 0,
+ "n": 2,
+ "rows": [
+  {
+   "name": "tempkit",
+   "ok": false,
+   "spec_first": false,
+   "ran_pass": false,
+   "final_ok": false,
+   "tool_calls": 0,
+   "trace": []
+  },
+  {
+   "name": "wordkit",
+   "ok": false,
+   "spec_first": false,
+   "ran_pass": false,
+   "final_ok": false,
+   "tool_calls": 0,
+   "trace": []
+  }
+ ]
+}

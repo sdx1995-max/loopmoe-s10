@@ -1,0 +1,102 @@
+{
+ "label": "lora_runpy",
+ "checkpoint": "checkpoints\\s10_ntk_tools_la_lora_final\\latest.pt",
+ "logic_knights": {
+  "ok": 4,
+  "n": 12,
+  "acc": 0.3333333333333333,
+  "tool_calls": 12,
+  "fails": [
+   {
+    "instr": "On an island, knights always tell the truth and knaves always lie. Rosa says: \"Cara and Rosa are the",
+    "gold": "Rosa is a knight; Cara is a knight.",
+    "pred": "rosa is a knight; cara is a knight; cara is a knight",
+    "tools": [
+     "RUN_PY:print([(Rosa,Cara,Cara) for Rosa in (0,1) for Cara in (0,1) for Cara i -> [(1, 1, 1), (1, 1, 1)]"
+    ],
+    "final": "Answer: Rosa is a knight; Cara is a knight; Cara is a knight."
+   },
+   {
+    "instr": "On an island, knights always tell the truth and knaves always lie. Kira says: \"Cara and Kira are the",
+    "gold": "Kira is a knave; Noah is a knight; Cara is a knight.",
+    "pred": "kira is a knight; noah is a knave; cara is a knight",
+    "tools": [
+     "RUN_PY:print([(Kira,Noah,Cara) for Kira in (0,1) for Noah in (0,1) for Cara i -> [(0, 1, 1)]"
+    ],
+    "final": "Answer: Kira is a knight; Noah is a knave; Cara is a knight."
+   },
+   {
+    "instr": "On an island, knights always tell the truth and knaves always lie. Mia says: \"Mia and Ivy are the sa",
+    "gold": "Mia is a knight; Ivy is a knight.",
+    "pred": "4",
+    "tools": [
+     "RUN_PY:print([(Mia,Ivy,Ivy) for Mia in (0,1) for Ivy in (0,1) for Ivy in (0,1 -> []"
+    ],
+    "final": "#### 4"
+   }
+  ]
+ },
+ "py_output": {
+  "ok": 0,
+  "n": 10,
+  "acc": 0.0,
+  "tool_calls": 10,
+  "fails": [
+   {
+    "instr": "What is the output of this Python program?\n```python\nx = [i*i for i in range(4)]",
+    "gold": "14",
+    "pred": "error: syntaxis:os = 0; print(sum(x*i for i in range(4); pri",
+    "tools": [
+     "print(sum(x*i for i in range(4)]; print(sum(x)) -> ERROR: SyntaxError: closing parenthesis "
+    ]
+   },
+   {
+    "instr": "What is the output of this Python program?\n```python\nx = [i*i for i in range(7)]",
+    "gold": "91",
+    "pred": "error: syntaxis: opening parenthesis \u2014' does not match openi",
+    "tools": [
+     "print(sum(x*i for i in range(7)])) -> ERROR: SyntaxError: closing parenthesis "
+    ]
+   },
+   {
+    "instr": "What is the output of this Python program?\n```python\nx = [i*i for i in range(11)",
+    "gold": "385",
+    "pred": "syntaxis = \"syntaxis\" + print(sum(x*i for i in range(11))))",
+    "tools": [
+     "print(sum(x*i for i in range(11)])) -> ERROR: SyntaxError: closing parenthesis "
+    ]
+   }
+  ]
+ },
+ "error_recovery": {
+  "ok": 6,
+  "n": 8,
+  "acc": 0.75,
+  "tool_calls": 16,
+  "fails": [
+   {
+    "q": "Compute the sum of squares from 1 to 8.",
+    "gold": "204",
+    "pred": "140",
+    "tools": [
+     "print(sum(x*x for x in range(1, 8)) -> ERROR: SyntaxError: '(' was never closed",
+     "print(sum(x*x for x in range(1, 8))) -> 140"
+    ]
+   },
+   {
+    "q": "Compute the sum of squares from 1 to 21.",
+    "gold": "3311",
+    "pred": "2870",
+    "tools": [
+     "print(sum(x*x for x in range(1, 21)) -> ERROR: SyntaxError: '(' was never closed",
+     "print(sum(x*x for x in range(1, 21))) -> 2870"
+    ]
+   }
+  ]
+ },
+ "overall": {
+  "ok": 10,
+  "n": 30,
+  "acc": 0.3333333333333333
+ }
+}

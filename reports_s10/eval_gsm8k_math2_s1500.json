@@ -1,0 +1,411 @@
+{
+ "label": "math2_s1500",
+ "ok": 0,
+ "n": 40,
+ "rows": [
+  {
+   "i": 321,
+   "ok": false,
+   "gold": "1",
+   "pred": "2",
+   "tool_calls": 1,
+   "tools": [
+    "RUN_PY:a0 = 4/2; a1 = 4-a0; print(int(a1)) -> 2"
+   ]
+  },
+  {
+   "i": 1246,
+   "ok": false,
+   "gold": "3360",
+   "pred": "840",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:40*21 -> 840"
+   ]
+  },
+  {
+   "i": 29,
+   "ok": false,
+   "gold": "104",
+   "pred": "31",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:33-2 -> 31"
+   ]
+  },
+  {
+   "i": 1277,
+   "ok": false,
+   "gold": "48",
+   "pred": "44",
+   "tool_calls": 1,
+   "tools": [
+    "RUN_PY:a0 = 40-16; a1 = 40/2; a2 = a0+a1; print(int(a2)) -> 44"
+   ]
+  },
+  {
+   "i": 559,
+   "ok": false,
+   "gold": "16",
+   "pred": "20",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:10*2 -> 20"
+   ]
+  },
+  {
+   "i": 1072,
+   "ok": false,
+   "gold": "85",
+   "pred": "15",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:60/4 -> 15"
+   ]
+  },
+  {
+   "i": 1283,
+   "ok": false,
+   "gold": "60",
+   "pred": "40",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:20*2 -> 40"
+   ]
+  },
+  {
+   "i": 70,
+   "ok": false,
+   "gold": "7425",
+   "pred": "75",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:5*15 -> 75"
+   ]
+  },
+  {
+   "i": 157,
+   "ok": false,
+   "gold": "80",
+   "pred": "79",
+   "tool_calls": 2,
+   "tools": [
+    "CALC:15*3 -> 45",
+    "CALC:45+34 -> 79"
+   ]
+  },
+  {
+   "i": 1113,
+   "ok": false,
+   "gold": "-3",
+   "pred": "16",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:2 * 8 -> 16"
+   ]
+  },
+  {
+   "i": 90,
+   "ok": false,
+   "gold": "225",
+   "pred": "1800",
+   "tool_calls": 1,
+   "tools": [
+    "RUN_PY:a0 = 10*20; a1 = 5*20; a2 = a1+a0; a3 = 5*a2; a4 = a3+a2; pr -> 1800"
+   ]
+  },
+  {
+   "i": 763,
+   "ok": false,
+   "gold": "100",
+   "pred": "5",
+   "tool_calls": 1,
+   "tools": [
+    "RUN_PY:a0 = 250/3; a1 = 1/2*a0; a2 = 1/2*a1; a3 = 1/2*a2; a4 = 1/2* -> 5"
+   ]
+  },
+  {
+   "i": 1111,
+   "ok": false,
+   "gold": "157",
+   "pred": "14",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:3+11 -> 14"
+   ]
+  },
+  {
+   "i": 53,
+   "ok": false,
+   "gold": "40",
+   "pred": "240",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:6*40 -> 240"
+   ]
+  },
+  {
+   "i": 992,
+   "ok": false,
+   "gold": "52",
+   "pred": "2",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:1*2 -> 2"
+   ]
+  },
+  {
+   "i": 1216,
+   "ok": false,
+   "gold": "20",
+   "pred": "800",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:20*40 -> 800"
+   ]
+  },
+  {
+   "i": 119,
+   "ok": false,
+   "gold": "95200",
+   "pred": "16000",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:40/100*40000 -> 16000"
+   ]
+  },
+  {
+   "i": 238,
+   "ok": false,
+   "gold": "68",
+   "pred": "25",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:20+5 -> 25"
+   ]
+  },
+  {
+   "i": 206,
+   "ok": false,
+   "gold": "860",
+   "pred": "290",
+   "tool_calls": 1,
+   "tools": [
+    "RUN_PY:a0 = 5*4; a1 = 25*4; a2 = a0+a1; a3 = 25+a2; a4 = a3+a3; pri -> 290"
+   ]
+  },
+  {
+   "i": 852,
+   "ok": false,
+   "gold": "123",
+   "pred": "6",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:3*2 -> 6"
+   ]
+  },
+  {
+   "i": 485,
+   "ok": false,
+   "gold": "220",
+   "pred": "60",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:80-20 -> 60"
+   ]
+  },
+  {
+   "i": 1257,
+   "ok": false,
+   "gold": "14",
+   "pred": "196",
+   "tool_calls": 1,
+   "tools": [
+    "RUN_PY:a0 = 56/8; a1 = 56/2; a2 = a0*a1; print(int(a2)) -> 196"
+   ]
+  },
+  {
+   "i": 693,
+   "ok": false,
+   "gold": "68",
+   "pred": "28",
+   "tool_calls": 2,
+   "tools": [
+    "CALC:14+4 -> 18",
+    "CALC:18+4+6 -> 28"
+   ]
+  },
+  {
+   "i": 484,
+   "ok": false,
+   "gold": "240",
+   "pred": "24",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:2/5*60 -> 24"
+   ]
+  },
+  {
+   "i": 152,
+   "ok": false,
+   "gold": "4",
+   "pred": "60",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:10*6 -> 60"
+   ]
+  },
+  {
+   "i": 969,
+   "ok": false,
+   "gold": "1800",
+   "pred": "600",
+   "tool_calls": 1,
+   "tools": [
+    "RUN_PY:a0 = 600/2; a1 = 600/2; a2 = a0+a1; print(int(a2)) -> 600"
+   ]
+  },
+  {
+   "i": 1068,
+   "ok": false,
+   "gold": "24",
+   "pred": "2",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:3-1 -> 2"
+   ]
+  },
+  {
+   "i": 1220,
+   "ok": false,
+   "gold": "32",
+   "pred": "80",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:40*2 -> 80"
+   ]
+  },
+  {
+   "i": 739,
+   "ok": false,
+   "gold": "98",
+   "pred": "18",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:2+16 -> 18"
+   ]
+  },
+  {
+   "i": 1076,
+   "ok": false,
+   "gold": "162",
+   "pred": "99",
+   "tool_calls": 2,
+   "tools": [
+    "CALC:6*5.5 -> 33",
+    "CALC:9*11 -> 99"
+   ]
+  },
+  {
+   "i": 511,
+   "ok": false,
+   "gold": "110",
+   "pred": "210",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:30*7 -> 210"
+   ]
+  },
+  {
+   "i": 1154,
+   "ok": false,
+   "gold": "30",
+   "pred": "28",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:4*7 -> 28"
+   ]
+  },
+  {
+   "i": 545,
+   "ok": false,
+   "gold": "30",
+   "pred": "225",
+   "tool_calls": 1,
+   "tools": [
+    "RUN_PY:a0 = 5*3; a1 = a0*3; a2 = a1*5; print(a2) -> 225"
+   ]
+  },
+  {
+   "i": 137,
+   "ok": false,
+   "gold": "29",
+   "pred": "22.5",
+   "tool_calls": 2,
+   "tools": [
+    "CALC:2*7.50 -> 15",
+    "CALC:15*1.50 -> 22.5"
+   ]
+  },
+  {
+   "i": 215,
+   "ok": false,
+   "gold": "44",
+   "pred": "40",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:320/8 -> 40"
+   ]
+  },
+  {
+   "i": 302,
+   "ok": false,
+   "gold": "15",
+   "pred": "25",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:50/2 -> 25"
+   ]
+  },
+  {
+   "i": 1054,
+   "ok": false,
+   "gold": "2400",
+   "pred": "414",
+   "tool_calls": 1,
+   "tools": [
+    "RUN_PY:a0 = 200*1.2; a1 = a0*1.2; a2 = a1*1.2; a3 = a2*1.2; print(i -> 414"
+   ]
+  },
+  {
+   "i": 531,
+   "ok": false,
+   "gold": "66",
+   "pred": "13",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:8+5 -> 13"
+   ]
+  },
+  {
+   "i": 703,
+   "ok": false,
+   "gold": "50",
+   "pred": "8",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:8*1 -> 8"
+   ]
+  },
+  {
+   "i": 125,
+   "ok": false,
+   "gold": "10",
+   "pred": "15",
+   "tool_calls": 1,
+   "tools": [
+    "CALC:12+3 -> 15"
+   ]
+  }
+ ]
+}

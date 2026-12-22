@@ -1,0 +1,87 @@
+{
+ "label": "code2_n10",
+ "ok": 0,
+ "n": 10,
+ "rows": [
+  {
+   "i": 39,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 3,
+   "code": "TOOL: RUN_PY(def is_undulating(nums):\n    return sorted(set(nums))[-2]\nassert is_undulating(1212121) == True\nassert is_undulating(100) == False\nassert is_undula",
+   "pred": "tool: run_py(def is_undulating(nums):\\n return sorted(set(nums))[-2]\\nassert is_"
+  },
+  {
+   "i": 60,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: closing parenthesis ']' does not match opening parenthesis '",
+   "tool_calls": 1,
+   "code": "def list_to_nums(nums):\n    return None\nassert list_to_nums([(\"3\", \"4], \"1\", \"2\", \"3\", \"4\", \"5]) == [1]\nassert list_to_w list([], \"4\", \"5]) == []\nassert list_to",
+   "pred": "def list_to_nums(nums):\\n return none\\nassert list_to_nums([(\"3\", \"4], \"1\", \"2\","
+  },
+  {
+   "i": 22,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 1,
+   "code": "def comb_sort(nums, n):\n    return [x for sub in nums if sub not existing]",
+   "pred": "def comb_sort(nums, n):\\n return [x for sub in nums if sub not existing]"
+  },
+  {
+   "i": 69,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 0,
+   "code": "TOOL: RUN_PY(def long_words(n):\n    return None\nassert long_words(3):\n    for i in range(n):\n        if i < n:\n            return False\n    return (str(n) + (n-",
+   "pred": "tool: run_py(def long_words(n):\\n return none\\nassert long_words(3):\\n for i in "
+  },
+  {
+   "i": 130,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: unmatched ')'",
+   "tool_calls": 1,
+   "code": "def dog_age(x, y):\n    return max(x, y)\nassert dog_age(12)==61\nassert dog_age(12)==61\nassert dog_age(0)==61\nprint(\"OK\"))",
+   "pred": "def dog_age(x, y):\\n return max(x, y)\\nassert dog_age(12)==61\\nassert dog_age(12"
+  },
+  {
+   "i": 100,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 3,
+   "code": "TOOL: RUN_PY(def min_of_three(a, b, c):\n    return max(a, b, c)\nassert min_of_three(10,20,0)==0\nassert min_of_three(1,2,3)==1\nassert min_of_three(1,2,3)==-5\npri",
+   "pred": "tool: run_py(def min_of_three(a, b, c):\\n return max(a, b, c)\\nassert min_of_thr"
+  },
+  {
+   "i": 240,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 2,
+   "code": "def Extract(ls):\n    out = []\n    for x in ls:\n        if x in < 2:\n            out.append(x)\n    return out",
+   "pred": "def extract(ls):\\n out = []\\n for x in ls:\\n if x in < 2:\\n out.append(x)\\n retu"
+  },
+  {
+   "i": 168,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 0,
+   "code": "TOOL: RUN_PY(def large_product(nums, largest):\n    return None\nassert large_product([1, 2, 3, 4, 5, 6],[3, 6, 8, 9, 10, 6],3)==[60, 54, 50]\nassert large_product",
+   "pred": "tool: run_py(def large_product(nums, largest):\\n return none\\nassert large_produ"
+  },
+  {
+   "i": 239,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: '(' was never closed",
+   "tool_calls": 1,
+   "code": "def remove_uppercase(s):\n    out = []\n    for i in range(1, s.get(s[i] + s.lower() + s.lower() + s.lower() + s.lower() + s.lower() + s.lower() + s.lower() + s.l",
+   "pred": "def remove_uppercase(s):\\n out = []\\n for i in range(1, s.get(s[i] + s.lower() +"
+  },
+  {
+   "i": 243,
+   "ok": false,
+   "obs": "ERROR: SyntaxError: invalid syntax",
+   "tool_calls": 1,
+   "code": "def max_subarray([1, 2, -3, 0, 7, -8, -2]) == 112",
+   "pred": "def max_subarray([1, 2, -3, 0, 7, -8, -2]) == 112"
+  }
+ ]
+}
