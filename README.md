@@ -226,3 +226,11 @@ Documented honestly because they define the model's real envelope:
   Gutenberg, OpenStax, FineWeb-Edu, Cosmopedia, ELI5, StackExchange, Natural Questions and others);
   raw corpora archived on `D:\knowledge_raw`.
 - Full experiment log: `reports_s10/SUMMARY_final.md`.
+
+---
+
+## License
+
+MIT — see [LICENSE](LICENSE). You are free to use, copy, modify, merge, publish,
+distribute, sublicense and sell copies of this software; the knowledge-base
+datasets and the TinyBERT reranker keep their original upstream licenses.
