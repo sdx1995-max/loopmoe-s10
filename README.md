@@ -183,7 +183,7 @@ passkey 36/36). Active LoRA checkpoint: `s10_ntk_tools_la_lora_v3/latest.pt`.
 src/loopmoe/           model, config, tokenizer, agent, dispatcher, tools, knowledge, reranker,
                        sft, grpo, longctx, cli, portfolio_webui, ...
 scripts/               training, evaluation, data generation, backup, chat.py, serve_ui.py
-docs/                  BENCHMARKS.md (detailed tables & ablations)
+docs/                  BENCHMARKS.md (detailed tables & ablations), REFERENCES.md (sources & links)
 tests/                 pytest suite (192 passed, 1 skipped)
 data/                  tokenizer, lookup, SFT datasets (not committed)
 checkpoints/           model checkpoints (not committed; backed up to D:\loopmoe_backup_2026-12-21)
@@ -243,6 +243,8 @@ Documented honestly because they define the model's real envelope:
   Gutenberg, OpenStax, FineWeb-Edu, Cosmopedia, ELI5, StackExchange, Natural Questions and others);
   raw corpora archived on `D:\knowledge_raw`.
 - Full experiment log: `reports_s10/SUMMARY_final.md`.
+- Detailed source links for every library, reranker model and knowledge/benchmark dataset:
+  [`docs/REFERENCES.md`](docs/REFERENCES.md).
 
 ---
 
