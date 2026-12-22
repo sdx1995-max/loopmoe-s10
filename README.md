@@ -58,11 +58,14 @@ The tokenizer (`data/tokenizer.json`) and lookup table (`data/lookup.json`) are 
 The two winning checkpoints are attached to the GitHub Release
 [`v1.0`](https://github.com/sdx1995-max/loopmoe-s10/releases/tag/v1.0):
 
+| File | Size | Place at |
+|---|---|---|
+| [`init.pt`](https://github.com/sdx1995-max/loopmoe-s10/releases/download/v1.0/init.pt) | 568 MB | `checkpoints/s10_ntk/init.pt` |
+| [`latest.pt`](https://github.com/sdx1995-max/loopmoe-s10/releases/download/v1.0/latest.pt) | 556 MB | `checkpoints/s10_ntk_tools_la_lora_v3/latest.pt` |
+
 ```powershell
 New-Item -ItemType Directory -Force checkpoints\s10_ntk, checkpoints\s10_ntk_tools_la_lora_v3 | Out-Null
-# download init.pt and latest.pt from the v1.0 release, then place them as:
-#   checkpoints\s10_ntk\init.pt
-#   checkpoints\s10_ntk_tools_la_lora_v3\latest.pt
+# download the two files above (e.g. curl -L -o ...) and place them at the paths in the table
 ```
 
 ---
