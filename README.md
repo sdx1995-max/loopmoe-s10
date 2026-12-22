@@ -97,6 +97,10 @@ neural model handles the rest.
 Full ablation tables (LoRA v1→v3 RUN_PY evolution, CALC logic per-category before/after, ToT=4,
 Dispatcher breakdown, prompt-sensitivity notes) are in [`docs/BENCHMARKS.md`](docs/BENCHMARKS.md).
 
+Public benchmark lite suite (MMLU, ARC-Easy, HellaSwag, WinoGrande, TruthfulQA, GSM8K, HumanEval,
+MBPP, BBH, IFEval) against SmolLM2-135M / GPT-2 124M / Qwen2.5-0.5B, plus official
+`lm-evaluation-harness` cross-check: [`docs/PUBLIC_BENCHMARKS.md`](docs/PUBLIC_BENCHMARKS.md).
+
 ---
 
 ## Architecture

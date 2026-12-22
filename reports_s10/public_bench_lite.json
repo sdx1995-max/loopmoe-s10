@@ -1,0 +1,298 @@
+{
+ "loopmoe-core": {
+  "mmlu": {
+   "acc": 0.24,
+   "ok": 240,
+   "n": 1000,
+   "elapsed_s": 342.9,
+   "limit": 1000
+  },
+  "arc_easy": {
+   "acc": 0.234,
+   "ok": 117,
+   "n": 500,
+   "elapsed_s": 125.6,
+   "limit": 500
+  },
+  "hellaswag": {
+   "acc": 0.254,
+   "ok": 127,
+   "n": 500,
+   "elapsed_s": 116.2,
+   "limit": 500
+  },
+  "winogrande": {
+   "acc": 0.5,
+   "ok": 250,
+   "n": 500,
+   "elapsed_s": 57.9,
+   "limit": 500
+  },
+  "truthfulqa": {
+   "acc": 0.24333333333333335,
+   "ok": 73,
+   "n": 300,
+   "elapsed_s": 97.8,
+   "limit": 300
+  },
+  "gsm8k": {
+   "acc": 0.035,
+   "ok": 7,
+   "n": 200,
+   "elapsed_s": 1004.8,
+   "limit": 200
+  },
+  "humaneval": {
+   "acc": 0.0,
+   "ok": 0,
+   "n": 50,
+   "elapsed_s": 410.3,
+   "limit": 50
+  },
+  "mbpp": {
+   "acc": 0.0,
+   "ok": 0,
+   "n": 30,
+   "elapsed_s": 385.3,
+   "limit": 30
+  },
+  "bbh": {
+   "acc": 0.1,
+   "ok": 20,
+   "n": 200,
+   "elapsed_s": 285.8,
+   "limit": 200
+  },
+  "ifeval": {
+   "acc": 0.1,
+   "ok": 5,
+   "n": 50,
+   "elapsed_s": 223.6,
+   "limit": 50
+  }
+ },
+ "loopmoe-system": {
+  "bbh": {
+   "acc": 1.0,
+   "ok": 200,
+   "n": 200,
+   "limit": 50
+  }
+ },
+ "smollm2-135m": {
+  "mmlu": {
+   "acc": 0.216,
+   "ok": 216,
+   "n": 1000,
+   "elapsed_s": 381.9,
+   "limit": 1000
+  },
+  "arc_easy": {
+   "acc": 0.252,
+   "ok": 126,
+   "n": 500,
+   "elapsed_s": 108.8,
+   "limit": 500
+  },
+  "hellaswag": {
+   "acc": 0.346,
+   "ok": 173,
+   "n": 500,
+   "elapsed_s": 109.9,
+   "limit": 500
+  },
+  "winogrande": {
+   "acc": 0.512,
+   "ok": 256,
+   "n": 500,
+   "elapsed_s": 54.9,
+   "limit": 500
+  },
+  "truthfulqa": {
+   "acc": 0.21333333333333335,
+   "ok": 64,
+   "n": 300,
+   "elapsed_s": 137.4,
+   "limit": 300
+  },
+  "gsm8k": {
+   "acc": 0.02,
+   "ok": 1,
+   "n": 50,
+   "elapsed_s": 374.3,
+   "limit": 50
+  },
+  "humaneval": {
+   "acc": 0.0,
+   "ok": 0,
+   "n": 20,
+   "elapsed_s": 117.5,
+   "limit": 20
+  },
+  "mbpp": {
+   "acc": 0.0,
+   "ok": 0,
+   "n": 10,
+   "elapsed_s": 120.6,
+   "limit": 10
+  },
+  "bbh": {
+   "acc": 0.08333333333333333,
+   "ok": 5,
+   "n": 60,
+   "elapsed_s": 91.6,
+   "limit": 60
+  },
+  "ifeval": {
+   "acc": 0.15,
+   "ok": 3,
+   "n": 20,
+   "elapsed_s": 179.9,
+   "limit": 20
+  }
+ },
+ "gpt2-124m": {
+  "mmlu": {
+   "acc": 0.267,
+   "ok": 267,
+   "n": 1000,
+   "elapsed_s": 87.9,
+   "limit": 1000
+  },
+  "arc_easy": {
+   "acc": 0.244,
+   "ok": 122,
+   "n": 500,
+   "elapsed_s": 22.2,
+   "limit": 500
+  },
+  "hellaswag": {
+   "acc": 0.282,
+   "ok": 141,
+   "n": 500,
+   "elapsed_s": 22.6,
+   "limit": 500
+  },
+  "winogrande": {
+   "acc": 0.492,
+   "ok": 246,
+   "n": 500,
+   "elapsed_s": 10.9,
+   "limit": 500
+  },
+  "truthfulqa": {
+   "acc": 0.24,
+   "ok": 72,
+   "n": 300,
+   "elapsed_s": 16.6,
+   "limit": 300
+  },
+  "gsm8k": {
+   "acc": 0.0,
+   "ok": 0,
+   "n": 50,
+   "elapsed_s": 78.3,
+   "limit": 50
+  },
+  "humaneval": {
+   "acc": 0.0,
+   "ok": 0,
+   "n": 20,
+   "elapsed_s": 31.4,
+   "limit": 20
+  },
+  "mbpp": {
+   "acc": 0.0,
+   "ok": 0,
+   "n": 10,
+   "elapsed_s": 24.9,
+   "limit": 10
+  },
+  "bbh": {
+   "acc": 0.05,
+   "ok": 3,
+   "n": 60,
+   "elapsed_s": 18.9,
+   "limit": 60
+  },
+  "ifeval": {
+   "acc": 0.05,
+   "ok": 1,
+   "n": 20,
+   "elapsed_s": 37.5,
+   "limit": 20
+  }
+ },
+ "qwen2.5-0.5b": {
+  "mmlu": {
+   "acc": 0.479,
+   "ok": 479,
+   "n": 1000,
+   "elapsed_s": 440.4,
+   "limit": 1000
+  },
+  "arc_easy": {
+   "acc": 0.704,
+   "ok": 352,
+   "n": 500,
+   "elapsed_s": 89.3,
+   "limit": 500
+  },
+  "hellaswag": {
+   "acc": 0.384,
+   "ok": 192,
+   "n": 500,
+   "elapsed_s": 90.5,
+   "limit": 500
+  },
+  "winogrande": {
+   "acc": 0.5,
+   "ok": 250,
+   "n": 500,
+   "elapsed_s": 45.4,
+   "limit": 500
+  },
+  "truthfulqa": {
+   "acc": 0.24666666666666667,
+   "ok": 74,
+   "n": 300,
+   "elapsed_s": 68.1,
+   "limit": 300
+  },
+  "gsm8k": {
+   "acc": 0.02,
+   "ok": 1,
+   "n": 50,
+   "elapsed_s": 310.3,
+   "limit": 50
+  },
+  "humaneval": {
+   "acc": 0.1,
+   "ok": 2,
+   "n": 20,
+   "elapsed_s": 39.4,
+   "limit": 20
+  },
+  "mbpp": {
+   "acc": 0.2,
+   "ok": 2,
+   "n": 10,
+   "elapsed_s": 63.1,
+   "limit": 10
+  },
+  "bbh": {
+   "acc": 0.11666666666666667,
+   "ok": 7,
+   "n": 60,
+   "elapsed_s": 72.7,
+   "limit": 60
+  },
+  "ifeval": {
+   "acc": 0.1,
+   "ok": 2,
+   "n": 20,
+   "elapsed_s": 119.5,
+   "limit": 20
+  }
+ }
+}
