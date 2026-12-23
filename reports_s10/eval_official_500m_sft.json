@@ -1,0 +1,101 @@
+{
+ "checkpoint": "checkpoints\\s10_ntk_contpretrain_500m_sft\\latest.pt",
+ "ok": 330,
+ "n": 360,
+ "acc": 0.9166666666666666,
+ "elapsed_s": 179.2,
+ "categories": {
+  "code_output": {
+   "ok": 53,
+   "n": 72
+  },
+  "instruct_case": {
+   "ok": 14,
+   "n": 14
+  },
+  "instruct_count": {
+   "ok": 21,
+   "n": 21
+  },
+  "instruct_grammar": {
+   "ok": 10,
+   "n": 10
+  },
+  "instruct_sentiment": {
+   "ok": 5,
+   "n": 5
+  },
+  "instruct_sort": {
+   "ok": 11,
+   "n": 11
+  },
+  "instruct_transform": {
+   "ok": 11,
+   "n": 11
+  },
+  "logic_bool": {
+   "ok": 5,
+   "n": 5
+  },
+  "logic_gcd": {
+   "ok": 9,
+   "n": 10
+  },
+  "logic_knights": {
+   "ok": 3,
+   "n": 3
+  },
+  "logic_mod": {
+   "ok": 5,
+   "n": 9
+  },
+  "logic_order": {
+   "ok": 8,
+   "n": 8
+  },
+  "logic_prime": {
+   "ok": 6,
+   "n": 6
+  },
+  "logic_sequence": {
+   "ok": 10,
+   "n": 10
+  },
+  "logic_syllogism": {
+   "ok": 10,
+   "n": 10
+  },
+  "logic_truth": {
+   "ok": 7,
+   "n": 11
+  },
+  "math_add": {
+   "ok": 14,
+   "n": 14
+  },
+  "math_div": {
+   "ok": 10,
+   "n": 10
+  },
+  "math_expr": {
+   "ok": 9,
+   "n": 9
+  },
+  "math_mul": {
+   "ok": 9,
+   "n": 9
+  },
+  "math_sub": {
+   "ok": 16,
+   "n": 17
+  },
+  "math_word": {
+   "ok": 13,
+   "n": 13
+  },
+  "story_qa": {
+   "ok": 71,
+   "n": 72
+  }
+ }
+}

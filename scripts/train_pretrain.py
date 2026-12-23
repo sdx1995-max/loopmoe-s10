@@ -120,7 +120,15 @@ def main(argv=None) -> None:
         init_ckpt_state = torch.load(init_ckpt_path, map_location="cpu", weights_only=False)
         model_cfg = ModelConfig.from_dict(init_ckpt_state["model_config"])
     else:
-        model_cfg = MODEL_PRESETS[args.config]()
+        resume_cfg_path = None
+        if args.resume and str(args.resume).lower() != "none":
+            resume_cfg_path = (Path(args.ckpt_dir) / "latest.pt") if str(args.resume).lower() == "auto" else Path(args.resume)
+        if resume_cfg_path is not None and resume_cfg_path.exists():
+            _resume_state = torch.load(resume_cfg_path, map_location="cpu", weights_only=False)
+            model_cfg = ModelConfig.from_dict(_resume_state["model_config"])
+            print(f"[pretrain] resume config from {resume_cfg_path}", flush=True)
+        else:
+            model_cfg = MODEL_PRESETS[args.config]()
     if model_cfg.vocab_size != tokenizer.total_vocab_size:
         raise SystemExit(
             f"model vocab {model_cfg.vocab_size} != tokenizer total vocab {tokenizer.total_vocab_size}"

@@ -1,0 +1,30 @@
+{
+ "label": "new_runpy",
+ "checkpoint": "checkpoints\\s10_ntk_500m_tools_la_lora_v3\\latest.pt",
+ "logic_knights": {
+  "ok": 12,
+  "n": 12,
+  "acc": 1.0,
+  "tool_calls": 12,
+  "fails": []
+ },
+ "py_output": {
+  "ok": 10,
+  "n": 10,
+  "acc": 1.0,
+  "tool_calls": 10,
+  "fails": []
+ },
+ "error_recovery": {
+  "ok": 8,
+  "n": 8,
+  "acc": 1.0,
+  "tool_calls": 16,
+  "fails": []
+ },
+ "overall": {
+  "ok": 30,
+  "n": 30,
+  "acc": 1.0
+ }
+}

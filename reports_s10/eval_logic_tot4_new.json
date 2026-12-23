@@ -1,0 +1,60 @@
+{
+ "label": "new_tot4",
+ "checkpoint": "checkpoints\\s10_ntk_500m_tools_la_lora_v3\\latest.pt",
+ "logic_mod": {
+  "ok": 15,
+  "n": 15,
+  "acc": 1.0,
+  "tool_calls": 15,
+  "fails": []
+ },
+ "logic_bool": {
+  "ok": 13,
+  "n": 15,
+  "acc": 0.8666666666666667,
+  "tool_calls": 15,
+  "fails": [
+   {
+    "instr": "Evaluate the Boolean expression ((B ^ C) | ((C & C) ^ B)) when A = 1, B = 0, C = 0.",
+    "gold": "0",
+    "pred": "error:ost end of boolean expression",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "bool: A=1,B=0,C=0; ((B ^ C) | ((C & C) ^ B)",
+      "observation": "ERROR: unexpected end of boolean expression",
+      "source": "model"
+     }
+    ],
+    "final": "Answer: ERROR:ost end of boolean expression"
+   },
+   {
+    "instr": "Evaluate the Boolean expression (((A & A) | ~C) & ((C & A) & B)) when A = 0, B = 1, C = 1.",
+    "gold": "0",
+    "pred": "error:ost end of boolean expression",
+    "tools": [
+     {
+      "tool": "CALC",
+      "arg": "bool: A=0,B=1,C=1; (((A & A) | ~C) & ((C & A) & B)",
+      "observation": "ERROR: unexpected end of boolean expression",
+      "source": "model"
+     }
+    ],
+    "final": "Answer: ERROR:ost end of boolean expression"
+   }
+  ]
+ },
+ "logic_truth": {
+  "ok": 15,
+  "n": 15,
+  "acc": 1.0,
+  "tool_calls": 15,
+  "fails": []
+ },
+ "overall": {
+  "ok": 43,
+  "n": 45,
+  "acc": 0.9555555555555556,
+  "tool_calls": 45
+ }
+}

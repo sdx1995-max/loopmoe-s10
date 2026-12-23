@@ -221,3 +221,24 @@ Final menu additions:
 - New Web UI: `src/loopmoe/portfolio_webui.py` + `scripts/serve_ui.py` + `start_ui.bat` (http://127.0.0.1:7899/, offline single-page portfolio/chat; status API reports 144,729,600 total / 22,984,294 active params, adapters calc_logic+run_py_multihop, ~1.1-1.6 GB VRAM reserved; chat API verified for solver and calc_logic+ToT routes).
 - README rewritten as portfolio (architecture, benchmarks, honest limits, negative results, quickstart, repo layout); `.gitignore` added; local git repo initialized and committed (no remote/push).
 - RUN_PY sandbox extended: literal `\n` escapes decoded for single-line TOOL calls; safe stdlib modules pre-injected (`math, re, collections, heapq, itertools, bisect, cmath, operator, string, functools`) with import-line rewriting; expanded safe method whitelist.
+
+---
+
+## Eighth follow-up: continued pretraining 390M + SFT replay + rebuild (2026-12-23, adopted)
+
+Continued pretraining on `data/shards/pretrain_v2/manifest.json` (1.48B tokens, 38 streams):
+- 100M run (`s10_ntk_contpretrain_100m/latest.pt`): 100.01M tokens, 12,208 steps, 272.0 min, lr 1e-4, warm-start from `s10_ntk/init.pt`, grad checkpointing ON, seq 1024, micro-batch 4, grad-accum 2. Fast pre-gate: held-out NLL 5.5871 -> 3.9153; official mini 54/60.
+- 290M run (`s10_ntk_contpretrain_500m/latest.pt`): 290.00M tokens, 35,401 steps, 582.9 min (~9.7h), final loss ~1.66, avg ~8.3k tok/s, warm-start from 100M latest with fresh optimizer/EMA, seed 2028. Fast post-gate: NLL 3.8143; MMLU 28/100, ARC 26/100, Hella 25/100, Wino 59/100, GSM8K 0/20, official mini 57/60.
+- Fixed resume bugs: `scripts/train_pretrain.py` loads `model_config` from resume checkpoint when `--resume` is set and `--init-ckpt` absent; `src/loopmoe/trainer.py` `load_checkpoint` passes CPU uint8 RNG states to `torch.cuda.set_rng_state_all`.
+- Full eval of pre-SFT 500m base (`lm_eval_loopmoe_500m.json`, `eval_official_500m.json`): MMLU 24.65% (1140), ARC-Easy 30.8%/33.0% norm (500), HellaSwag 34.2%/36.8% norm (500), WinoGrande 48.0% (500), TruthfulQA MC1 26.33% (300), GSM8K 200 strict 2.0%/flex 3.5%; official 360 325/360 = 90.28% (down from 92.22%).
+- SFT replay 1 (`data/sft/recovery_mix.jsonl`, 16k random from `s10_st4_e5.jsonl`, lr 5e-5, 999 steps, 2.64M tokens, 14.9 min) -> `s10_ntk_contpretrain_500m_sft`: official 330/360 = 91.67%; NLL 4.2235; MMLU 25/100, ARC 22/100, Hella 23/100, Wino 55/100, official mini 56/60.
+- SFT replay 2 (`data/sft/recovery_mix2.jsonl`, 6,000 targeted examples: code_output 2500, logic_truth 1500, logic_mod 800, logic_gcd 500, math_sub 400, story_qa 300; lr 2e-5, 374 steps, 1.36M tokens, 7.4 min) -> **`s10_ntk_contpretrain_500m_sft2/latest.pt` = adopted core**: official **338/360 = 93.89%**; NLL 4.3236; MMLU 28/100, ARC 22/100, Hella 26/100, Wino 53/100, GSM8K 0/20, official mini 58/60 = 96.7%.
+- Rebuilt tool stack on adopted core:
+  1. search-tools SFT (frozen experts, 252 steps / 2 epochs, 0.93M tokens, 2.1 min, lr 1.5e-4) -> `s10_ntk_500m_tools/latest.pt`
+  2. gated passkey adapter (rank 16, 98,304 params, 300 steps, 445 s, lr 5e-4) -> `s10_ntk_500m_tools_la/step_0300.pt`
+  3. LoRA `calc_logic` (rank 32, 366 steps, 1.29M tokens, 3.1 min, lr 7e-4) -> `s10_ntk_500m_tools_la_lora32/latest.pt`
+  4. LoRA `run_py_multihop` v3 (rank 32, 540 steps, 2.10M tokens, 4.7 min, lr 7e-4) -> **`s10_ntk_500m_tools_la_lora_v3/latest.pt` = adopted tool**
+- Regression gates on adopted stack: search tools standalone 19/20 calls & 19/20 answers; passkey standalone 32/36 = 88.9%; calc_logic 43/45 = 95.6% (greedy & ToT=4; mod 15/15, bool 13/15, truth 15/15); run_py standalone 30/30 = 100% (knights 12/12, py_output 10/10, error recovery 8/8); Dispatcher (`eval_dispatcher_new.json`): official **343/360 = 95.3%** (routes pure 332, logic_calc 25, code_execution 3), search tools 17/20 calls & 16/20 answers, logic 43/45, passkey 9/9, knights 12/12, multi-hop 7/8.
+- Dispatcher defaults switched to `s10_ntk_contpretrain_500m_sft2/latest.pt` (core) and `s10_ntk_500m_tools_la_lora_v3/latest.pt` (tool); `serve_ui.py`, `eval_dispatcher.py`, `public_bench.py` defaults updated; Web UI benchmark strings updated.
+- Release checkpoints: `scripts/make_release_ckpt.py` bakes EMA shadow into weights and strips optimizer (`core_500m_sft2.pt` 568.1 MiB, `tool_500m_v3.pt` 570.0 MiB); `scripts/verify_release_ckpt.py` confirms bit-identical logits (0.0 diff) for core and tool (all LoRAs).
+- Tests: 192 passed, 1 skipped.

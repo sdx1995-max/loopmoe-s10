@@ -40,8 +40,8 @@ def extract_instr(prompt: str) -> str:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--core", default=str(ROOT / "checkpoints" / "s10_ntk" / "init.pt"))
-    ap.add_argument("--tool", default=str(ROOT / "checkpoints" / "s10_ntk_tools_la_lora_final" / "latest.pt"))
+    ap.add_argument("--core", default=str(ROOT / "checkpoints" / "s10_ntk_contpretrain_500m_sft2" / "latest.pt"))
+    ap.add_argument("--tool", default=str(ROOT / "checkpoints" / "s10_ntk_500m_tools_la_lora_v3" / "latest.pt"))
     ap.add_argument("--out", default=str(ROOT / "reports_s10" / "eval_dispatcher.json"))
     ap.add_argument("--device", default="cuda")
     args = ap.parse_args()

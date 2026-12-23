@@ -29,10 +29,10 @@ DEFAULT_LIMITS = {"mmlu": 20, "arc_easy": 500, "hellaswag": 500, "winogrande": 5
 
 
 class LoopMoELM(LM):
-    def __init__(self, device: str = "cuda"):
+    def __init__(self, device: str = "cuda", ckpt: str | None = None):
         super().__init__()
         self._device = device
-        self.model = LoopMoECoreModel(device=device)
+        self.model = LoopMoECoreModel(device=device, ckpt=ckpt)
 
     def loglikelihood(self, requests):
         out = []
@@ -67,18 +67,22 @@ def main(argv=None) -> int:
     ap.add_argument("--tasks", default="arc_easy,hellaswag,winogrande,truthfulqa_mc1,gsm8k,mbpp,humaneval,ifeval,mmlu")
     ap.add_argument("--limit", type=int, default=None, help="override per-task limit")
     ap.add_argument("--mmlu-limit", type=int, default=None)
+    ap.add_argument("--gsm8k-limit", type=int, default=None)
+    ap.add_argument("--checkpoint", default=None)
     ap.add_argument("--device", default="cuda")
     ap.add_argument("--out", default=str(ROOT / "reports_s10" / "lm_eval_loopmoe.json"))
     args = ap.parse_args(argv)
     from lm_eval import simple_evaluate
 
-    lm = LoopMoELM(device=args.device)
+    lm = LoopMoELM(device=args.device, ckpt=args.checkpoint)
     out_path = Path(args.out)
     report = json.loads(out_path.read_text(encoding="utf-8")) if out_path.exists() else {}
     for task in [t.strip() for t in args.tasks.split(",") if t.strip()]:
         limit = args.limit if args.limit is not None else DEFAULT_LIMITS.get(task, 100)
         if task == "mmlu" and args.mmlu_limit is not None:
             limit = args.mmlu_limit
+        if task == "gsm8k" and args.gsm8k_limit is not None:
+            limit = args.gsm8k_limit
         fewshot = 5 if task == "mmlu" else 0
         t0 = time.time()
         print(f"[lm_eval] task={task} limit={limit} fewshot={fewshot}", flush=True)

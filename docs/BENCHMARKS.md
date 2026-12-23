@@ -3,9 +3,67 @@
 All numbers were measured locally on an RTX 3070 Ti (8 GB VRAM, 32 GB RAM) with fixed
 seeds/task sets. Raw reports live in `reports_s10/` (JSON + logs).
 
+> **Two stacks.** Sections 1–4 document the **v1.0 legacy stack** (core `s10_ntk/init.pt`,
+> tool `s10_ntk_tools_la_lora_v3/latest.pt`). The **current adopted stack** is the 500m
+> continued-pretraining stack below (2026-12-23).
+
 ---
 
-## 1. Dispatcher end-to-end (`eval_dispatcher.json`)
+## 0. Adopted stack — 500m continued pretraining (2026-12-23)
+
+### Continued pretraining + SFT replay
+
+| Stage | Tokens / steps | Time | Official 360 | Held-out NLL |
+|---|---|---|---|---|
+| Legacy core (`s10_ntk/init.pt`) | — | — | 332/360 = 92.22% | 5.587 |
+| +100M continued pretraining (`s10_ntk_contpretrain_100m`) | 100.01M / 12,208 | 272.0 min | — | 3.915 (pre-gate) |
+| +290M continued pretraining (`s10_ntk_contpretrain_500m`) | 290.00M / 35,401 | 582.9 min | 325/360 = 90.28% | 3.814 |
+| SFT replay 1 (`recovery_mix.jsonl`, 16k replay, lr 5e-5) | 2.64M / 999 | 14.9 min | 330/360 = 91.67% | 4.224 |
+| **SFT replay 2 (targeted mix, lr 2e-5) → adopted core** | 1.36M / 374 | 7.4 min | **338/360 = 93.89%** | 4.324 |
+
+The continued-pretraining data manifest `pretrain_v2` has 1.48B tokens across 38 streams
+(english/code/math/logic/instruct); runs used grad checkpointing, seq 1024, micro-batch 4,
+grad-accum 2, lr 1e-4, no-mixture/no-curriculum, warm-started from `s10_ntk/init.pt`.
+SFT replay 2 mix (`data/sft/recovery_mix2.jsonl`, 6,000 examples): `code_output` 2,500,
+`logic_truth` 1,500, `logic_mod` 800, `logic_gcd` 500, `math_sub` 400, `story_qa` 300.
+
+Pre-SFT 500m base lm-eval (official harness, `reports_s10/lm_eval_loopmoe_500m.json`):
+MMLU 24.65% (1140, 5-shot), ARC-Easy 30.8%/33.0% norm (500), HellaSwag 34.2%/36.8% norm (500),
+WinoGrande 48.0% (500), TruthfulQA MC1 26.33% (300), GSM8K 200 strict 2.0% / flexible 3.5%.
+Micro-eval of the final SFT2 core (`post_gate_500m_sft2.json`): MMLU 28/100, ARC-Easy 22/100,
+HellaSwag 26/100, WinoGrande 53/100, GSM8K 0/20, official mini 58/60 = 96.7%.
+
+### Rebuilt tool stack (same 4 recipes on the new base)
+
+| Step | Checkpoint | Recipe | Time |
+|---|---|---|---|
+| 1. Search-tools SFT | `s10_ntk_500m_tools/latest.pt` | frozen experts, 252 steps / 2 epochs, lr 1.5e-4 | 2.1 min |
+| 2. Gated passkey adapter | `s10_ntk_500m_tools_la/step_0300.pt` | rank 16, 98,304 params, 300 steps, lr 5e-4 | 7.4 min |
+| 3. LoRA `calc_logic` | `s10_ntk_500m_tools_la_lora32/latest.pt` | rank 32, 366 steps, lr 7e-4 | 3.1 min |
+| 4. LoRA `run_py_multihop` v3 | `s10_ntk_500m_tools_la_lora_v3/latest.pt` | rank 32, 540 steps, lr 7e-4 | 4.7 min |
+
+### Regression gates — adopted vs legacy
+
+| Gate | Legacy v1.0 | **Adopted 500m stack** |
+|---|---|---|
+| Official 360 (Dispatcher) | 334/360 = 92.8% | **343/360 = 95.3%** (routes: 332 pure, 25 logic, 3 code_execution) |
+| Official 360 (core alone) | 332/360 = 92.2% | **338/360 = 93.9%** |
+| Search tools standalone (20) | 20/20 calls, 18/20 answers | **19/20 calls & 19/20 answers** |
+| Search tools in Dispatcher (20) | 18/20 calls, 15/20 answers | **17/20 calls, 16/20 answers** |
+| Passkey 2k–8k standalone | 36/36 = 100% | **32/36 = 88.9%** |
+| Passkey in Dispatcher (9) | 9/9 | **9/9** |
+| CALC logic (45) | 82.2% greedy / 86.7% ToT=4 | **43/45 = 95.6%** (greedy & ToT=4; mod 15/15, bool 13/15, truth 15/15) |
+| RUN_PY standalone (30) | 29/30 = 96.7% | **30/30 = 100%** (knights 12/12, py_output 10/10, error recovery 8/8) |
+| RUN_PY in Dispatcher | knights 12/12, multi-hop 8/8 | knights 12/12, multi-hop 7/8 |
+
+Note: the adopted dispatcher routes 3 `logic_knights` tasks in the official bank to
+tool + `run_py_multihop` (`code_execution`). Release checkpoints
+(`checkpoints/release_v1.1/core_500m_sft2.pt`, `tool_500m_v3.pt`) are weights-only copies
+with the EMA shadow baked in and verified bit-identical logits (`verify_release_ckpt.py`).
+
+---
+
+## 1. Legacy v1.0 — Dispatcher end-to-end (`eval_dispatcher.json`)
 
 | Suite | Result |
 |---|---|
@@ -20,7 +78,7 @@ official synthetic bank route to tool + `run_py_multihop` instead of core.
 
 ---
 
-## 2. CALC logic LoRA (`eval_logic_calc.py`, 45 held-out tasks)
+## 2. Legacy v1.0 — CALC logic LoRA (`eval_logic_calc.py`, 45 held-out tasks)
 
 | Metric | base `step_0300` | + LoRA `calc_logic` |
 |---|---|---|
@@ -45,7 +103,7 @@ Recheck after restoring the training-time `TOOLS_BLOCK`: 38/45 = 84.4%.
 
 ---
 
-## 3. RUN_PY agent eval (`eval_runpy.py`, 30 held-out tasks)
+## 3. Legacy v1.0 — RUN_PY agent eval (`eval_runpy.py`, 30 held-out tasks)
 
 | Task (agent mode, 30 held-out) | baseline (LoRA none) | + LoRA run_py v1 | v2 (2-arg helper) | **v3 (single-string `solve_knights(text)`)** |
 |---|---|---|---|---|
@@ -63,7 +121,7 @@ Recheck after restoring the training-time `TOOLS_BLOCK`: 38/45 = 84.4%.
 
 ---
 
-## 4. Other suites
+## 4. Legacy v1.0 — Other suites
 
 | Suite | Result | Notes |
 |---|---|---|
@@ -84,7 +142,13 @@ Recheck after restoring the training-time `TOOLS_BLOCK`: 38/45 = 84.4%.
 
 | Report | Contents |
 |---|---|
-| `eval_dispatcher.json` | official 360 routing, search tools, CALC logic, passkey, runpy intents |
+| `eval_dispatcher_new.json` | **adopted 500m stack**: official 360 routing, search tools, CALC logic, passkey, runpy intents |
+| `eval_official_500m_sft2.json`, `eval_official_500m_sft.json`, `eval_official_500m.json` | official 360 for SFT2 (adopted), SFT1 and pre-SFT 500m base |
+| `post_gate_500m*.json`, `pre_gate_100m.json` | held-out NLL + micro benchmarks (MMLU/ARC/Hella/Wino/GSM8K + official mini) |
+| `lm_eval_loopmoe_500m.json` | official lm-eval on the pre-SFT 500m base (MMLU/ARC/Hella/Wino/TruthfulQA/GSM8K) |
+| `eval_search_tools_new.json`, `passkey_new.json`, `eval_logic_tot4_new.json`, `eval_runpy_new.json` | **adopted 500m stack** standalone gates |
+| `cont_pretrain_100m_gc.log`, `cont_pretrain_500m.log`, `sft_recovery_500m.log`, `sft_recovery2_500m.log`, `rebuild_tools_*.log` | continued-pretraining, SFT replay and tool-stack rebuild logs |
+| `eval_dispatcher.json` | legacy v1.0 Dispatcher report |
 | `eval_logic_tot4.json`, `eval_logic_tot4_recheck.json` | CALC logic greedy/ToT |
 | `eval_runpy_v3.json`, `eval_runpy_v3_recheck.json` | RUN_PY knights/py_output/error recovery |
 | `eval_search_tools_*.json` | standalone search tools with/without reranker |

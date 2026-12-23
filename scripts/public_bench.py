@@ -49,7 +49,7 @@ from scripts.stress_eval import canon_bool, canon_choice, extract_code  # noqa: 
 
 BENCH_DIR = ROOT / "downloads" / "bench"
 CORE_CKPT = ROOT / "checkpoints" / "s10_ntk" / "init.pt"
-TOOL_CKPT = ROOT / "checkpoints" / "s10_ntk_tools_la_lora_v3" / "latest.pt"
+TOOL_CKPT = ROOT / "checkpoints" / "s10_ntk_500m_tools_la_lora_v3" / "latest.pt"
 
 HF_MODELS = {
     "smollm2-135m": "HuggingFaceTB/SmolLM2-135M",

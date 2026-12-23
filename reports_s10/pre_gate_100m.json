@@ -1,0 +1,57 @@
+{
+ "checkpoint": "F:\\ai apo arxh\\checkpoints\\s10_ntk_contpretrain_100m\\latest.pt",
+ "base": "F:\\ai apo arxh\\checkpoints\\s10_ntk\\init.pt",
+ "nll": {
+  "base": 5.5871,
+  "new": 3.9153,
+  "delta": -1.6718,
+  "docs": 12
+ },
+ "micro": {
+  "mmlu": {
+   "ok": 27,
+   "n": 100,
+   "acc": 0.27,
+   "elapsed_s": 31.6
+  },
+  "arc_easy": {
+   "ok": 25,
+   "n": 100,
+   "acc": 0.25,
+   "elapsed_s": 24.2
+  },
+  "hellaswag": {
+   "ok": 24,
+   "n": 100,
+   "acc": 0.24,
+   "elapsed_s": 25.3
+  },
+  "winogrande": {
+   "ok": 54,
+   "n": 100,
+   "acc": 0.54,
+   "elapsed_s": 12.2
+  },
+  "gsm8k": {
+   "ok": 0,
+   "n": 20,
+   "acc": 0.0,
+   "elapsed_s": 136.8
+  }
+ },
+ "official_mini": {
+  "ok": 54,
+  "n": 60,
+  "acc": 0.9
+ },
+ "baseline_ref": {
+  "mmlu": 0.249,
+  "arc_easy": 0.292,
+  "hellaswag": 0.332,
+  "winogrande": 0.47,
+  "gsm8k_lite": 0.035,
+  "official": 0.922,
+  "nll_note": "higher is worse"
+ },
+ "elapsed_s": 268.5
+}

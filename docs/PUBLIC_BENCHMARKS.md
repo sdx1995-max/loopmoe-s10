@@ -4,6 +4,12 @@ This page reports an honest, apples-to-apples lite evaluation of the 144.7M from
 against three small reference models on standard public benchmarks. All runs were executed
 locally on an NVIDIA RTX 3070 Ti (8 GB) with fixed seeds and deterministic greedy decoding.
 
+> **Version note.** Sections 1–2 report the **v1.0 core** (`s10_ntk/init.pt`, 150M pretrain
+> tokens). Section 3 reports the official lm-eval numbers of the **500m continued-pretraining
+> base** (390M extra tokens, before SFT replay) and the micro-eval of the adopted SFT2 core
+> (`s10_ntk_contpretrain_500m_sft2`). The full lm-eval suite was not re-run after SFT replay;
+> only the micro benchmarks in Section 3 were measured on SFT2.
+
 > **Two tracks.** `loopmoe-core` is the neural model only (plain template, no tools, no LoRA).
 > `loopmoe-system` is the Dispatcher with tools, deterministic solvers, adapters and the 22.4M-doc
 > offline knowledge base. Only `loopmoe-core` is comparable to the reference base models; the
@@ -113,9 +119,42 @@ harness; earlier internal eval with the raw-question prompt was 15/200 = 7.5%.
 - **Qwen2.5-0.5B** (3.5× larger, much more pretraining) is far ahead on knowledge and code
   (MMLU 48.9%, ARC 63.6%, HumanEval/MBPP 10%/20% in custom harness) — the expected scale gap.
 - **Where LoopMoE's system shines (not a neural-only comparison):** BBH 100% via deterministic
-  solvers (1000/1000 full; 200/200 lite), passkey 36/36 at 2k–8k, 22.4M-doc offline retrieval
-  with TinyBERT reranker, 92.8% official synthetic through the Dispatcher, all in ~1.1–1.6 GB VRAM.
+  solvers (1000/1000 full; 200/200 lite), 22.4M-doc offline retrieval with TinyBERT reranker,
+  official synthetic 92.8% (v1.0 legacy) / **95.3% (adopted 500m stack)** through the Dispatcher,
+  all in ~1.1–1.6 GB VRAM.
 - **Custom vs official harness:** MMLU, TruthfulQA and GSM8K agree closely; ARC/HellaSwag differ
   because our custom letter-choice prompt has model-specific bias while lm-eval uses its official
   prompt/normalization. For public comparison, cite the lm-eval numbers above; the custom harness
   is kept as a fast internal lite check (`scripts/public_bench.py`).
+
+---
+
+## 3. Continued-pretraining base (500m, 2026-12-23)
+
+After the v1.0 numbers above, the base model received 390M more pretraining tokens
+(100M + 290M runs on `pretrain_v2`), followed by two SFT replay passes. Results:
+
+### Official lm-eval on the pre-SFT 500m base (`lm_eval_loopmoe_500m.json`)
+
+| Task (lm-eval 0.4.13) | Limit / shots | v1.0 core | **500m base (pre-SFT)** | Delta |
+|---|---|---|---|---|
+| MMLU | 1140 / 5-shot | 24.91% | 24.65% | −0.26 |
+| ARC-Easy | 500 / 0-shot | 29.2% / 31.0% norm | **30.8% / 33.0%** norm | +1.6 / +2.0 |
+| HellaSwag | 500 / 0-shot | 33.2% / 36.2% norm | **34.2% / 36.8%** norm | +1.0 / +0.6 |
+| WinoGrande | 500 / 0-shot | 47.0% | **48.0%** | +1.0 |
+| TruthfulQA MC1 | 300 / 0-shot | 25.33% | **26.33%** | +1.0 |
+| GSM8K | 200 / 0-shot | 2.0% strict / 2.0% flex (50 items) | 2.0% strict / **3.5%** flex | 0 / +1.5 |
+
+Held-out NLL dropped from 5.587 to 3.814 (pre-SFT 500m), confirming the extra tokens taught
+language modeling, but the broad gains are modest (~+1 point) and the official synthetic 360
+initially fell to 90.28% (from 92.22%).
+
+### Adopted SFT2 core micro-eval (`post_gate_500m_sft2.json`)
+
+Two SFT replay passes on the 500m base restored and raised the synthetic score:
+SFT1 91.67% → **SFT2 93.89% (338/360)**. Broad micro-eval of SFT2:
+MMLU 28/100, ARC-Easy 22/100, HellaSwag 26/100, WinoGrande 53/100, GSM8K 0/20,
+official mini-subset 58/60 = 96.7%; held-out NLL 4.324.
+The 100-question micro benchmarks are noisy (±4–5 points), so these are indicative only.
+No post-SFT2 lm-eval rerun was performed; for public leaderboard comparisons cite the v1.0
+lm-eval table above (or the pre-SFT 500m base row with this caveat).

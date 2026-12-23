@@ -19,8 +19,8 @@ from pathlib import Path
 from typing import Optional
 
 ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_CORE = ROOT / "checkpoints" / "s10_ntk" / "init.pt"
-DEFAULT_TOOL = ROOT / "checkpoints" / "s10_ntk_tools_la_lora_v3" / "latest.pt"
+DEFAULT_CORE = ROOT / "checkpoints" / "s10_ntk_contpretrain_500m_sft2" / "latest.pt"
+DEFAULT_TOOL = ROOT / "checkpoints" / "s10_ntk_500m_tools_la_lora_v3" / "latest.pt"
 
 _RE_LOGIC_MOD = re.compile(r"remainder when \d+ is divided by \d+|what is \d+\s*mod\s*\d+", re.I)
 _RE_LOGIC_BOOL = re.compile(r"evaluate the boolean expression", re.I)

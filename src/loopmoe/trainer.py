@@ -299,7 +299,7 @@ class Trainer:
         if "torch_rng_state" in state:
             torch.set_rng_state(state["torch_rng_state"])
         if self.device.type == "cuda" and state.get("cuda_rng_state"):
-            states = [s.to("cuda") if torch.is_tensor(s) else s for s in state["cuda_rng_state"]]
+            states = [s.cpu().to(torch.uint8) if torch.is_tensor(s) else s for s in state["cuda_rng_state"]]
             torch.cuda.set_rng_state_all(states)
         if self.curriculum is not None and state.get("curriculum"):
             self.curriculum.load_state_dict(state["curriculum"])

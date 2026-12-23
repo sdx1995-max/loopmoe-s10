@@ -127,8 +127,8 @@ PORTFOLIO_HTML = r"""<!doctype html>
     <div class="card">
       <h2>Winning components</h2>
       <table>
-        <tr><td><b>Core</b></td><td class="mut">s10_ntk/init.pt — official 92.2%, plain reasoning, no LoRA</td></tr>
-        <tr><td><b>Tool model</b></td><td class="mut">s10_ntk_tools_la_lora_v3 — base + gated passkey (36/36) + calc_logic + run_py_multihop</td></tr>
+        <tr><td><b>Core</b></td><td class="mut">s10_ntk_contpretrain_500m_sft2 — official 93.9% (338/360), 390M-token continued pretraining + SFT replay, no LoRA</td></tr>
+        <tr><td><b>Tool model</b></td><td class="mut">s10_ntk_500m_tools_la_lora_v3 — new base + search-tools SFT + gated passkey (32/36 standalone, 9/9 dispatcher) + calc_logic (43/45) + run_py_multihop (30/30)</td></tr>
         <tr><td><b>Solvers</b></td><td class="mut">boolean / arithmetic / ordering / counting — exact, 0 VRAM</td></tr>
         <tr><td><b>Knowledge</b></td><td class="mut">wiki, code, science, books, general_qa — 22,393,495 docs, 49.69 GB + TinyBERT reranker</td></tr>
         <tr><td><b>Tools</b></td><td class="mut">CALC, RUN_PY, NOTE, 5 search_*, WRITE_FILE, READ_SYMBOL, REPO_MAP, RUN_TESTS, word_count, unit_convert, date, lookup</td></tr>

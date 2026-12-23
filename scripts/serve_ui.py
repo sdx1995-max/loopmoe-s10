@@ -30,14 +30,14 @@ from loopmoe.portfolio_webui import PORTFOLIO_HTML  # noqa: E402
 from loopmoe.tokenizer import BPETokenizer  # noqa: E402
 
 BENCHMARKS = {
-    "dispatcher_official": "334/360 = 92.8%",
-    "core_official": "332/360 = 92.2%",
+    "dispatcher_official": "343/360 = 95.3%",
+    "core_official": "338/360 = 93.9%",
     "bbh_4_tasks": "1000/1000 = 100%",
-    "passkey_2k_8k": "36/36 = 100%",
-    "search_tools": "20/20 calls (18/20 in dispatcher)",
-    "calc_logic_45": "82.2% greedy / 86.7% ToT=4 (recheck 84.4%)",
-    "runpy_30": "29/30 = 96.7% (knights 12/12)",
-    "gsm8k_200": "15/200 = 7.5% (limit)",
+    "passkey_2k_8k": "9/9 dispatcher · 32/36 standalone (88.9%)",
+    "search_tools": "19/20 standalone calls · 17/20 dispatcher calls, 16/20 answers",
+    "calc_logic_45": "43/45 = 95.6% (greedy & ToT=4)",
+    "runpy_30": "30/30 = 100% (knights 12/12)",
+    "gsm8k_200": "7.5% (previous core; 0/20 new micro)",
     "mbpp_30": "0/30 (limit)",
 }
 KNOWLEDGE_DOCS = 22_393_495
@@ -170,8 +170,8 @@ def main(argv=None) -> int:
     ap.add_argument("--host", default="127.0.0.1")
     ap.add_argument("--port", type=int, default=7899)
     ap.add_argument("--device", default="auto")
-    ap.add_argument("--core", default=str(ROOT / "checkpoints" / "s10_ntk" / "init.pt"))
-    ap.add_argument("--tool", default=str(ROOT / "checkpoints" / "s10_ntk_tools_la_lora_v3" / "latest.pt"))
+    ap.add_argument("--core", default=str(ROOT / "checkpoints" / "s10_ntk_contpretrain_500m_sft2" / "latest.pt"))
+    ap.add_argument("--tool", default=str(ROOT / "checkpoints" / "s10_ntk_500m_tools_la_lora_v3" / "latest.pt"))
     ap.add_argument("--tokenizer", default=str(ROOT / "data" / "tokenizer.json"))
     ap.add_argument("--tot", type=int, default=4)
     ap.add_argument("--verbose", action="store_true")

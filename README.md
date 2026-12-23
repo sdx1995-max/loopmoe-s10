@@ -12,15 +12,15 @@ knowledge base, sandboxed Python execution, FSM-guided decoding and a rule-based
 | **Runtime VRAM** | **~1.1–1.6 GB** (measured reserved; ~2.1 GB during GRPO training) |
 | **Architecture** | 2 looped blocks × 3 loops, d_model 512, 8 heads, 20 routed experts (top-2) + 1 shared, d_ff 2048 |
 | **Context** | dynamic NTK RoPE (α=8) + dynamic attention temperature: 8k–16k tokens, gated passkey adapter (rank 16) |
-| **Official synthetic benchmark** | **334/360 = 92.8%** through the Dispatcher (core alone 332/360 = 92.2%) |
+| **Official synthetic benchmark** | **343/360 = 95.3%** through the Dispatcher (core alone 338/360 = 93.9%) |
 | **BBH (4 tasks)** | **1000/1000 = 100%** via deterministic symbolic solvers (not the neural model) |
 | **Knowledge** | 22,393,495 docs / 49.69 GB across 5 offline SQLite+FTS5 databases + CPU TinyBERT reranker |
 | **Tests** | 192 passed, 1 skipped |
 
 > **Honest scope:** the system is excellent at structured reasoning, symbolic logic, tool use,
-> retrieval and long-context passkey tasks. **GSM8K (7.5% on 200 held-out tasks) and MBPP (0/30)
-> are the known limits of the 144M model** — see [Benchmarks](#benchmarks-measured) and
-> [Limits & negative results](#limits--negative-results).
+> retrieval and long-context passkey tasks. **GSM8K (15/200 = 7.5% on the legacy core; 0/20 on
+> the new core micro-eval) and MBPP (0/30) are the known limits of the 144M model** — see
+> [Benchmarks](#benchmarks-measured) and [Limits & negative results](#limits--negative-results).
 
 ---
 
@@ -48,25 +48,31 @@ start_ui.bat
 
 The CLI/Web UI load the two winning checkpoints:
 
-- **Core:** `checkpoints/s10_ntk/init.pt` (92.2% official; plain reasoning, all LoRA off)
-- **Tool:** `checkpoints/s10_ntk_tools_la_lora_v3/latest.pt` (base + gated passkey adapter +
-  `calc_logic` + `run_py_multihop` LoRA adapters)
+- **Core:** `checkpoints/s10_ntk_contpretrain_500m_sft2/latest.pt` (93.9% official; 390M-token continued pretraining + SFT replay; plain reasoning, all LoRA off)
+- **Tool:** `checkpoints/s10_ntk_500m_tools_la_lora_v3/latest.pt` (new base + search-tools SFT + gated passkey adapter + `calc_logic` + `run_py_multihop` v3)
 
 ### Download model weights
 
 The tokenizer (`data/tokenizer.json`) and lookup table (`data/lookup.json`) are in the repo.
-The two winning checkpoints are attached to the GitHub Release
-[`v1.0`](https://github.com/sdx1995-max/loopmoe-s10/releases/tag/v1.0):
+The current weights are attached to GitHub Release
+[`v1.1`](https://github.com/sdx1995-max/loopmoe-s10/releases/tag/v1.1) (500m continued-pretraining
+stack, weights-only with EMA baked in; verified bit-identical logits to the training checkpoints):
 
 | File | Size | Place at |
+|---|---|---|
+| [`core_500m_sft2.pt`](https://github.com/sdx1995-max/loopmoe-s10/releases/download/v1.1/core_500m_sft2.pt) | 568 MB | `checkpoints/s10_ntk_contpretrain_500m_sft2/latest.pt` |
+| [`tool_500m_v3.pt`](https://github.com/sdx1995-max/loopmoe-s10/releases/download/v1.1/tool_500m_v3.pt) | 570 MB | `checkpoints/s10_ntk_500m_tools_la_lora_v3/latest.pt` |
+
+Legacy Release [`v1.0`](https://github.com/sdx1995-max/loopmoe-s10/releases/tag/v1.0) keeps the
+earlier checkpoints (`s10_ntk/init.pt` 92.2% official and `s10_ntk_tools_la_lora_v3/latest.pt`):
+
+| File | Size | Legacy placement |
 |---|---|---|
 | [`init.pt`](https://github.com/sdx1995-max/loopmoe-s10/releases/download/v1.0/init.pt) | 568 MB | `checkpoints/s10_ntk/init.pt` |
 | [`latest.pt`](https://github.com/sdx1995-max/loopmoe-s10/releases/download/v1.0/latest.pt) | 556 MB | `checkpoints/s10_ntk_tools_la_lora_v3/latest.pt` |
 
-```powershell
-New-Item -ItemType Directory -Force checkpoints\s10_ntk, checkpoints\s10_ntk_tools_la_lora_v3 | Out-Null
-# download the two files above (e.g. curl -L -o ...) and place them at the paths in the table
-```
+To run with the legacy v1.0 files, pass `--core` / `--tool` explicitly or place them at the
+legacy paths.
 
 ---
 
@@ -76,17 +82,18 @@ All numbers are from the local evaluation reports in `reports_s10/`. Task sets a
 
 | Suite | Result | Notes |
 |---|---|---|
-| Official synthetic 360 (Dispatcher) | **334/360 = 92.8%** | core 332/360 = 92.2%; 25 logic tasks routed to `calc_logic` |
+| Official synthetic 360 (Dispatcher) | **343/360 = 95.3%** | core 338/360 = 93.9%; 25 logic tasks routed to `calc_logic` |
+| Held-out NLL (continued-pretrain core) | **4.32** (was 5.59 before 390M tokens) | 100M checkpoint 3.92, pre-SFT 500m 3.81 |
 | BBH boolean_expressions | **250/250 = 100%** | deterministic symbolic solver |
 | BBH multistep_arithmetic_two | **250/250 = 100%** | deterministic symbolic solver |
 | BBH logical_deduction_three_objects | **250/250 = 100%** | deterministic symbolic solver |
 | BBH object_counting | **250/250 = 100%** | deterministic symbolic solver |
-| Long-context passkey 2k–8k (36 trials) | **36/36 = 100%** | tool base + gated long adapter (active only T > 1024) |
+| Long-context passkey 2k–8k | **9/9 dispatcher · 32/36 standalone = 88.9%** | tool base + gated long adapter (active only T > 1024) |
 | Long-context NLL (held-out) | **5.49 @ 8k / 5.62 @ 16k** | flat vs short-context |
-| Search tools (20 held-out) | **20/20 calls** standalone, 18/20 in dispatcher; **19/20 top-1** with TinyBERT reranker | 22.4M-doc offline retrieval |
-| CALC logic (45 tasks) | **82.2% greedy / 86.7% ToT=4** (recheck 84.4%) | mod 100%, bool 73%, truth 73→87% with ToT |
-| RUN_PY agent eval (30 tasks) | **29/30 = 96.7%** | knights 12/12, py_output 10/10, error recovery 7/8 |
-| GSM8K test subset (200 tasks) | **15/200 = 7.5%** | 144M model limit (core, greedy) |
+| Search tools (20 held-out) | **19/20 calls** standalone (17/20 calls, 16/20 answers in dispatcher); **19/20 top-1** with TinyBERT reranker | 22.4M-doc offline retrieval |
+| CALC logic (45 tasks) | **43/45 = 95.6%** (greedy & ToT=4) | mod 15/15, bool 13/15, truth 15/15 |
+| RUN_PY agent eval (30 tasks) | **30/30 = 100%** | knights 12/12, py_output 10/10, error recovery 8/8 |
+| GSM8K test subset (200 tasks) | **15/200 = 7.5%** | legacy core, greedy (new core micro-eval 0/20) |
 | MBPP sanitized test (30 tasks) | **0/30** | 144M model limit (standard prompt incl. example test) |
 | Stress subset combined (130) | **64/130 = 49.2%** | GSM8K 4/40, BBH 60/60 (solvers), MBPP 0/30 |
 
@@ -118,7 +125,7 @@ tokens ──► embedding ──► loop 1..3: [ block 0, block 1 ] ──► R
 - **Looped transformer:** 2 blocks applied 3 times with learned `loop_emb[t]` and input gating.
 - **Sparse MoE:** 20 routed experts + 1 shared, top-2 routing → 144.7M total but only ~23M active per token.
 - **Dynamic NTK + dynamic temperature:** zero-shot context extension to 8k/16k while remaining
-  bit-identical to the base model for T ≤ 1024 (core official stays 92.2%).
+  bit-identical to the base model for T ≤ 1024 (core official stays ~93.9%).
 - **Gated passkey adapter:** 98,304 parameters, active only above 1024 tokens; short-context
   logits are bit-identical to the base tool model (87.8% official preserved).
 - **Switchable LoRA:** rank-32 adapters on attention qkv/o (196,608 parameters each) with
@@ -174,13 +181,17 @@ Retrieval: FTS5 top-10 → CPU cross-encoder reranker (`cross-encoder/ms-marco-T
 | Stage | Details | Time |
 |---|---|---|
 | Pretrain | 150M tokens, 72.4M model (10 experts) | 103.6 min (~26k tok/s) |
+| Continued pretraining | +390M tokens (100M + 290M runs on `pretrain_v2` 1.48B-token manifest), grad checkpointing, ~8.3k tok/s | 272 + 583 min |
+| SFT replay recovery | 2 passes on the 500m base (16k replay + 6k targeted mix, lr 5e-5 then 2e-5) | 14.9 + 7.4 min |
 | Expert-growth SFT | 5 curriculum stages, grow experts 2048→3072 one by one, ~7M tokens each | ~10 min/stage |
 | GRPO | 2 rounds, selective experts 0–2 + routers | ~2.5 h/50 steps |
 | LoRA adapters | rank 32, 196,608 params, ~1–5 min per adapter | minutes |
 | Long adapter | gated rank 16, 300 steps | 8.5 min |
 
 Final tool base: `checkpoints/s10_ntk_tools_la/step_0300.pt` (official 87.8%, search tools 20/20,
-passkey 36/36). Active LoRA checkpoint: `s10_ntk_tools_la_lora_v3/latest.pt`.
+passkey 36/36). v1.0 active LoRA checkpoint: `s10_ntk_tools_la_lora_v3/latest.pt`.
+Current (500m continued-pretraining) tool stack: `checkpoints/s10_ntk_500m_tools_la_lora_v3/latest.pt`
+(search tools 19/20, passkey 32/36, calc_logic 43/45, run_py 30/30; Dispatcher official 343/360 = 95.3%).
 
 ---
 
@@ -206,9 +217,10 @@ start_ui.bat           Windows launcher for the Web UI
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -q
 .\.venv\Scripts\python.exe scripts\eval_dispatcher.py          # official 360 + search + logic + passkey + runpy
-.\.venv\Scripts\python.exe scripts\eval_logic_calc.py --checkpoint checkpoints\s10_ntk_tools_la_lora_v3\latest.pt --lora calc_logic --tot 4
-.\.venv\Scripts\python.exe scripts\eval_runpy.py --checkpoint checkpoints\s10_ntk_tools_la_lora_v3\latest.pt --lora run_py_multihop
-.\.venv\Scripts\python.exe scripts\eval_search_tools.py --checkpoint checkpoints\s10_ntk_tools_la\step_0300.pt --k 1
+.\.venv\Scripts\python.exe scripts\eval_logic_calc.py --checkpoint checkpoints\s10_ntk_500m_tools_la_lora_v3\latest.pt --lora calc_logic --tot 4
+.\.venv\Scripts\python.exe scripts\eval_runpy.py --checkpoint checkpoints\s10_ntk_500m_tools_la_lora_v3\latest.pt --lora run_py_multihop
+.\.venv\Scripts\python.exe scripts\eval_search_tools.py --checkpoint checkpoints\s10_ntk_500m_tools_la_lora_v3\latest.pt --k 1
+.\.venv\Scripts\python.exe scripts\eval_official_core.py --checkpoint checkpoints\s10_ntk_contpretrain_500m_sft2\latest.pt
 .\.venv\Scripts\python.exe scripts\eval_gsm8k_core.py --n 200
 .\.venv\Scripts\python.exe scripts\stress_eval.py --label after --gsm8k-n 40 --bbh-n 15 --mbpp-n 30
 ```
