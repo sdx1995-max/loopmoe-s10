@@ -58,8 +58,10 @@ HellaSwag 26/100, WinoGrande 53/100, GSM8K 0/20, official mini 58/60 = 96.7%.
 
 Note: the adopted dispatcher routes 3 `logic_knights` tasks in the official bank to
 tool + `run_py_multihop` (`code_execution`). Release checkpoints
-(`checkpoints/release_v1.1/core_500m_sft2.pt`, `tool_500m_v3.pt`) are weights-only copies
-with the EMA shadow baked in and verified bit-identical logits (`verify_release_ckpt.py`).
+(`checkpoints/release_v1.1/core_500m_sft2.pt`, `tool_500m_v3.pt`, attached to GitHub release
+v1.1) are weights-only copies with the EMA shadow baked in; `verify_release_ckpt.py` confirms
+bit-identical logits (0.0 diff) and the release core re-ran official 360 at 338/360 = 93.89%
+(`reports_s10/eval_official_release_core.json`).
 
 ---
 
