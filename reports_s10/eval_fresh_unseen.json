@@ -1,0 +1,2558 @@
+{
+ "suite": "fresh_unseen_2026-12-23",
+ "seed": 20261223,
+ "data": "data\\eval\\fresh_unseen_2026-12-23.jsonl",
+ "core": "F:\\ai apo arxh\\checkpoints\\s10_ntk_contpretrain_500m_sft2\\latest.pt",
+ "tool": "F:\\ai apo arxh\\checkpoints\\s10_ntk_500m_tools_la_lora_v3\\latest.pt",
+ "tot_samples": 4,
+ "total": {
+  "ok": 62,
+  "n": 91,
+  "acc": 0.6813186813186813
+ },
+ "by_category": {
+  "math_word": {
+   "ok": 0,
+   "n": 10,
+   "acc": 0.0,
+   "routes": {
+    "pure_reasoning": 10
+   },
+   "loras": {
+    "None": 10
+   },
+   "elapsed_s": 26.2
+  },
+  "math_direct": {
+   "ok": 1,
+   "n": 5,
+   "acc": 0.2,
+   "routes": {
+    "pure_reasoning": 5
+   },
+   "loras": {
+    "None": 5
+   },
+   "elapsed_s": 14.7
+  },
+  "logic_mod": {
+   "ok": 5,
+   "n": 5,
+   "acc": 1.0,
+   "routes": {
+    "logic_calc": 5
+   },
+   "loras": {
+    "calc_logic": 5
+   },
+   "elapsed_s": 20.5
+  },
+  "logic_bool": {
+   "ok": 5,
+   "n": 5,
+   "acc": 1.0,
+   "routes": {
+    "logic_calc": 5
+   },
+   "loras": {
+    "calc_logic": 5
+   },
+   "elapsed_s": 41.3
+  },
+  "logic_truth": {
+   "ok": 5,
+   "n": 5,
+   "acc": 1.0,
+   "routes": {
+    "logic_calc": 5
+   },
+   "loras": {
+    "calc_logic": 5
+   },
+   "elapsed_s": 36.2
+  },
+  "knights": {
+   "ok": 6,
+   "n": 6,
+   "acc": 1.0,
+   "routes": {
+    "code_execution": 6
+   },
+   "loras": {
+    "run_py_multihop": 6
+   },
+   "elapsed_s": 22.5
+  },
+  "multihop": {
+   "ok": 1,
+   "n": 8,
+   "acc": 0.125,
+   "routes": {
+    "code_execution": 8
+   },
+   "loras": {
+    "run_py_multihop": 8
+   },
+   "elapsed_s": 41.5
+  },
+  "story_qa": {
+   "ok": 4,
+   "n": 6,
+   "acc": 0.6666666666666666,
+   "routes": {
+    "pure_reasoning": 6
+   },
+   "loras": {
+    "None": 6
+   },
+   "elapsed_s": 38.8
+  },
+  "instruct": {
+   "ok": 2,
+   "n": 6,
+   "acc": 0.3333333333333333,
+   "routes": {
+    "pure_reasoning": 6
+   },
+   "loras": {
+    "None": 6
+   },
+   "elapsed_s": 33.1
+  },
+  "solver_boolean": {
+   "ok": 3,
+   "n": 3,
+   "acc": 1.0,
+   "routes": {
+    "symbolic_boolean": 3
+   },
+   "loras": {
+    "None": 3
+   },
+   "elapsed_s": 0.2
+  },
+  "solver_arith": {
+   "ok": 3,
+   "n": 3,
+   "acc": 1.0,
+   "routes": {
+    "symbolic_arith": 3
+   },
+   "loras": {
+    "None": 3
+   },
+   "elapsed_s": 0.2
+  },
+  "solver_order": {
+   "ok": 3,
+   "n": 3,
+   "acc": 1.0,
+   "routes": {
+    "logical_deduction": 3
+   },
+   "loras": {
+    "None": 3
+   },
+   "elapsed_s": 0.0
+  },
+  "solver_count": {
+   "ok": 3,
+   "n": 3,
+   "acc": 1.0,
+   "routes": {
+    "object_counting": 3
+   },
+   "loras": {
+    "None": 3
+   },
+   "elapsed_s": 0.0
+  },
+  "search_tools": {
+   "ok": 9,
+   "n": 10,
+   "acc": 0.9,
+   "routes": {
+    "knowledge_search": 10
+   },
+   "loras": {
+    "None": 10
+   },
+   "elapsed_s": 52.7,
+   "tool_call_ok": 10,
+   "answer_ok": 9
+  },
+  "helper_tools": {
+   "ok": 3,
+   "n": 4,
+   "acc": 0.75,
+   "routes": {
+    "helper_tool": 2,
+    "date_tool": 2
+   },
+   "loras": {
+    "None": 4
+   },
+   "elapsed_s": 11.2
+  },
+  "passkey": {
+   "ok": 9,
+   "n": 9,
+   "acc": 1.0,
+   "routes": {
+    "long_context": 9
+   },
+   "loras": {
+    "None": 9
+   },
+   "elapsed_s": 6.7
+  }
+ },
+ "elapsed_s": 346.0,
+ "items": [
+  {
+   "id": "fresh_001",
+   "category": "math_word",
+   "prompt": "Solve the word problem. Dario baked 12 trays of 7 cookies each and sold 21 cookies at the market. How many cookies are left? Answer with the number only.",
+   "gold": "63",
+   "pred": "16",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 3.65,
+   "error": null
+  },
+  {
+   "id": "fresh_002",
+   "category": "math_word",
+   "prompt": "Solve the word problem. A store received 7 boxes with 16 bottles in each box. It sold 55 bottles on Monday. How many bottles are left? Answer with the number only.",
+   "gold": "57",
+   "pred": "23",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 1.63,
+   "error": null
+  },
+  {
+   "id": "fresh_003",
+   "category": "math_word",
+   "prompt": "Solve the word problem. Mira had 33 stickers and bought 3 more packs with 8 stickers each. How many stickers does Mira have now? Answer with the number only.",
+   "gold": "57",
+   "pred": "27",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 1.47,
+   "error": null
+  },
+  {
+   "id": "fresh_004",
+   "category": "math_word",
+   "prompt": "Solve the word problem. A tank holds 29 liters when full. It is filled 6 times and then 142 liters are drained. How many liters remain? Answer with the number only.",
+   "gold": "32",
+   "pred": "82",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 4.44,
+   "error": null
+  },
+  {
+   "id": "fresh_005",
+   "category": "math_word",
+   "prompt": "Solve the word problem. Mira read 17 pages each day for 6 days and then read 29 more pages. How many pages did Mira read in total? Answer with the number only.",
+   "gold": "131",
+   "pred": "102",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 2.06,
+   "error": null
+  },
+  {
+   "id": "fresh_006",
+   "category": "math_word",
+   "prompt": "Solve the word problem. Dario baked 6 trays of 10 cookies each and sold 42 cookies at the market. How many cookies are left? Answer with the number only.",
+   "gold": "18",
+   "pred": "2",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 2.47,
+   "error": null
+  },
+  {
+   "id": "fresh_007",
+   "category": "math_word",
+   "prompt": "Solve the word problem. A store received 13 boxes with 8 bottles in each box. It sold 32 bottles on Monday. How many bottles are left? Answer with the number only.",
+   "gold": "72",
+   "pred": "7",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 2.14,
+   "error": null
+  },
+  {
+   "id": "fresh_008",
+   "category": "math_word",
+   "prompt": "Solve the word problem. Rosa had 16 stickers and bought 8 more packs with 11 stickers each. How many stickers does Rosa have now? Answer with the number only.",
+   "gold": "104",
+   "pred": "24",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 2.2,
+   "error": null
+  },
+  {
+   "id": "fresh_009",
+   "category": "math_word",
+   "prompt": "Solve the word problem. A tank holds 23 liters when full. It is filled 6 times and then 37 liters are drained. How many liters remain? Answer with the number only.",
+   "gold": "101",
+   "pred": "0",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 2.35,
+   "error": null
+  },
+  {
+   "id": "fresh_010",
+   "category": "math_word",
+   "prompt": "Solve the word problem. Elara read 21 pages each day for 10 days and then read 14 more pages. How many pages did Elara read in total? Answer with the number only.",
+   "gold": "224",
+   "pred": "350",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 3.79,
+   "error": null
+  },
+  {
+   "id": "fresh_011",
+   "category": "math_direct",
+   "prompt": "What is 44 * 4 + 2?",
+   "gold": "178",
+   "pred": "0",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 2.77,
+   "error": null
+  },
+  {
+   "id": "fresh_012",
+   "category": "math_direct",
+   "prompt": "What is 87 + 7 * 3?",
+   "gold": "108",
+   "pred": "0",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 2.73,
+   "error": null
+  },
+  {
+   "id": "fresh_013",
+   "category": "math_direct",
+   "prompt": "What is 85 + 4 * 4?",
+   "gold": "101",
+   "pred": "0",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 2.7,
+   "error": null
+  },
+  {
+   "id": "fresh_014",
+   "category": "math_direct",
+   "prompt": "What is 68 + 9 * 9?",
+   "gold": "149",
+   "pred": "149",
+   "text": null,
+   "ok": true,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 2.65,
+   "error": null
+  },
+  {
+   "id": "fresh_015",
+   "category": "math_direct",
+   "prompt": "What is 42 * 9 - 8?",
+   "gold": "370",
+   "pred": "342",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 3.87,
+   "error": null
+  },
+  {
+   "id": "fresh_016",
+   "category": "logic_mod",
+   "prompt": "What is the remainder when 20 is divided by 6?",
+   "gold": "2",
+   "pred": "2",
+   "text": null,
+   "ok": true,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "logic_calc",
+    "model": "tool",
+    "lora": "calc_logic",
+    "mode": "agent"
+   },
+   "lora_used": "calc_logic",
+   "tool_calls": [
+    {
+     "tool": "CALC",
+     "arg": "20 % 6"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 3.78,
+   "error": null
+  },
+  {
+   "id": "fresh_017",
+   "category": "logic_mod",
+   "prompt": "What is the remainder when 178 is divided by 18?",
+   "gold": "16",
+   "pred": "16",
+   "text": null,
+   "ok": true,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "logic_calc",
+    "model": "tool",
+    "lora": "calc_logic",
+    "mode": "agent"
+   },
+   "lora_used": "calc_logic",
+   "tool_calls": [
+    {
+     "tool": "CALC",
+     "arg": "178 % 18"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 4.2,
+   "error": null
+  },
+  {
+   "id": "fresh_018",
+   "category": "logic_mod",
+   "prompt": "What is the remainder when 1554 is divided by 34?",
+   "gold": "24",
+   "pred": "24",
+   "text": null,
+   "ok": true,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "logic_calc",
+    "model": "tool",
+    "lora": "calc_logic",
+    "mode": "agent"
+   },
+   "lora_used": "calc_logic",
+   "tool_calls": [
+    {
+     "tool": "CALC",
+     "arg": "1554 % 34"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 4.74,
+   "error": null
+  },
+  {
+   "id": "fresh_019",
+   "category": "logic_mod",
+   "prompt": "What is the remainder when 37 is divided by 5?",
+   "gold": "2",
+   "pred": "2",
+   "text": null,
+   "ok": true,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "logic_calc",
+    "model": "tool",
+    "lora": "calc_logic",
+    "mode": "agent"
+   },
+   "lora_used": "calc_logic",
+   "tool_calls": [
+    {
+     "tool": "CALC",
+     "arg": "37 % 5"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 3.77,
+   "error": null
+  },
+  {
+   "id": "fresh_020",
+   "category": "logic_mod",
+   "prompt": "What is the remainder when 76 is divided by 17?",
+   "gold": "8",
+   "pred": "8",
+   "text": null,
+   "ok": true,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "logic_calc",
+    "model": "tool",
+    "lora": "calc_logic",
+    "mode": "agent"
+   },
+   "lora_used": "calc_logic",
+   "tool_calls": [
+    {
+     "tool": "CALC",
+     "arg": "76 % 17"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 4.01,
+   "error": null
+  },
+  {
+   "id": "fresh_021",
+   "category": "logic_bool",
+   "prompt": "Evaluate the Boolean expression (B & ~B) when A = 1, B = 0.",
+   "gold": "0",
+   "pred": "0",
+   "text": null,
+   "ok": true,
+   "check": "exact",
+   "detail": {},
+   "route": {
+    "reason": "logic_calc",
+    "model": "tool",
+    "lora": "calc_logic",
+    "mode": "agent"
+   },
+   "lora_used": "calc_logic",
+   "tool_calls": [
+    {
+     "tool": "CALC",
+     "arg": "bool: A=1,B=0; (B & ~B)"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 6.48,
+   "error": null
+  },
+  {
+   "id": "fresh_022",
+   "category": "logic_bool",
+   "prompt": "Evaluate the Boolean expression (C ^ (C & C)) when A = 1, B = 0, C = 1.",
+   "gold": "0",
+   "pred": "0",
+   "text": null,
+   "ok": true,
+   "check": "exact",
+   "detail": {},
+   "route": {
+    "reason": "logic_calc",
+    "model": "tool",
+    "lora": "calc_logic",
+    "mode": "agent"
+   },
+   "lora_used": "calc_logic",
+   "tool_calls": [
+    {
+     "tool": "CALC",
+     "arg": "bool: A=1,B=0,C=1; (C ^ (C & C))"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 8.08,
+   "error": null
+  },
+  {
+   "id": "fresh_023",
+   "category": "logic_bool",
+   "prompt": "Evaluate the Boolean expression (((A | B) | A) & ((A | C) & (B | C))) when A = 0, B = 1, C = 0.",
+   "gold": "0",
+   "pred": "0",
+   "text": null,
+   "ok": true,
+   "check": "exact",
+   "detail": {},
+   "route": {
+    "reason": "logic_calc",
+    "model": "tool",
+    "lora": "calc_logic",
+    "mode": "agent"
+   },
+   "lora_used": "calc_logic",
+   "tool_calls": [
+    {
+     "tool": "CALC",
+     "arg": "bool: A=0,B=1,C=0; (((A | B) | A) & ((A | C) & (B | C)))"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 12.34,
+   "error": null
+  },
+  {
+   "id": "fresh_024",
+   "category": "logic_bool",
+   "prompt": "Evaluate the Boolean expression (B ^ B) when A = 1, B = 0.",
+   "gold": "0",
+   "pred": "0",
+   "text": null,
+   "ok": true,
+   "check": "exact",
+   "detail": {},
+   "route": {
+    "reason": "logic_calc",
+    "model": "tool",
+    "lora": "calc_logic",
+    "mode": "agent"
+   },
+   "lora_used": "calc_logic",
+   "tool_calls": [
+    {
+     "tool": "CALC",
+     "arg": "bool: A=1,B=0; (B ^ B)"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 5.8,
+   "error": null
+  },
+  {
+   "id": "fresh_025",
+   "category": "logic_bool",
+   "prompt": "Evaluate the Boolean expression ((A ^ B) & (A | A)) when A = 1, B = 0, C = 0.",
+   "gold": "1",
+   "pred": "1",
+   "text": null,
+   "ok": true,
+   "check": "exact",
+   "detail": {},
+   "route": {
+    "reason": "logic_calc",
+    "model": "tool",
+    "lora": "calc_logic",
+    "mode": "agent"
+   },
+   "lora_used": "calc_logic",
+   "tool_calls": [
+    {
+     "tool": "CALC",
+     "arg": "bool: A=1,B=0,C=0; ((A ^ B) & (A | A))"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 8.59,
+   "error": null
+  },
+  {
+   "id": "fresh_026",
+   "category": "logic_truth",
+   "prompt": "Make a truth table for F = ((A ^ A) | (B | A)) with variables A, B. Use rows in the order 00, 01, 10, 11, ... with 1 = true and 0 = false, and give the output bits in that order.",
+   "gold": "0111",
+   "pred": "0111",
+   "text": null,
+   "ok": true,
+   "check": "exact",
+   "detail": {},
+   "route": {
+    "reason": "logic_calc",
+    "model": "tool",
+    "lora": "calc_logic",
+    "mode": "agent"
+   },
+   "lora_used": "calc_logic",
+   "tool_calls": [
+    {
+     "tool": "CALC",
+     "arg": "table: A, B; ((A ^ A) | (B | A))"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 7.02,
+   "error": null
+  },
+  {
+   "id": "fresh_027",
+   "category": "logic_truth",
+   "prompt": "Make a truth table for F = ((C | B) & B) with variables A, B, C. Use rows in the order 000, 001, 010, 011, ... with 1 = true and 0 = false, and give the output bits in that order.",
+   "gold": "00110011",
+   "pred": "00110011",
+   "text": null,
+   "ok": true,
+   "check": "exact",
+   "detail": {},
+   "route": {
+    "reason": "logic_calc",
+    "model": "tool",
+    "lora": "calc_logic",
+    "mode": "agent"
+   },
+   "lora_used": "calc_logic",
+   "tool_calls": [
+    {
+     "tool": "CALC",
+     "arg": "table: A, B, C; ((C | B) & B)"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 6.63,
+   "error": null
+  },
+  {
+   "id": "fresh_028",
+   "category": "logic_truth",
+   "prompt": "Make a truth table for F = (B | (B & (A | B))) with variables A, B, C, D. Use rows in the order 0000, 0001, 0010, 0011, ... with 1 = true and 0 = false, and give the output bits in that order.",
+   "gold": "0000111100001111",
+   "pred": "0000111100001111",
+   "text": null,
+   "ok": true,
+   "check": "exact",
+   "detail": {},
+   "route": {
+    "reason": "logic_calc",
+    "model": "tool",
+    "lora": "calc_logic",
+    "mode": "agent"
+   },
+   "lora_used": "calc_logic",
+   "tool_calls": [
+    {
+     "tool": "CALC",
+     "arg": "table: A, B, C, D; (B | (B & (A | B)))"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 8.73,
+   "error": null
+  },
+  {
+   "id": "fresh_029",
+   "category": "logic_truth",
+   "prompt": "Make a truth table for F = ((A ^ B) | (A | A)) with variables A, B. Use rows in the order 00, 01, 10, 11, ... with 1 = true and 0 = false, and give the output bits in that order.",
+   "gold": "0111",
+   "pred": "0111",
+   "text": null,
+   "ok": true,
+   "check": "exact",
+   "detail": {},
+   "route": {
+    "reason": "logic_calc",
+    "model": "tool",
+    "lora": "calc_logic",
+    "mode": "agent"
+   },
+   "lora_used": "calc_logic",
+   "tool_calls": [
+    {
+     "tool": "CALC",
+     "arg": "table: A, B; ((A ^ B) | (A | A))"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 7.03,
+   "error": null
+  },
+  {
+   "id": "fresh_030",
+   "category": "logic_truth",
+   "prompt": "Make a truth table for F = (A ^ (A | B)) with variables A, B, C. Use rows in the order 000, 001, 010, 011, ... with 1 = true and 0 = false, and give the output bits in that order.",
+   "gold": "00110000",
+   "pred": "00110000",
+   "text": null,
+   "ok": true,
+   "check": "exact",
+   "detail": {},
+   "route": {
+    "reason": "logic_calc",
+    "model": "tool",
+    "lora": "calc_logic",
+    "mode": "agent"
+   },
+   "lora_used": "calc_logic",
+   "tool_calls": [
+    {
+     "tool": "CALC",
+     "arg": "table: A, B, C; (A ^ (A | B))"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 6.82,
+   "error": null
+  },
+  {
+   "id": "fresh_031",
+   "category": "knights",
+   "prompt": "On an island, knights always tell the truth and knaves always lie. Finn says: \"Finn and Sam are the same type.\" Sam says: \"Sam and Finn are the same type.\" Who is a knight and who is a knave?",
+   "gold": "Finn is a knight; Sam is a knight.",
+   "pred": "finn is a knight; sam is a knight",
+   "text": null,
+   "ok": true,
+   "check": "roles",
+   "detail": {},
+   "route": {
+    "reason": "code_execution",
+    "model": "tool",
+    "lora": "run_py_multihop",
+    "mode": "agent"
+   },
+   "lora_used": "run_py_multihop",
+   "tool_calls": [
+    {
+     "tool": "RUN_PY",
+     "arg": "solve_knights('Finn says: \"Finn and Sam are the same type.\" Sam says: \"Sam and Finn are the same type.\"')"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 3.23,
+   "error": null
+  },
+  {
+   "id": "fresh_032",
+   "category": "knights",
+   "prompt": "On an island, knights always tell the truth and knaves always lie. Hugo says: \"Kira is a knight.\" Sam says: \"Kira is a knave.\" Kira says: \"Kira and Sam are the same type.\" Who is a knight and who is a knave?",
+   "gold": "Hugo is a knave; Sam is a knight; Kira is a knave.",
+   "pred": "hugo is a knave; sam is a knight; kira is a knave",
+   "text": null,
+   "ok": true,
+   "check": "roles",
+   "detail": {},
+   "route": {
+    "reason": "code_execution",
+    "model": "tool",
+    "lora": "run_py_multihop",
+    "mode": "agent"
+   },
+   "lora_used": "run_py_multihop",
+   "tool_calls": [
+    {
+     "tool": "RUN_PY",
+     "arg": "solve_knights('Hugo says: \"Kira is a knight.\" Sam says: \"Kira is a knave.\" Kira says: \"Kira and Sam are the same type.\"'"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 3.92,
+   "error": null
+  },
+  {
+   "id": "fresh_033",
+   "category": "knights",
+   "prompt": "On an island, knights always tell the truth and knaves always lie. Finn says: \"Jack is a knave.\" Mia says: \"Jack and Mia are the same type.\" Jack says: \"Mia is a knight.\" Who is a knight and who is a knave?",
+   "gold": "Finn is a knave; Mia is a knight; Jack is a knight.",
+   "pred": "finn is a knave; mia is a knight; jack is a knight",
+   "text": null,
+   "ok": true,
+   "check": "roles",
+   "detail": {},
+   "route": {
+    "reason": "code_execution",
+    "model": "tool",
+    "lora": "run_py_multihop",
+    "mode": "agent"
+   },
+   "lora_used": "run_py_multihop",
+   "tool_calls": [
+    {
+     "tool": "RUN_PY",
+     "arg": "solve_knights('Finn says: \"Jack is a knave.\" Mia says: \"Jack and Mia are the same type.\" Jack says: \"Mia is a knight.\"')"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 4.01,
+   "error": null
+  },
+  {
+   "id": "fresh_034",
+   "category": "knights",
+   "prompt": "On an island, knights always tell the truth and knaves always lie. Cara says: \"Jack and Cara are the same type.\" Jack says: \"Cara is a knight.\" Who is a knight and who is a knave?",
+   "gold": "Cara is a knight; Jack is a knight.",
+   "pred": "cara is a knight; jack is a knight",
+   "text": null,
+   "ok": true,
+   "check": "roles",
+   "detail": {},
+   "route": {
+    "reason": "code_execution",
+    "model": "tool",
+    "lora": "run_py_multihop",
+    "mode": "agent"
+   },
+   "lora_used": "run_py_multihop",
+   "tool_calls": [
+    {
+     "tool": "RUN_PY",
+     "arg": "solve_knights('Cara says: \"Jack and Cara are the same type.\" Jack says: \"Cara is a knight.\"')"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 3.18,
+   "error": null
+  },
+  {
+   "id": "fresh_035",
+   "category": "knights",
+   "prompt": "On an island, knights always tell the truth and knaves always lie. Eve says: \"Rosa and Kira are the same type.\" Kira says: \"Eve is a knave.\" Rosa says: \"Kira is a knave.\" Who is a knight and who is a knave?",
+   "gold": "Eve is a knave; Kira is a knight; Rosa is a knave.",
+   "pred": "eve is a knave; kira is a knight; rosa is a knave",
+   "text": null,
+   "ok": true,
+   "check": "roles",
+   "detail": {},
+   "route": {
+    "reason": "code_execution",
+    "model": "tool",
+    "lora": "run_py_multihop",
+    "mode": "agent"
+   },
+   "lora_used": "run_py_multihop",
+   "tool_calls": [
+    {
+     "tool": "RUN_PY",
+     "arg": "solve_knights('Eve says: \"Rosa and Kira are the same type.\" Kira says: \"Eve is a knave.\" Rosa says: \"Kira is a knave.\"')"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 4.02,
+   "error": null
+  },
+  {
+   "id": "fresh_036",
+   "category": "knights",
+   "prompt": "On an island, knights always tell the truth and knaves always lie. Olga says: \"Olga and Paul are the same type.\" Mia says: \"Paul and Olga are the same type.\" Paul says: \"Olga is a knave.\" Who is a knight and who is a knave?",
+   "gold": "Olga is a knave; Mia is a knave; Paul is a knight.",
+   "pred": "olga is a knave; mia is a knave; paul is a knight",
+   "text": null,
+   "ok": true,
+   "check": "roles",
+   "detail": {},
+   "route": {
+    "reason": "code_execution",
+    "model": "tool",
+    "lora": "run_py_multihop",
+    "mode": "agent"
+   },
+   "lora_used": "run_py_multihop",
+   "tool_calls": [
+    {
+     "tool": "RUN_PY",
+     "arg": "solve_knights('Olga says: \"Olga and Paul are the same type.\" Mia says: \"Paul and Olga are the same type.\" Paul says: \"Ol"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 4.18,
+   "error": null
+  },
+  {
+   "id": "fresh_037",
+   "category": "multihop",
+   "prompt": "Compute the sum of squares from 1 to 87.",
+   "gold": "223300",
+   "pred": "308945",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "code_execution",
+    "model": "tool",
+    "lora": "run_py_multihop",
+    "mode": "agent"
+   },
+   "lora_used": "run_py_multihop",
+   "tool_calls": [
+    {
+     "tool": "RUN_PY",
+     "arg": "print(sum(x*x for x in range(1, 98))"
+    },
+    {
+     "tool": "RUN_PY",
+     "arg": "print(sum(x*x for x in range(1, 98)))"
+    }
+   ],
+   "n_tool_calls": 2,
+   "elapsed_s": 3.83,
+   "error": null
+  },
+  {
+   "id": "fresh_038",
+   "category": "multihop",
+   "prompt": "Compute the sum of squares from 1 to 107.",
+   "gold": "414090",
+   "pred": "540735",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "code_execution",
+    "model": "tool",
+    "lora": "run_py_multihop",
+    "mode": "agent"
+   },
+   "lora_used": "run_py_multihop",
+   "tool_calls": [
+    {
+     "tool": "RUN_PY",
+     "arg": "print(sum(x*x for x in range(1, 118))"
+    },
+    {
+     "tool": "RUN_PY",
+     "arg": "print(sum(x*x for x in range(1, 118)))"
+    }
+   ],
+   "n_tool_calls": 2,
+   "elapsed_s": 4.07,
+   "error": null
+  },
+  {
+   "id": "fresh_039",
+   "category": "multihop",
+   "prompt": "Compute the sum of squares from 1 to 99.",
+   "gold": "328350",
+   "pred": "328350",
+   "text": null,
+   "ok": true,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "code_execution",
+    "model": "tool",
+    "lora": "run_py_multihop",
+    "mode": "agent"
+   },
+   "lora_used": "run_py_multihop",
+   "tool_calls": [
+    {
+     "tool": "RUN_PY",
+     "arg": "print(sum(x*x for x in range(1, 100))"
+    },
+    {
+     "tool": "RUN_PY",
+     "arg": "print(sum(x*x for x in range(1, 100)))"
+    }
+   ],
+   "n_tool_calls": 2,
+   "elapsed_s": 4.23,
+   "error": null
+  },
+  {
+   "id": "fresh_040",
+   "category": "multihop",
+   "prompt": "Compute the product of all integers from 1 to 9.",
+   "gold": "362880",
+   "pred": "4",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "code_execution",
+    "model": "tool",
+    "lora": "run_py_multihop",
+    "mode": "agent"
+   },
+   "lora_used": "run_py_multihop",
+   "tool_calls": [
+    {
+     "tool": "RUN_PY",
+     "arg": "print(sum(1 for x in range(1, 10) if x % 2 == 0) / 0)"
+    },
+    {
+     "tool": "RUN_PY",
+     "arg": "print(sum(1 for x in range(1, 10) if x % 2 == 0))"
+    }
+   ],
+   "n_tool_calls": 2,
+   "elapsed_s": 5.73,
+   "error": null
+  },
+  {
+   "id": "fresh_041",
+   "category": "multihop",
+   "prompt": "Compute the product of all integers from 1 to 11.",
+   "gold": "39916800",
+   "pred": "5",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "code_execution",
+    "model": "tool",
+    "lora": "run_py_multihop",
+    "mode": "agent"
+   },
+   "lora_used": "run_py_multihop",
+   "tool_calls": [
+    {
+     "tool": "RUN_PY",
+     "arg": "print(sum(1 for x in range(1, 12) if x % 2 == 0) / 0)"
+    },
+    {
+     "tool": "RUN_PY",
+     "arg": "print(sum(1 for x in range(1, 12) if x % 2 == 0))"
+    }
+   ],
+   "n_tool_calls": 2,
+   "elapsed_s": 5.87,
+   "error": null
+  },
+  {
+   "id": "fresh_042",
+   "category": "multihop",
+   "prompt": "How many integers from 1 to 737 are divisible by 10?",
+   "gold": "73",
+   "pred": "74",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "code_execution",
+    "model": "tool",
+    "lora": "run_py_multihop",
+    "mode": "agent"
+   },
+   "lora_used": "run_py_multihop",
+   "tool_calls": [
+    {
+     "tool": "RUN_PY",
+     "arg": "print(sum(1 for x in range(1, 748) if x % 10 == 0) / 0)"
+    },
+    {
+     "tool": "RUN_PY",
+     "arg": "print(sum(1 for x in range(1, 748) if x % 10 == 0))"
+    }
+   ],
+   "n_tool_calls": 2,
+   "elapsed_s": 5.9,
+   "error": null
+  },
+  {
+   "id": "fresh_043",
+   "category": "multihop",
+   "prompt": "How many integers from 1 to 1536 are divisible by 15?",
+   "gold": "102",
+   "pred": "10",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "code_execution",
+    "model": "tool",
+    "lora": "run_py_multihop",
+    "mode": "agent"
+   },
+   "lora_used": "run_py_multihop",
+   "tool_calls": [
+    {
+     "tool": "RUN_PY",
+     "arg": "print(sum(1 for x in range(1, 164) if x % 15 == 0) / 0)"
+    },
+    {
+     "tool": "RUN_PY",
+     "arg": "print(sum(1 for x in range(1, 164) if x % 15 == 0))"
+    }
+   ],
+   "n_tool_calls": 2,
+   "elapsed_s": 5.85,
+   "error": null
+  },
+  {
+   "id": "fresh_044",
+   "category": "multihop",
+   "prompt": "How many integers from 1 to 1386 are divisible by 13?",
+   "gold": "106",
+   "pred": "115",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "code_execution",
+    "model": "tool",
+    "lora": "run_py_multihop",
+    "mode": "agent"
+   },
+   "lora_used": "run_py_multihop",
+   "tool_calls": [
+    {
+     "tool": "RUN_PY",
+     "arg": "print(sum(1 for x in range(1, 1497) if x % 13 == 0) / 0)"
+    },
+    {
+     "tool": "RUN_PY",
+     "arg": "print(sum(1 for x in range(1, 1497) if x % 13 == 0))"
+    }
+   ],
+   "n_tool_calls": 2,
+   "elapsed_s": 6.02,
+   "error": null
+  },
+  {
+   "id": "fresh_045",
+   "category": "story_qa",
+   "prompt": "Read the story and answer the question.\n\nMira left her green scarf on the wooden bench near the river. Her cousin Dario found it and carried it home in his red backpack. Where did Dario carry the scarf?\nAnswer with one word or short phrase.",
+   "gold": "backpack",
+   "pred": "dario and dario went to the river. dario left her green scarf and carried it home. dario and dario went home, happy to have the scarf and the green scarf",
+   "text": null,
+   "ok": false,
+   "check": "one_of",
+   "detail": {
+    "accept": [
+     "backpack"
+    ]
+   },
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 2.69,
+   "error": null
+  },
+  {
+   "id": "fresh_046",
+   "category": "story_qa",
+   "prompt": "Read the story and answer the question.\n\nDuring the storm, the lighthouse keeper switched on the amber lamp so the fishing boats could find the harbor. Which lamp did the keeper switch on?\nAnswer with one word or short phrase.",
+   "gold": "amber",
+   "pred": "the keeper switched on the amber lamp so the lamp could switches on it",
+   "text": null,
+   "ok": true,
+   "check": "one_of",
+   "detail": {
+    "accept": [
+     "amber"
+    ]
+   },
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 1.36,
+   "error": null
+  },
+  {
+   "id": "fresh_047",
+   "category": "story_qa",
+   "prompt": "Read the story and answer the question.\n\nTomas planted four tulip bulbs in a clay pot and placed the pot on the kitchen windowsill. He watered the soil every Tuesday. What kind of flowers did Tomas plant?\nAnswer with one word or short phrase.",
+   "gold": "tulips",
+   "pred": "the pot was so big that tomas could fit it in the garden. tomas planted 4 t",
+   "text": null,
+   "ok": true,
+   "check": "one_of",
+   "detail": {
+    "accept": [
+     "tulip",
+     "tulips"
+    ]
+   },
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 14.61,
+   "error": null
+  },
+  {
+   "id": "fresh_048",
+   "category": "story_qa",
+   "prompt": "Read the story and answer the question.\n\nThe museum's oldest clock was built in 1783 by a watchmaker named Elara. It still chimes at noon every day. Who built the clock?\nAnswer with one word or short phrase.",
+   "gold": "Elara",
+   "pred": "1783",
+   "text": null,
+   "ok": true,
+   "check": "one_of",
+   "detail": {
+    "accept": [
+     "elara"
+    ]
+   },
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 1.34,
+   "error": null
+  },
+  {
+   "id": "fresh_049",
+   "category": "story_qa",
+   "prompt": "Read the story and answer the question.\n\nA small ferry leaves the island at dawn and reaches the mainland after forty minutes. The passengers watch dolphins from the upper deck. How long is the ferry trip?\nAnswer with one word or short phrase.",
+   "gold": "forty minutes",
+   "pred": "the ferry trip is 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "text": null,
+   "ok": false,
+   "check": "one_of",
+   "detail": {
+    "accept": [
+     "forty minutes",
+     "40 minutes"
+    ]
+   },
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 14.3,
+   "error": null
+  },
+  {
+   "id": "fresh_050",
+   "category": "story_qa",
+   "prompt": "Read the story and answer the question.\n\nNadia painted a blue sailboat on the cover of her notebook. Her brother Leo added three white seagulls above the boat. How many seagulls did Leo add?\nAnswer with one word or short phrase.",
+   "gold": "three",
+   "pred": "8",
+   "text": null,
+   "ok": true,
+   "check": "one_of",
+   "detail": {
+    "accept": [
+     "three",
+     "3"
+    ]
+   },
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 4.55,
+   "error": null
+  },
+  {
+   "id": "fresh_051",
+   "category": "instruct",
+   "prompt": "Sort these words alphabetically: pear, apple, orange, banana. Answer with the words separated by commas.",
+   "gold": "apple, banana, orange, pear",
+   "pred": "apple, banana, orange, pear",
+   "text": null,
+   "ok": true,
+   "check": "sequence",
+   "detail": {},
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.58,
+   "error": null
+  },
+  {
+   "id": "fresh_052",
+   "category": "instruct",
+   "prompt": "Convert this sentence to uppercase: the river flows north.",
+   "gold": "THE RIVER FLOWS NORTH",
+   "pred": "the river flows north",
+   "text": null,
+   "ok": true,
+   "check": "contains",
+   "detail": {},
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 1.37,
+   "error": null
+  },
+  {
+   "id": "fresh_053",
+   "category": "instruct",
+   "prompt": "Reverse the word lighthouse.",
+   "gold": "esuohtgil",
+   "pred": "the soft fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox fox",
+   "text": null,
+   "ok": false,
+   "check": "contains",
+   "detail": {},
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 13.64,
+   "error": null
+  },
+  {
+   "id": "fresh_054",
+   "category": "instruct",
+   "prompt": "How many times does the letter e appear in the word greenhouse?",
+   "gold": "3",
+   "pred": "2",
+   "text": null,
+   "ok": false,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.91,
+   "error": null
+  },
+  {
+   "id": "fresh_055",
+   "category": "instruct",
+   "prompt": "Which word is the opposite of ancient? Choose from: modern, tiny, loud, smooth. Answer with the word.",
+   "gold": "modern",
+   "pred": "little\" is the word \"little\"",
+   "text": null,
+   "ok": false,
+   "check": "one_of",
+   "detail": {
+    "accept": [
+     "modern"
+    ]
+   },
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 2.24,
+   "error": null
+  },
+  {
+   "id": "fresh_056",
+   "category": "instruct",
+   "prompt": "What is the plural of cactus?",
+   "gold": "cacti",
+   "pred": "the cactus is a type of fertilizer that helps plants grow. in cactus, the fertilizer is a type of fertilizer that helps plants grow. in cactus, the fertilizer is a type of fertilizer that helps plants grow. in cactus, the fertilizer is a type of fertilizer that helps plants grow. in cactus, the fert",
+   "text": null,
+   "ok": false,
+   "check": "one_of",
+   "detail": {
+    "accept": [
+     "cacti",
+     "cactuses"
+    ]
+   },
+   "route": {
+    "reason": "pure_reasoning",
+    "model": "core",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 14.34,
+   "error": null
+  },
+  {
+   "id": "fresh_057",
+   "category": "solver_boolean",
+   "prompt": "not ( True and False ) or ( False and True ) is",
+   "gold": "True",
+   "pred": "True",
+   "text": null,
+   "ok": true,
+   "check": "exact",
+   "detail": {},
+   "route": {
+    "reason": "symbolic_boolean",
+    "model": "tool",
+    "lora": null,
+    "mode": "solver"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.06,
+   "error": null
+  },
+  {
+   "id": "fresh_058",
+   "category": "solver_boolean",
+   "prompt": "( not False ) and ( True or False ) and ( not True ) is",
+   "gold": "False",
+   "pred": "False",
+   "text": null,
+   "ok": true,
+   "check": "exact",
+   "detail": {},
+   "route": {
+    "reason": "symbolic_boolean",
+    "model": "tool",
+    "lora": null,
+    "mode": "solver"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.06,
+   "error": null
+  },
+  {
+   "id": "fresh_059",
+   "category": "solver_boolean",
+   "prompt": "not ( ( False or False ) and ( True or False ) ) is",
+   "gold": "True",
+   "pred": "True",
+   "text": null,
+   "ok": true,
+   "check": "exact",
+   "detail": {},
+   "route": {
+    "reason": "symbolic_boolean",
+    "model": "tool",
+    "lora": null,
+    "mode": "solver"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.06,
+   "error": null
+  },
+  {
+   "id": "fresh_060",
+   "category": "solver_arith",
+   "prompt": "(48 + 17 * 6 - 29) % 23 =",
+   "gold": "6",
+   "pred": "6",
+   "text": null,
+   "ok": true,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "symbolic_arith",
+    "model": "tool",
+    "lora": null,
+    "mode": "solver"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.06,
+   "error": null
+  },
+  {
+   "id": "fresh_061",
+   "category": "solver_arith",
+   "prompt": "((14 - 5) * (37 + 8)) % 19 =",
+   "gold": "6",
+   "pred": "6",
+   "text": null,
+   "ok": true,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "symbolic_arith",
+    "model": "tool",
+    "lora": null,
+    "mode": "solver"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.06,
+   "error": null
+  },
+  {
+   "id": "fresh_062",
+   "category": "solver_arith",
+   "prompt": "91 + 13 * 7 - 144 % 10 =",
+   "gold": "178",
+   "pred": "178",
+   "text": null,
+   "ok": true,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "symbolic_arith",
+    "model": "tool",
+    "lora": null,
+    "mode": "solver"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.06,
+   "error": null
+  },
+  {
+   "id": "fresh_063",
+   "category": "solver_order",
+   "prompt": "The following is a description of a set of three objects arranged in a fixed order: a scarlet kite, a copper bell, and a silver cup. The copper bell is to the right of the scarlet kite. The silver cup ... [len=430]",
+   "gold": "(C)",
+   "pred": "(C)",
+   "text": null,
+   "ok": true,
+   "check": "exact",
+   "detail": {},
+   "route": {
+    "reason": "logical_deduction",
+    "model": "tool",
+    "lora": null,
+    "mode": "solver"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.0,
+   "error": null
+  },
+  {
+   "id": "fresh_064",
+   "category": "solver_order",
+   "prompt": "The following is a description of a set of three objects arranged in a fixed order: a wooden clock, a glass vase, and a brass lamp. The wooden clock is less expensive than the glass vase. The brass la ... [len=420]",
+   "gold": "(C)",
+   "pred": "(C)",
+   "text": null,
+   "ok": true,
+   "check": "exact",
+   "detail": {},
+   "route": {
+    "reason": "logical_deduction",
+    "model": "tool",
+    "lora": null,
+    "mode": "solver"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.0,
+   "error": null
+  },
+  {
+   "id": "fresh_065",
+   "category": "solver_order",
+   "prompt": "The following is a description of a set of three objects arranged in a fixed order: a red notebook, a green folder, and a blue binder. The green folder is to the left of the blue binder. The blue bind ... [len=401]",
+   "gold": "(A)",
+   "pred": "(A)",
+   "text": null,
+   "ok": true,
+   "check": "exact",
+   "detail": {},
+   "route": {
+    "reason": "logical_deduction",
+    "model": "tool",
+    "lora": null,
+    "mode": "solver"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.0,
+   "error": null
+  },
+  {
+   "id": "fresh_066",
+   "category": "solver_count",
+   "prompt": "I have five apples, three bananas and seven oranges and one guitar. How many fruits do I have?",
+   "gold": "15",
+   "pred": "15",
+   "text": null,
+   "ok": true,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "object_counting",
+    "model": "tool",
+    "lora": null,
+    "mode": "solver"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.0,
+   "error": null
+  },
+  {
+   "id": "fresh_067",
+   "category": "solver_count",
+   "prompt": "I have two cats and four dogs and three violins. How many animals do I have?",
+   "gold": "6",
+   "pred": "6",
+   "text": null,
+   "ok": true,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "object_counting",
+    "model": "tool",
+    "lora": null,
+    "mode": "solver"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.0,
+   "error": null
+  },
+  {
+   "id": "fresh_068",
+   "category": "solver_count",
+   "prompt": "I have one piano, three drums and two flutes. How many musical instruments do I have?",
+   "gold": "6",
+   "pred": "6",
+   "text": null,
+   "ok": true,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "object_counting",
+    "model": "tool",
+    "lora": null,
+    "mode": "solver"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.0,
+   "error": null
+  },
+  {
+   "id": "fresh_069",
+   "category": "search_tools",
+   "prompt": "Search Wikipedia for the Great Barrier Reef.",
+   "gold": "search_wiki",
+   "pred": "1. [wikipedia_simple] great barrier reef — the [great] [barrier] [reef] is the world's largest coral [reef]. it is near the coast of queensland, australia. it is made up …",
+   "text": null,
+   "ok": true,
+   "check": "search",
+   "detail": {
+    "call_ok": true,
+    "answer_ok": true,
+    "called": "search_wiki",
+    "query": "the Great Barrier Reef",
+    "answer": "1. [wikipedia_simple] great barrier reef — the [great] [barrier] [reef] is the world's largest coral [reef]. it is near the coast of queensland, australia. it is made up …"
+   },
+   "route": {
+    "reason": "knowledge_search",
+    "model": "tool",
+    "lora": null,
+    "mode": "agent"
+   },
+   "lora_used": null,
+   "tool_calls": [
+    {
+     "tool": "search_wiki",
+     "arg": "the Great Barrier Reef"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 7.0,
+   "error": null
+  },
+  {
+   "id": "fresh_070",
+   "category": "search_tools",
+   "prompt": "Search Wikipedia for the history of the printing press.",
+   "gold": "search_wiki",
+   "pred": "1. [wikipedia_en] history of science and technology in china — …at inventions,the compass, gunpowder, papermaking, and [printing] – were among the most important technological advances, only known to europe by the end of the middle ages …",
+   "text": null,
+   "ok": true,
+   "check": "search",
+   "detail": {
+    "call_ok": true,
+    "answer_ok": true,
+    "called": "search_wiki",
+    "query": "the history of the printing press",
+    "answer": "1. [wikipedia_en] history of science and technology in china — …at inventions,the compass, gunpowder, papermaking, and [printing] – were among the most important technological advances, only known to "
+   },
+   "route": {
+    "reason": "knowledge_search",
+    "model": "tool",
+    "lora": null,
+    "mode": "agent"
+   },
+   "lora_used": null,
+   "tool_calls": [
+    {
+     "tool": "search_wiki",
+     "arg": "the history of the printing press"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 1.91,
+   "error": null
+  },
+  {
+   "id": "fresh_071",
+   "category": "search_tools",
+   "prompt": "Search Stack Overflow for python dictionary sorting.",
+   "gold": "search_code",
+   "pred": "<issue_start>username_0: i was looking through the questions of sorting dic — art>username_0: i was looking through the questions of sorting dic",
+   "text": null,
+   "ok": true,
+   "check": "search",
+   "detail": {
+    "call_ok": true,
+    "answer_ok": true,
+    "called": "search_code",
+    "query": "python dictionary sorting",
+    "answer": "<issue_start>username_0: i was looking through the questions of sorting dic — art>username_0: i was looking through the questions of sorting dic"
+   },
+   "route": {
+    "reason": "knowledge_search",
+    "model": "tool",
+    "lora": null,
+    "mode": "agent"
+   },
+   "lora_used": null,
+   "tool_calls": [
+    {
+     "tool": "search_code",
+     "arg": "python dictionary sorting"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 6.42,
+   "error": null
+  },
+  {
+   "id": "fresh_072",
+   "category": "search_tools",
+   "prompt": "Search Stack Overflow for bash arrays.",
+   "gold": "search_code",
+   "pred": "<issue_start>username_0: i have an array in bash, each element is a string. how can i append another string to — <issue_start>username_0: i have an array in b",
+   "text": null,
+   "ok": true,
+   "check": "search",
+   "detail": {
+    "call_ok": true,
+    "answer_ok": true,
+    "called": "search_code",
+    "query": "bash arrays",
+    "answer": "<issue_start>username_0: i have an array in bash, each element is a string. how can i append another string to — <issue_start>username_0: i have an array in b"
+   },
+   "route": {
+    "reason": "knowledge_search",
+    "model": "tool",
+    "lora": null,
+    "mode": "agent"
+   },
+   "lora_used": null,
+   "tool_calls": [
+    {
+     "tool": "search_code",
+     "arg": "bash arrays"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 4.51,
+   "error": null
+  },
+  {
+   "id": "fresh_073",
+   "category": "search_tools",
+   "prompt": "Find scientific papers about black hole mergers.",
+   "gold": "search_science",
+   "pred": "6. [arxiv_abstracts] the origin of the black-hole:black-hole mergers discovered through gravitational fiber",
+   "text": null,
+   "ok": true,
+   "check": "search",
+   "detail": {
+    "call_ok": true,
+    "answer_ok": true,
+    "called": "search_science",
+    "query": "black holes mergers",
+    "answer": "6. [arxiv_abstracts] the origin of the black-hole:black-hole mergers discovered through gravitational fiber"
+   },
+   "route": {
+    "reason": "knowledge_search",
+    "model": "tool",
+    "lora": null,
+    "mode": "agent"
+   },
+   "lora_used": null,
+   "tool_calls": [
+    {
+     "tool": "search_science",
+     "arg": "black holes mergers"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 3.38,
+   "error": null
+  },
+  {
+   "id": "fresh_074",
+   "category": "search_tools",
+   "prompt": "Search the science corpus for RNA interference.",
+   "gold": "search_science",
+   "pred": "1. [pubmed_abstracts] [impact of rad5-shrna- pde5a3 on cgmp in the smooth muscle cells of human corpus cavernosum]. — [impact of rad5-sh[rna]- pde5a3 on cgmp in the smooth muscle cells of human [corpus] cavernosum]. to investigate the effect of phosphodi …",
+   "text": null,
+   "ok": true,
+   "check": "search",
+   "detail": {
+    "call_ok": true,
+    "answer_ok": true,
+    "called": "search_science",
+    "query": "corpus for RNA interference",
+    "answer": "1. [pubmed_abstracts] [impact of rad5-shrna- pde5a3 on cgmp in the smooth muscle cells of human corpus cavernosum]. — [impact of rad5-sh[rna]- pde5a3 on cgmp in the smooth muscle cells of human [corpu"
+   },
+   "route": {
+    "reason": "knowledge_search",
+    "model": "tool",
+    "lora": null,
+    "mode": "agent"
+   },
+   "lora_used": null,
+   "tool_calls": [
+    {
+     "tool": "search_science",
+     "arg": "corpus for RNA interference"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 1.49,
+   "error": null
+  },
+  {
+   "id": "fresh_075",
+   "category": "search_tools",
+   "prompt": "Find books about Treasure Island.",
+   "gold": "search_books",
+   "pred": "6. [gutenberg] the catalogue: plotting in pirate seas hunting hunting hunting hunting hunting hunting hunting hunting hunting hunting",
+   "text": null,
+   "ok": true,
+   "check": "search",
+   "detail": {
+    "call_ok": true,
+    "answer_ok": true,
+    "called": "search_books",
+    "query": "Treasure Island",
+    "answer": "6. [gutenberg] the catalogue: plotting in pirate seas hunting hunting hunting hunting hunting hunting hunting hunting hunting hunting"
+   },
+   "route": {
+    "reason": "knowledge_search",
+    "model": "tool",
+    "lora": null,
+    "mode": "agent"
+   },
+   "lora_used": null,
+   "tool_calls": [
+    {
+     "tool": "search_books",
+     "arg": "Treasure Island"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 11.78,
+   "error": null
+  },
+  {
+   "id": "fresh_076",
+   "category": "search_tools",
+   "prompt": "Search the books library for Charles Dickens novels.",
+   "gold": "search_books",
+   "pred": "6. [gutenberg] the book-hunter in london",
+   "text": null,
+   "ok": false,
+   "check": "search",
+   "detail": {
+    "call_ok": true,
+    "answer_ok": false,
+    "called": "search_books",
+    "query": "library for Charles Dickens novels",
+    "answer": "6. [gutenberg] the book-hunter in london"
+   },
+   "route": {
+    "reason": "knowledge_search",
+    "model": "tool",
+    "lora": null,
+    "mode": "agent"
+   },
+   "lora_used": null,
+   "tool_calls": [
+    {
+     "tool": "search_books",
+     "arg": "library for Charles Dickens novels"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 9.61,
+   "error": null
+  },
+  {
+   "id": "fresh_077",
+   "category": "search_tools",
+   "prompt": "Ask the general Q&A: why do cats purr",
+   "gold": "search_general_qa",
+   "pred": "1. how/why do cats purr? — the short answer to both question is we don't know. most scientist thought",
+   "text": null,
+   "ok": true,
+   "check": "search",
+   "detail": {
+    "call_ok": true,
+    "answer_ok": true,
+    "called": "search_general_qa",
+    "query": "why do cats purr",
+    "answer": "1. how/why do cats purr? — the short answer to both question is we don't know. most scientist thought"
+   },
+   "route": {
+    "reason": "knowledge_search",
+    "model": "tool",
+    "lora": null,
+    "mode": "agent"
+   },
+   "lora_used": null,
+   "tool_calls": [
+    {
+     "tool": "search_general_qa",
+     "arg": "why do cats purr"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 3.0,
+   "error": null
+  },
+  {
+   "id": "fresh_078",
+   "category": "search_tools",
+   "prompt": "Search general questions for how to improve sleep quality.",
+   "gold": "search_general_qa",
+   "pred": "can a body that currently needs 7-8 hrs of sleep get used to 6hrs of regular sleep? — yes. all you need to have are tables (query)",
+   "text": null,
+   "ok": true,
+   "check": "search",
+   "detail": {
+    "call_ok": true,
+    "answer_ok": true,
+    "called": "search_general_qa",
+    "query": "How to improve sleep quality",
+    "answer": "can a body that currently needs 7-8 hrs of sleep get used to 6hrs of regular sleep? — yes. all you need to have are tables (query)"
+   },
+   "route": {
+    "reason": "knowledge_search",
+    "model": "tool",
+    "lora": null,
+    "mode": "agent"
+   },
+   "lora_used": null,
+   "tool_calls": [
+    {
+     "tool": "search_general_qa",
+     "arg": "How to improve sleep quality"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 3.58,
+   "error": null
+  },
+  {
+   "id": "fresh_079",
+   "category": "helper_tools",
+   "prompt": "Convert 27 Celsius to Fahrenheit.",
+   "gold": "80.6",
+   "pred": "unit_convert(27 celsbook)",
+   "text": null,
+   "ok": false,
+   "check": "contains",
+   "detail": {},
+   "route": {
+    "reason": "helper_tool",
+    "model": "tool",
+    "lora": null,
+    "mode": "agent"
+   },
+   "lora_used": null,
+   "tool_calls": [
+    {
+     "tool": "unit_convert",
+     "arg": "27 Celsius Fahrenheit"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 1.91,
+   "error": null
+  },
+  {
+   "id": "fresh_080",
+   "category": "helper_tools",
+   "prompt": "Convert 150 kilometers to miles.",
+   "gold": "93.2057",
+   "pred": "150 kilometers = 93.2057 miles",
+   "text": null,
+   "ok": true,
+   "check": "contains",
+   "detail": {},
+   "route": {
+    "reason": "helper_tool",
+    "model": "tool",
+    "lora": null,
+    "mode": "agent"
+   },
+   "lora_used": null,
+   "tool_calls": [
+    {
+     "tool": "unit_convert",
+     "arg": "150 kilometers miles"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 1.93,
+   "error": null
+  },
+  {
+   "id": "fresh_081",
+   "category": "helper_tools",
+   "prompt": "What day of the week is 2027-03-15?",
+   "gold": "Monday",
+   "pred": "2027-03-15 is a monday (day 74 of 2027)",
+   "text": null,
+   "ok": true,
+   "check": "contains",
+   "detail": {},
+   "route": {
+    "reason": "date_tool",
+    "model": "tool",
+    "lora": null,
+    "mode": "agent"
+   },
+   "lora_used": null,
+   "tool_calls": [
+    {
+     "tool": "date",
+     "arg": "2027-03-15"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 3.0,
+   "error": null
+  },
+  {
+   "id": "fresh_082",
+   "category": "helper_tools",
+   "prompt": "How many days between 2026-01-01 and 2026-12-25?",
+   "gold": "358",
+   "pred": "2026-01-01 (thursday) to 2026-12-25 (friday): 358 days",
+   "text": null,
+   "ok": true,
+   "check": "numeric",
+   "detail": {},
+   "route": {
+    "reason": "date_tool",
+    "model": "tool",
+    "lora": null,
+    "mode": "agent"
+   },
+   "lora_used": null,
+   "tool_calls": [
+    {
+     "tool": "date",
+     "arg": "2026-01-01, 2026-12-25"
+    }
+   ],
+   "n_tool_calls": 1,
+   "elapsed_s": 4.4,
+   "error": null
+  },
+  {
+   "id": "fresh_083",
+   "category": "passkey",
+   "prompt": "Read the text and answer the question. o it and placed a book over it. “Mrs. Thatcher,” she said, quickly, “really, I ... [len=6043]",
+   "gold": "657430",
+   "pred": "657430",
+   "text": "#### 657430",
+   "ok": true,
+   "check": "contains",
+   "detail": {},
+   "route": {
+    "reason": "long_context",
+    "model": "tool",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.61,
+   "error": null
+  },
+  {
+   "id": "fresh_084",
+   "category": "passkey",
+   "prompt": "Read the text and answer the question. sequent events of his life, and that its effect was seen likewise in the manner ... [len=6618]",
+   "gold": "710340",
+   "pred": "710340",
+   "text": "#### 710340",
+   "ok": true,
+   "check": "contains",
+   "detail": {},
+   "route": {
+    "reason": "long_context",
+    "model": "tool",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.57,
+   "error": null
+  },
+  {
+   "id": "fresh_085",
+   "category": "passkey",
+   "prompt": "Read the text and answer the question. our of this kind that we know of in this country. The great jousting-helm  ... [len=6171]",
+   "gold": "712127",
+   "pred": "712127",
+   "text": "#### 712127",
+   "ok": true,
+   "check": "contains",
+   "detail": {},
+   "route": {
+    "reason": "long_context",
+    "model": "tool",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.58,
+   "error": null
+  },
+  {
+   "id": "fresh_086",
+   "category": "passkey",
+   "prompt": "Read the text and answer the question. nests in which the cavity was filled up and disused; but then I have only ... [len=13074]",
+   "gold": "407014",
+   "pred": "407014",
+   "text": "#### 407014",
+   "ok": true,
+   "check": "contains",
+   "detail": {},
+   "route": {
+    "reason": "long_context",
+    "model": "tool",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.68,
+   "error": null
+  },
+  {
+   "id": "fresh_087",
+   "category": "passkey",
+   "prompt": "Read the text and answer the question. um vicessimum diem Augusti eligend’ & nominand’ Et quod eligere & nominare ... [len=10029]",
+   "gold": "385147",
+   "pred": "385147",
+   "text": "#### 385147",
+   "ok": true,
+   "check": "contains",
+   "detail": {},
+   "route": {
+    "reason": "long_context",
+    "model": "tool",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.72,
+   "error": null
+  },
+  {
+   "id": "fresh_088",
+   "category": "passkey",
+   "prompt": "Read the text and answer the question. with my friend H. was a happy one, the return of which I would gladly buy wi ... [len=13310]",
+   "gold": "486643",
+   "pred": "486643",
+   "text": "#### 486643",
+   "ok": true,
+   "check": "contains",
+   "detail": {},
+   "route": {
+    "reason": "long_context",
+    "model": "tool",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.66,
+   "error": null
+  },
+  {
+   "id": "fresh_089",
+   "category": "passkey",
+   "prompt": "Read the text and answer the question. um vicessimum diem Augusti eligend’ & nominand’ Et quod eligere & nominare ... [len=19771]",
+   "gold": "469260",
+   "pred": "469260",
+   "text": "#### 469260",
+   "ok": true,
+   "check": "contains",
+   "detail": {},
+   "route": {
+    "reason": "long_context",
+    "model": "tool",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 1.03,
+   "error": null
+  },
+  {
+   "id": "fresh_090",
+   "category": "passkey",
+   "prompt": "Read the text and answer the question. with my friend H. was a happy one, the return of which I would gladly buy wi ... [len=26737]",
+   "gold": "408129",
+   "pred": "408129",
+   "text": "#### 408129",
+   "ok": true,
+   "check": "contains",
+   "detail": {},
+   "route": {
+    "reason": "long_context",
+    "model": "tool",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.91,
+   "error": null
+  },
+  {
+   "id": "fresh_091",
+   "category": "passkey",
+   "prompt": "Read the text and answer the question. nests in which the cavity was filled up and disused; but then I have only ... [len=26186]",
+   "gold": "925268",
+   "pred": "925268",
+   "text": "#### 925268",
+   "ok": true,
+   "check": "contains",
+   "detail": {},
+   "route": {
+    "reason": "long_context",
+    "model": "tool",
+    "lora": null,
+    "mode": "direct"
+   },
+   "lora_used": null,
+   "tool_calls": [],
+   "n_tool_calls": 0,
+   "elapsed_s": 0.92,
+   "error": null
+  }
+ ]
+}
