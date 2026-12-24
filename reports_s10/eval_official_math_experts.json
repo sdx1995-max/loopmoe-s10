@@ -1,0 +1,101 @@
+{
+ "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0020888.pt",
+ "ok": 103,
+ "n": 360,
+ "acc": 0.2861111111111111,
+ "elapsed_s": 210.3,
+ "categories": {
+  "code_output": {
+   "ok": 3,
+   "n": 72
+  },
+  "instruct_case": {
+   "ok": 4,
+   "n": 14
+  },
+  "instruct_count": {
+   "ok": 17,
+   "n": 21
+  },
+  "instruct_grammar": {
+   "ok": 3,
+   "n": 10
+  },
+  "instruct_sentiment": {
+   "ok": 3,
+   "n": 5
+  },
+  "instruct_sort": {
+   "ok": 9,
+   "n": 11
+  },
+  "instruct_transform": {
+   "ok": 11,
+   "n": 11
+  },
+  "logic_bool": {
+   "ok": 5,
+   "n": 5
+  },
+  "logic_gcd": {
+   "ok": 7,
+   "n": 10
+  },
+  "logic_knights": {
+   "ok": 0,
+   "n": 3
+  },
+  "logic_mod": {
+   "ok": 3,
+   "n": 9
+  },
+  "logic_order": {
+   "ok": 0,
+   "n": 8
+  },
+  "logic_prime": {
+   "ok": 0,
+   "n": 6
+  },
+  "logic_sequence": {
+   "ok": 0,
+   "n": 10
+  },
+  "logic_syllogism": {
+   "ok": 0,
+   "n": 10
+  },
+  "logic_truth": {
+   "ok": 0,
+   "n": 11
+  },
+  "math_add": {
+   "ok": 0,
+   "n": 14
+  },
+  "math_div": {
+   "ok": 0,
+   "n": 10
+  },
+  "math_expr": {
+   "ok": 1,
+   "n": 9
+  },
+  "math_mul": {
+   "ok": 1,
+   "n": 9
+  },
+  "math_sub": {
+   "ok": 0,
+   "n": 17
+  },
+  "math_word": {
+   "ok": 2,
+   "n": 13
+  },
+  "story_qa": {
+   "ok": 34,
+   "n": 72
+  }
+ }
+}

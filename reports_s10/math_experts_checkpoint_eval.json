@@ -1,0 +1,1929 @@
+{
+ "data": "F:\\ai apo arxh\\data\\eval\\fresh_unseen_2026-12-23.jsonl",
+ "rows": [
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0002355.pt",
+   "step": 2355,
+   "math_word": 8,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5,
+   "total_ok": 13,
+   "total_n": 15,
+   "elapsed_s": 41.6,
+   "items": [
+    {
+     "id": "fresh_001",
+     "category": "math_word",
+     "ok": false,
+     "gold": "63",
+     "pred": "4",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_002",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_003",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_004",
+     "category": "math_word",
+     "ok": true,
+     "gold": "32",
+     "pred": "32",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_005",
+     "category": "math_word",
+     "ok": true,
+     "gold": "131",
+     "pred": "131",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_006",
+     "category": "math_word",
+     "ok": true,
+     "gold": "18",
+     "pred": "18",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_007",
+     "category": "math_word",
+     "ok": true,
+     "gold": "72",
+     "pred": "72",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_008",
+     "category": "math_word",
+     "ok": false,
+     "gold": "104",
+     "pred": "24",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_009",
+     "category": "math_word",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_010",
+     "category": "math_word",
+     "ok": true,
+     "gold": "224",
+     "pred": "224",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_011",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "178",
+     "pred": "178",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_012",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "108",
+     "pred": "108",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_013",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_014",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "149",
+     "pred": "149",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_015",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "370",
+     "pred": "370",
+     "route": "pure_reasoning",
+     "detail": {}
+    }
+   ]
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0004970.pt",
+   "step": 4970,
+   "math_word": 9,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5,
+   "total_ok": 14,
+   "total_n": 15,
+   "elapsed_s": 42.3,
+   "items": [
+    {
+     "id": "fresh_001",
+     "category": "math_word",
+     "ok": true,
+     "gold": "63",
+     "pred": "63",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_002",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_003",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_004",
+     "category": "math_word",
+     "ok": true,
+     "gold": "32",
+     "pred": "32",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_005",
+     "category": "math_word",
+     "ok": true,
+     "gold": "131",
+     "pred": "131",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_006",
+     "category": "math_word",
+     "ok": false,
+     "gold": "18",
+     "pred": "1",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_007",
+     "category": "math_word",
+     "ok": true,
+     "gold": "72",
+     "pred": "72",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_008",
+     "category": "math_word",
+     "ok": true,
+     "gold": "104",
+     "pred": "104",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_009",
+     "category": "math_word",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_010",
+     "category": "math_word",
+     "ok": true,
+     "gold": "224",
+     "pred": "224",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_011",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "178",
+     "pred": "178",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_012",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "108",
+     "pred": "108",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_013",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_014",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "149",
+     "pred": "149",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_015",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "370",
+     "pred": "370",
+     "route": "pure_reasoning",
+     "detail": {}
+    }
+   ]
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0007594.pt",
+   "step": 7594,
+   "math_word": 8,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5,
+   "total_ok": 13,
+   "total_n": 15,
+   "elapsed_s": 42.4,
+   "items": [
+    {
+     "id": "fresh_001",
+     "category": "math_word",
+     "ok": false,
+     "gold": "63",
+     "pred": "4",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_002",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_003",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_004",
+     "category": "math_word",
+     "ok": true,
+     "gold": "32",
+     "pred": "32",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_005",
+     "category": "math_word",
+     "ok": true,
+     "gold": "131",
+     "pred": "131",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_006",
+     "category": "math_word",
+     "ok": false,
+     "gold": "18",
+     "pred": "6",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_007",
+     "category": "math_word",
+     "ok": true,
+     "gold": "72",
+     "pred": "72",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_008",
+     "category": "math_word",
+     "ok": true,
+     "gold": "104",
+     "pred": "104",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_009",
+     "category": "math_word",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_010",
+     "category": "math_word",
+     "ok": true,
+     "gold": "224",
+     "pred": "224",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_011",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "178",
+     "pred": "178",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_012",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "108",
+     "pred": "108",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_013",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_014",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "149",
+     "pred": "149",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_015",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "370",
+     "pred": "370",
+     "route": "pure_reasoning",
+     "detail": {}
+    }
+   ]
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0010240.pt",
+   "step": 10240,
+   "math_word": 8,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5,
+   "total_ok": 13,
+   "total_n": 15,
+   "elapsed_s": 42.2,
+   "items": [
+    {
+     "id": "fresh_001",
+     "category": "math_word",
+     "ok": false,
+     "gold": "63",
+     "pred": "4",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_002",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_003",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_004",
+     "category": "math_word",
+     "ok": true,
+     "gold": "32",
+     "pred": "32",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_005",
+     "category": "math_word",
+     "ok": true,
+     "gold": "131",
+     "pred": "131",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_006",
+     "category": "math_word",
+     "ok": false,
+     "gold": "18",
+     "pred": "6",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_007",
+     "category": "math_word",
+     "ok": true,
+     "gold": "72",
+     "pred": "72",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_008",
+     "category": "math_word",
+     "ok": true,
+     "gold": "104",
+     "pred": "104",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_009",
+     "category": "math_word",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_010",
+     "category": "math_word",
+     "ok": true,
+     "gold": "224",
+     "pred": "224",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_011",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "178",
+     "pred": "178",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_012",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "108",
+     "pred": "108",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_013",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_014",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "149",
+     "pred": "149",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_015",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "370",
+     "pred": "370",
+     "route": "pure_reasoning",
+     "detail": {}
+    }
+   ]
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0012888.pt",
+   "step": 12888,
+   "math_word": 8,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5,
+   "total_ok": 13,
+   "total_n": 15,
+   "elapsed_s": 42.4,
+   "items": [
+    {
+     "id": "fresh_001",
+     "category": "math_word",
+     "ok": false,
+     "gold": "63",
+     "pred": "4",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_002",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_003",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_004",
+     "category": "math_word",
+     "ok": true,
+     "gold": "32",
+     "pred": "32",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_005",
+     "category": "math_word",
+     "ok": true,
+     "gold": "131",
+     "pred": "131",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_006",
+     "category": "math_word",
+     "ok": false,
+     "gold": "18",
+     "pred": "1",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_007",
+     "category": "math_word",
+     "ok": true,
+     "gold": "72",
+     "pred": "72",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_008",
+     "category": "math_word",
+     "ok": true,
+     "gold": "104",
+     "pred": "104",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_009",
+     "category": "math_word",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_010",
+     "category": "math_word",
+     "ok": true,
+     "gold": "224",
+     "pred": "224",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_011",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "178",
+     "pred": "178",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_012",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "108",
+     "pred": "108",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_013",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_014",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "149",
+     "pred": "149",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_015",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "370",
+     "pred": "370",
+     "route": "pure_reasoning",
+     "detail": {}
+    }
+   ]
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0015529.pt",
+   "step": 15529,
+   "math_word": 7,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5,
+   "total_ok": 12,
+   "total_n": 15,
+   "elapsed_s": 43.7,
+   "items": [
+    {
+     "id": "fresh_001",
+     "category": "math_word",
+     "ok": false,
+     "gold": "63",
+     "pred": "4",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_002",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_003",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_004",
+     "category": "math_word",
+     "ok": true,
+     "gold": "32",
+     "pred": "32",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_005",
+     "category": "math_word",
+     "ok": true,
+     "gold": "131",
+     "pred": "131",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_006",
+     "category": "math_word",
+     "ok": false,
+     "gold": "18",
+     "pred": "6",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_007",
+     "category": "math_word",
+     "ok": true,
+     "gold": "72",
+     "pred": "72",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_008",
+     "category": "math_word",
+     "ok": false,
+     "gold": "104",
+     "pred": "192",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_009",
+     "category": "math_word",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_010",
+     "category": "math_word",
+     "ok": true,
+     "gold": "224",
+     "pred": "224",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_011",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "178",
+     "pred": "178",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_012",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "108",
+     "pred": "108",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_013",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_014",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "149",
+     "pred": "149",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_015",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "370",
+     "pred": "370",
+     "route": "pure_reasoning",
+     "detail": {}
+    }
+   ]
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0018203.pt",
+   "step": 18203,
+   "math_word": 8,
+   "math_word_n": 10,
+   "math_direct": 4,
+   "math_direct_n": 5,
+   "total_ok": 12,
+   "total_n": 15,
+   "elapsed_s": 44.3,
+   "items": [
+    {
+     "id": "fresh_001",
+     "category": "math_word",
+     "ok": false,
+     "gold": "63",
+     "pred": "4",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_002",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_003",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_004",
+     "category": "math_word",
+     "ok": true,
+     "gold": "32",
+     "pred": "32",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_005",
+     "category": "math_word",
+     "ok": true,
+     "gold": "131",
+     "pred": "131",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_006",
+     "category": "math_word",
+     "ok": false,
+     "gold": "18",
+     "pred": "1",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_007",
+     "category": "math_word",
+     "ok": true,
+     "gold": "72",
+     "pred": "72",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_008",
+     "category": "math_word",
+     "ok": true,
+     "gold": "104",
+     "pred": "104",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_009",
+     "category": "math_word",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_010",
+     "category": "math_word",
+     "ok": true,
+     "gold": "224",
+     "pred": "224",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_011",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "178",
+     "pred": "178",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_012",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "108",
+     "pred": "108",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_013",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_014",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "149",
+     "pred": "149",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_015",
+     "category": "math_direct",
+     "ok": false,
+     "gold": "370",
+     "pred": "360",
+     "route": "pure_reasoning",
+     "detail": {}
+    }
+   ]
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0020888.pt",
+   "step": 20888,
+   "math_word": 10,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5,
+   "total_ok": 15,
+   "total_n": 15,
+   "elapsed_s": 45.1,
+   "items": [
+    {
+     "id": "fresh_001",
+     "category": "math_word",
+     "ok": true,
+     "gold": "63",
+     "pred": "63",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_002",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_003",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_004",
+     "category": "math_word",
+     "ok": true,
+     "gold": "32",
+     "pred": "32",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_005",
+     "category": "math_word",
+     "ok": true,
+     "gold": "131",
+     "pred": "131",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_006",
+     "category": "math_word",
+     "ok": true,
+     "gold": "18",
+     "pred": "18",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_007",
+     "category": "math_word",
+     "ok": true,
+     "gold": "72",
+     "pred": "72",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_008",
+     "category": "math_word",
+     "ok": true,
+     "gold": "104",
+     "pred": "104",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_009",
+     "category": "math_word",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_010",
+     "category": "math_word",
+     "ok": true,
+     "gold": "224",
+     "pred": "224",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_011",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "178",
+     "pred": "178",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_012",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "108",
+     "pred": "108",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_013",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_014",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "149",
+     "pred": "149",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_015",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "370",
+     "pred": "370",
+     "route": "pure_reasoning",
+     "detail": {}
+    }
+   ]
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0023585.pt",
+   "step": 23585,
+   "math_word": 9,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5,
+   "total_ok": 14,
+   "total_n": 15,
+   "elapsed_s": 43.9,
+   "items": [
+    {
+     "id": "fresh_001",
+     "category": "math_word",
+     "ok": false,
+     "gold": "63",
+     "pred": "4",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_002",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_003",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_004",
+     "category": "math_word",
+     "ok": true,
+     "gold": "32",
+     "pred": "32",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_005",
+     "category": "math_word",
+     "ok": true,
+     "gold": "131",
+     "pred": "131",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_006",
+     "category": "math_word",
+     "ok": true,
+     "gold": "18",
+     "pred": "18",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_007",
+     "category": "math_word",
+     "ok": true,
+     "gold": "72",
+     "pred": "72",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_008",
+     "category": "math_word",
+     "ok": true,
+     "gold": "104",
+     "pred": "104",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_009",
+     "category": "math_word",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_010",
+     "category": "math_word",
+     "ok": true,
+     "gold": "224",
+     "pred": "224",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_011",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "178",
+     "pred": "178",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_012",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "108",
+     "pred": "108",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_013",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_014",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "149",
+     "pred": "149",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_015",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "370",
+     "pred": "370",
+     "route": "pure_reasoning",
+     "detail": {}
+    }
+   ]
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0026301.pt",
+   "step": 26301,
+   "math_word": 8,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5,
+   "total_ok": 13,
+   "total_n": 15,
+   "elapsed_s": 43.2,
+   "items": [
+    {
+     "id": "fresh_001",
+     "category": "math_word",
+     "ok": false,
+     "gold": "63",
+     "pred": "4",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_002",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_003",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_004",
+     "category": "math_word",
+     "ok": true,
+     "gold": "32",
+     "pred": "32",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_005",
+     "category": "math_word",
+     "ok": true,
+     "gold": "131",
+     "pred": "131",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_006",
+     "category": "math_word",
+     "ok": false,
+     "gold": "18",
+     "pred": "1",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_007",
+     "category": "math_word",
+     "ok": true,
+     "gold": "72",
+     "pred": "72",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_008",
+     "category": "math_word",
+     "ok": true,
+     "gold": "104",
+     "pred": "104",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_009",
+     "category": "math_word",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_010",
+     "category": "math_word",
+     "ok": true,
+     "gold": "224",
+     "pred": "224",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_011",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "178",
+     "pred": "178",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_012",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "108",
+     "pred": "108",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_013",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_014",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "149",
+     "pred": "149",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_015",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "370",
+     "pred": "370",
+     "route": "pure_reasoning",
+     "detail": {}
+    }
+   ]
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0029016.pt",
+   "step": 29016,
+   "math_word": 9,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5,
+   "total_ok": 14,
+   "total_n": 15,
+   "elapsed_s": 42.5,
+   "items": [
+    {
+     "id": "fresh_001",
+     "category": "math_word",
+     "ok": false,
+     "gold": "63",
+     "pred": "4",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_002",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_003",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_004",
+     "category": "math_word",
+     "ok": true,
+     "gold": "32",
+     "pred": "32",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_005",
+     "category": "math_word",
+     "ok": true,
+     "gold": "131",
+     "pred": "131",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_006",
+     "category": "math_word",
+     "ok": true,
+     "gold": "18",
+     "pred": "18",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_007",
+     "category": "math_word",
+     "ok": true,
+     "gold": "72",
+     "pred": "72",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_008",
+     "category": "math_word",
+     "ok": true,
+     "gold": "104",
+     "pred": "104",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_009",
+     "category": "math_word",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_010",
+     "category": "math_word",
+     "ok": true,
+     "gold": "224",
+     "pred": "224",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_011",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "178",
+     "pred": "178",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_012",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "108",
+     "pred": "108",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_013",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_014",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "149",
+     "pred": "149",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_015",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "370",
+     "pred": "370",
+     "route": "pure_reasoning",
+     "detail": {}
+    }
+   ]
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0031729.pt",
+   "step": 31729,
+   "math_word": 8,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5,
+   "total_ok": 13,
+   "total_n": 15,
+   "elapsed_s": 43.6,
+   "items": [
+    {
+     "id": "fresh_001",
+     "category": "math_word",
+     "ok": false,
+     "gold": "63",
+     "pred": "4",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_002",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_003",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_004",
+     "category": "math_word",
+     "ok": true,
+     "gold": "32",
+     "pred": "32",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_005",
+     "category": "math_word",
+     "ok": true,
+     "gold": "131",
+     "pred": "131",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_006",
+     "category": "math_word",
+     "ok": false,
+     "gold": "18",
+     "pred": "1",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_007",
+     "category": "math_word",
+     "ok": true,
+     "gold": "72",
+     "pred": "72",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_008",
+     "category": "math_word",
+     "ok": true,
+     "gold": "104",
+     "pred": "104",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_009",
+     "category": "math_word",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_010",
+     "category": "math_word",
+     "ok": true,
+     "gold": "224",
+     "pred": "224",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_011",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "178",
+     "pred": "178",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_012",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "108",
+     "pred": "108",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_013",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_014",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "149",
+     "pred": "149",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_015",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "370",
+     "pred": "370",
+     "route": "pure_reasoning",
+     "detail": {}
+    }
+   ]
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\latest.pt",
+   "step": null,
+   "math_word": 8,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5,
+   "total_ok": 13,
+   "total_n": 15,
+   "elapsed_s": 42.3,
+   "items": [
+    {
+     "id": "fresh_001",
+     "category": "math_word",
+     "ok": false,
+     "gold": "63",
+     "pred": "4",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_002",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_003",
+     "category": "math_word",
+     "ok": true,
+     "gold": "57",
+     "pred": "57",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_004",
+     "category": "math_word",
+     "ok": true,
+     "gold": "32",
+     "pred": "32",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_005",
+     "category": "math_word",
+     "ok": true,
+     "gold": "131",
+     "pred": "131",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_006",
+     "category": "math_word",
+     "ok": false,
+     "gold": "18",
+     "pred": "1",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_007",
+     "category": "math_word",
+     "ok": true,
+     "gold": "72",
+     "pred": "72",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_008",
+     "category": "math_word",
+     "ok": true,
+     "gold": "104",
+     "pred": "104",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_009",
+     "category": "math_word",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_010",
+     "category": "math_word",
+     "ok": true,
+     "gold": "224",
+     "pred": "224",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_011",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "178",
+     "pred": "178",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_012",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "108",
+     "pred": "108",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_013",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "101",
+     "pred": "101",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_014",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "149",
+     "pred": "149",
+     "route": "pure_reasoning",
+     "detail": {}
+    },
+    {
+     "id": "fresh_015",
+     "category": "math_direct",
+     "ok": true,
+     "gold": "370",
+     "pred": "370",
+     "route": "pure_reasoning",
+     "detail": {}
+    }
+   ]
+  }
+ ]
+}

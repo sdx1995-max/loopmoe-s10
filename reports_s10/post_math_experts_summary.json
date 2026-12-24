@@ -1,0 +1,155 @@
+{
+ "finished": "2026-12-24 07:54:17",
+ "best_checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0020888.pt",
+ "best_quick": {
+  "step": 20888,
+  "total_ok": 15,
+  "total_n": 15,
+  "math_word": 10,
+  "math_word_n": 10,
+  "math_direct": 5,
+  "math_direct_n": 5
+ },
+ "all_checkpoints": [
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0002355.pt",
+   "step": 2355,
+   "total_ok": 13,
+   "total_n": 15,
+   "math_word": 8,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0004970.pt",
+   "step": 4970,
+   "total_ok": 14,
+   "total_n": 15,
+   "math_word": 9,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0007594.pt",
+   "step": 7594,
+   "total_ok": 13,
+   "total_n": 15,
+   "math_word": 8,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0010240.pt",
+   "step": 10240,
+   "total_ok": 13,
+   "total_n": 15,
+   "math_word": 8,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0012888.pt",
+   "step": 12888,
+   "total_ok": 13,
+   "total_n": 15,
+   "math_word": 8,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0015529.pt",
+   "step": 15529,
+   "total_ok": 12,
+   "total_n": 15,
+   "math_word": 7,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0018203.pt",
+   "step": 18203,
+   "total_ok": 12,
+   "total_n": 15,
+   "math_word": 8,
+   "math_word_n": 10,
+   "math_direct": 4,
+   "math_direct_n": 5
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0020888.pt",
+   "step": 20888,
+   "total_ok": 15,
+   "total_n": 15,
+   "math_word": 10,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0023585.pt",
+   "step": 23585,
+   "total_ok": 14,
+   "total_n": 15,
+   "math_word": 9,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0026301.pt",
+   "step": 26301,
+   "total_ok": 13,
+   "total_n": 15,
+   "math_word": 8,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0029016.pt",
+   "step": 29016,
+   "total_ok": 14,
+   "total_n": 15,
+   "math_word": 9,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\ckpt_0031729.pt",
+   "step": 31729,
+   "total_ok": 13,
+   "total_n": 15,
+   "math_word": 8,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5
+  },
+  {
+   "checkpoint": "D:\\loopmoe_math_experts_6h\\latest.pt",
+   "step": null,
+   "total_ok": 13,
+   "total_n": 15,
+   "math_word": 8,
+   "math_word_n": 10,
+   "math_direct": 5,
+   "math_direct_n": 5
+  }
+ ],
+ "baseline_fresh_test": {
+  "math_word": "0/10",
+  "math_direct": "1/5"
+ },
+ "eval_fresh_unseen_math_experts.json": {
+  "ok": 72,
+  "n": 91,
+  "acc": 0.7912087912087912
+ },
+ "eval_official_math_experts.json": 103
+}
